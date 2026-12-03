@@ -368,5 +368,30 @@
   "facebook": "video 2228732758057872, post 1432631699942222_122095597203575923",
   "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (skipped)",
   "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
+ },
+ {
+  "date": "2026-12-03T18:50Z",
+  "theme": "relatable",
+  "format": "numbered stages list",
+  "file": "reels/reel_20261203_1848_five_stages_of_december.mp4",
+  "topic": "The 5 stages of December (optimism, party mode, broke, panic, new year new me): '5 Stages' Reel trend, Swiss Motion style made with Lemo-Opuscar; one-off manual post requested by Miir, not part of the hourly job",
+  "hook": "The 5 stages of December",
+  "background": {
+   "style": "swiss-motion (lemo-opuscar)",
+   "palette": "paper/red"
+  },
+  "hashtags": [
+   "#december",
+   "#endofyear",
+   "#relatable",
+   "#newyearnewme",
+   "#reels"
+  ],
+  "media_id": null,
+  "instagram": "unconfirmed: create_video_post timed out at 60s; Windsor cache too old to check; not retried to avoid a double post",
+  "facebook": "not posted (Instagram only)",
+  "youtube": "not posted",
+  "tiktok": "not posted",
+  "error": null
  }
 ]
