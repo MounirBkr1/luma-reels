@@ -1,0 +1,10 @@
+{"name": "reel_20261203_1807_muscle_release", "duration": 28,
+ "background": {"style": "flow", "palette": "dawn"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Squeeze your muscles", "Bold", 88, "white"], ["to let go of holiday stress", "Bold", 80, "gold"]]},
+  {"start": 3.6, "end": 8.8, "blocks": [["The idea, from the 1920s:", "SemiBold", 66, "gold"], ["Relax the body and the mind follows.", "SemiBold", 72, "white"], ["Dr. Edmund Jacobson", "Medium", 50, "white"]]},
+  {"start": 8.8, "end": 14, "blocks": [["1", "Bold", 150, "gold"], ["Breathe in. Squeeze your toes hard for 5 seconds.", "SemiBold", 70, "white"]]},
+  {"start": 14, "end": 19.2, "blocks": [["2", "Bold", 150, "gold"], ["Breathe out. Let them go for 5 to 10 seconds.", "SemiBold", 70, "white"]]},
+  {"start": 19.2, "end": 24.2, "blocks": [["3", "Bold", 150, "gold"], ["Move up: calves, thighs, hands, shoulders, jaw, forehead.", "SemiBold", 66, "white"]]},
+  {"start": 24.2, "end": 28, "blocks": [["Where do you hold your stress?", "Bold", 78, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
