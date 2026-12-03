@@ -1,0 +1,10 @@
+{"name": "reel_20261203_0807_54321_grounding", "duration": 28.5,
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Mind racing?", "Bold", 92, "white"], ["Do this with me", "Bold", 84, "gold"]]},
+  {"start": 3.6, "end": 8.0, "blocks": [["5", "Bold", 150, "gold"], ["Name 5 things you can see.", "SemiBold", 70, "white"]]},
+  {"start": 8.0, "end": 12.4, "blocks": [["4", "Bold", 150, "gold"], ["Notice 4 things you can touch.", "SemiBold", 70, "white"]]},
+  {"start": 12.4, "end": 16.6, "blocks": [["3", "Bold", 150, "gold"], ["Listen for 3 things you can hear.", "SemiBold", 70, "white"]]},
+  {"start": 16.6, "end": 20.6, "blocks": [["2", "Bold", 150, "gold"], ["Find 2 things you can smell.", "SemiBold", 70, "white"]]},
+  {"start": 20.6, "end": 24.6, "blocks": [["1", "Bold", 150, "gold"], ["Notice 1 thing you can taste.", "SemiBold", 70, "white"]]},
+  {"start": 24.6, "end": 28.5, "blocks": [["Which sense was hardest?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
