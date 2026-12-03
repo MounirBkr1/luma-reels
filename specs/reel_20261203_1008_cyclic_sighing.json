@@ -1,0 +1,10 @@
+{"name": "reel_20261203_1008_cyclic_sighing", "duration": 27,
+ "background": {"style": "flow", "palette": "lavender"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["December stress hitting already?", "Bold", 80, "white"], ["Stanford tested a 5-minute fix", "Bold", 84, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["It's called cyclic sighing", "Bold", 82, "gold"], ["A Stanford study found it lifted mood more than meditation.", "SemiBold", 66, "white"]]},
+  {"start": 8.6, "end": 13.4, "blocks": [["1", "Bold", 150, "gold"], ["Breathe in through your nose.", "SemiBold", 70, "white"]]},
+  {"start": 13.4, "end": 17.8, "blocks": [["2", "Bold", 150, "gold"], ["Add one more short sip of air on top.", "SemiBold", 70, "white"]]},
+  {"start": 17.8, "end": 22.4, "blocks": [["3", "Bold", 150, "gold"], ["Now let it all out slowly through your mouth.", "SemiBold", 70, "white"]]},
+  {"start": 22.4, "end": 27, "blocks": [["Repeat for 5 minutes today", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
