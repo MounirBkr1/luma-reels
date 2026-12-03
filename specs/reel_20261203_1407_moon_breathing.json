@@ -1,0 +1,10 @@
+{"name": "reel_20261203_1407_moon_breathing", "duration": 27,
+ "background": {"style": "flow", "palette": "ocean"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Can't sleep on these", "Bold", 84, "white"], ["long December nights?", "Bold", 84, "gold"]]},
+  {"start": 3.6, "end": 8.4, "blocks": [["Try the viral", "SemiBold", 68, "white"], ["Moon Breathing", "Bold", 108, "gold"], ["(Chandra Bhedana in yoga)", "Medium", 54, "white"]]},
+  {"start": 8.4, "end": 13.4, "blocks": [["Close your right nostril", "Bold", 80, "white"], ["with your right thumb", "SemiBold", 68, "white"]]},
+  {"start": 13.4, "end": 18.4, "blocks": [["Breathe in slowly", "Bold", 84, "white"], ["through your left nostril", "SemiBold", 68, "gold"]]},
+  {"start": 18.4, "end": 23.2, "blocks": [["Breathe out slowly", "Bold", 84, "white"], ["smooth, light and steady", "SemiBold", 68, "gold"]]},
+  {"start": 23.2, "end": 27, "blocks": [["Start with 1 minute tonight", "Bold", 76, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
