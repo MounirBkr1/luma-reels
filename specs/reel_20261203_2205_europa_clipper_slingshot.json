@@ -1,0 +1,10 @@
+{"name": "reel_20261203_2205_europa_clipper_slingshot", "duration": 26,
+ "background": {"style": "warp", "palette": "blue"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Today a NASA probe", "Bold", 88, "white"], ["used Earth as a slingshot", "Bold", 86, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["POV: you are Europa Clipper", "Bold", 74, "gold"], ["You swing past Earth only about 3,200 km (2,000 miles) up.", "SemiBold", 64, "white"]]},
+  {"start": 8.6, "end": 13.6, "blocks": [["Earth's gravity pulls you in", "Bold", 74, "gold"], ["With your earlier Mars flyby, it gives you enough energy to reach Jupiter.", "SemiBold", 64, "white"]]},
+  {"start": 13.6, "end": 18.4, "blocks": [["April 2030", "Bold", 110, "gold"], ["You arrive at Jupiter, then fly past its icy moon Europa nearly 50 times.", "SemiBold", 64, "white"]]},
+  {"start": 18.4, "end": 22.6, "blocks": [["Your mission", "Bold", 80, "gold"], ["Find out if the ocean hidden under Europa's ice could support life.", "SemiBold", 64, "white"]]},
+  {"start": 22.6, "end": 26, "blocks": [["Would you want to see what's down there?", "Bold", 74, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
