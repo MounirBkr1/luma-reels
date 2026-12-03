@@ -393,5 +393,29 @@
   "youtube": "not posted",
   "tiktok": "not posted",
   "error": null
+ },
+ {
+  "date": "2026-12-03T22:05Z",
+  "theme": "facts",
+  "format": "POV/second-person story",
+  "file": "reels/reel_20261203_2205_europa_clipper_slingshot.mp4",
+  "topic": "NASA Europa Clipper Earth gravity-assist flyby today (Dec 3 2026): ~3,200 km (2,000 mi) from Earth; with earlier Mars flyby gives energy to reach Jupiter; arrives April 2030, nearly 50 Europa flybys; goal: could the ocean under Europa's ice support life (NASA mission timeline, Wikipedia, Starlust)",
+  "hook": "Today a NASA probe used Earth as a slingshot",
+  "background": {
+   "style": "warp",
+   "palette": "blue"
+  },
+  "hashtags": [
+   "#space",
+   "#nasa",
+   "#cosmos",
+   "#europaclipper",
+   "#reels"
+  ],
+  "media_id": "18142158674532831",
+  "facebook": "video 2105753840078050, post 1432631699942222_122095722021575923",
+  "youtube": "error: YouTube rate-limited the upload (2 tries); likely daily upload cap on unverified channel",
+  "tiktok": "skipped (cadence: December Metricool quota used by backlog)",
+  "note": "run started 20:06 UTC, cut off by an API limit, resumed 22:01 UTC"
  }
 ]
