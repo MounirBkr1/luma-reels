@@ -1,0 +1,9 @@
+{"name": "reel_20261203_1515_moon_venus_dawn", "duration": 25,
+ "background": {"style": "planet", "palette": "earth"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Look east before sunrise:", "Bold", 84, "white"], ["the Moon meets Venus", "Bold", 92, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["1", "Bold", 150, "gold"], ["On Dec 4-5, a thin crescent Moon slides past Venus and the star Spica.", "SemiBold", 66, "white"]]},
+  {"start": 8.6, "end": 13.4, "blocks": [["2", "Bold", 150, "gold"], ["Venus is the hottest planet, about 900 F, even hotter than Mercury.", "SemiBold", 66, "white"]]},
+  {"start": 13.4, "end": 18.4, "blocks": [["3", "Bold", 150, "gold"], ["One day on Venus is longer than its whole year.", "SemiBold", 70, "white"]]},
+  {"start": 18.4, "end": 25, "blocks": [["Will you be up before the Sun?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
