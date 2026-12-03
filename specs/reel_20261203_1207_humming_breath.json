@@ -1,0 +1,10 @@
+{"name": "reel_20261203_1207_humming_breath", "duration": 26,
+ "background": {"style": "aurora", "palette": "pink"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Humming is the calm trick", "Bold", 84, "white"], ["everyone is trying right now", "Bold", 84, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["In yoga it is called", "SemiBold", 66, "white"], ["Bee Breath", "Bold", 110, "gold"]]},
+  {"start": 8.6, "end": 13.8, "blocks": [["Breathe in gently", "Bold", 84, "white"], ["through your nose", "SemiBold", 70, "white"]]},
+  {"start": 13.8, "end": 19.2, "blocks": [["Breathe out slowly", "Bold", 84, "white"], ["with a soft hum... mmmm", "SemiBold", 70, "gold"]]},
+  {"start": 19.2, "end": 23, "blocks": [["One study: humming raised", "SemiBold", 64, "white"], ["nasal nitric oxide 15x", "Bold", 76, "gold"]]},
+  {"start": 23, "end": 26, "blocks": [["Try it for 2 minutes", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
