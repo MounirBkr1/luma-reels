@@ -388,7 +388,7 @@
    "#reels"
   ],
   "media_id": null,
-  "instagram": "unconfirmed: create_video_post timed out at 60s; Windsor cache too old to check; not retried to avoid a double post",
+  "instagram": "posted (create_video_post timed out at 60s, but Miir confirmed the reel is live in the app; media_id not yet known)",
   "facebook": "not posted (Instagram only)",
   "youtube": "not posted",
   "tiktok": "not posted",
