@@ -300,5 +300,27 @@
   "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (unverified channel daily cap)",
   "tiktok": "skipped (cadence)",
   "error": null
+ },
+ {
+  "date": "2026-12-03T16:12Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_1607_five_finger_breathing.mp4",
+  "topic": "calm: Five Finger Breathing / five finger relaxation for December stress: trace one hand with the other index finger, inhale up each finger, exhale down (Cleveland Clinic; Healio Nov 20 2026; Bustle/Glam TikTok trend)",
+  "background": {
+   "style": "aurora",
+   "palette": "cyan"
+  },
+  "hashtags": [
+   "#selfcare",
+   "#mentalhealth",
+   "#stressrelief",
+   "#fivefingerbreathing",
+   "#calmvibes"
+  ],
+  "media_id": "18101284100663655",
+  "facebook": "video 995496989850072, post 1432631699942222_122095518333575923",
+  "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (unverified channel daily cap)",
+  "tiktok": "skipped (cadence)",
+  "error": null
  }
 ]
