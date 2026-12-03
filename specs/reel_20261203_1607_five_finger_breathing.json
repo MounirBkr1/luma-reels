@@ -1,0 +1,10 @@
+{"name": "reel_20261203_1607_five_finger_breathing", "duration": 27,
+ "background": {"style": "aurora", "palette": "cyan"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Too much on your mind", "Bold", 84, "white"], ["this December?", "Bold", 88, "gold"]]},
+  {"start": 3.6, "end": 8.4, "blocks": [["Try", "SemiBold", 68, "white"], ["Five Finger Breathing", "Bold", 100, "gold"], ["all you need is your hand", "Medium", 56, "white"]]},
+  {"start": 8.4, "end": 13.4, "blocks": [["Spread one hand open", "Bold", 80, "white"], ["trace it with your other index finger", "SemiBold", 64, "white"]]},
+  {"start": 13.4, "end": 18.4, "blocks": [["Trace up a finger", "Bold", 84, "white"], ["breathe in slowly", "SemiBold", 72, "gold"]]},
+  {"start": 18.4, "end": 23.2, "blocks": [["Trace down the other side", "Bold", 80, "white"], ["breathe out slowly", "SemiBold", 72, "gold"]]},
+  {"start": 23.2, "end": 27, "blocks": [["Five fingers. Five slow breaths.", "Bold", 74, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
