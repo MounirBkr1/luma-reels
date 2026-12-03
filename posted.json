@@ -1,10 +1,65 @@
 [
-{"date": "2026-12-03T01:05Z", "file": "reels/reel1_light_facts.mp4", "topic": "3 facts about light that sound fake (sunlight 8 min, light circles Earth 7.5x/s, core energy 10,000+ yrs)", "media_id": "18118503362584101", "permalink": "https://www.instagram.com/reel/Dgd6Gl1h83C/"},
-{"date": "2026-12-03T02:06Z", "file": "reels/reel_20261203_0206_physiological_sigh.mp4", "topic": "calm: guided physiological sigh / cyclic sighing (Stanford 2023 study, 5 min/day lifted mood)", "media_id": "17888621844625601", "permalink": "https://www.instagram.com/reel/DgeBg8AB1PE/"},
-{"date": "2026-12-03T03:07Z", "theme": "facts", "file": "reels/reel_20261203_0307_neutron_stars.mp4", "topic": "neutron stars: heavier than Sun but ~20 km across, sugar cube ~1 billion tons, fastest spins 43,000/min, magnetic field trillions x Earth's (NASA)", "media_id": "17980127688189886", "permalink": null},
-{"date": "2026-12-03T04:08Z", "theme": "calm", "file": "reels/reel_20261203_0407_box_breathing.mp4", "topic": "calm: guided box breathing 4-4-4-4 (Navy SEALs use it, per Cleveland Clinic)", "media_id": "17900312655414062", "permalink": null},
-{"date": "2026-12-03T05:08Z", "theme": "facts", "file": "reels/reel_20261203_0507_sun_scale.mp4", "topic": "the Sun: 1.3 million Earths fit inside, 99.8% of solar system mass, surface 5,500 C vs corona 2 million C, light bounces ~170,000 years through radiative zone (NASA)", "media_id": "18150590998573999", "permalink": "https://www.instagram.com/reel/DgeWMrYiv5i/"},
-{"date": "2026-12-03T06:08Z", "theme": "calm", "file": "reels/reel_20261203_0607_478_breathing.mp4", "topic": "calm: guided 4-7-8 breathing for sleep (in 4 nose, hold 7, out 8 mouth, 4 rounds; popularized by Dr. Andrew Weil, per Cleveland Clinic/Univ. of Arizona)", "media_id": "18124556447059075", "permalink": "https://www.instagram.com/reel/Dgec2XyBTWi/"},
-{"date": "2026-12-03T07:09Z", "theme": "facts", "file": "reels/reel_20261203_0707_moon_secrets.mp4", "topic": "the Moon: always shows same face, reflects ~1/10 of sunlight, moonlight arrives in ~1.3 s (385,000 km), drifts away ~3.8 cm/yr (NASA, JPL lunar laser ranging)", "media_id": "18026052944933291", "permalink": "https://www.instagram.com/reel/Dgej0QWqmC6/"},
-{"date": "2026-12-03T08:09Z", "theme": "calm", "file": "reels/reel_20261203_0807_54321_grounding.mp4", "topic": "calm: guided 5-4-3-2-1 grounding (5 see, 4 touch, 3 hear, 2 smell, 1 taste; per Cleveland Clinic)", "media_id": null, "permalink": null, "error": "publish unconfirmed: create_video_post timed out after 60s; Windsor said the request was still processing, follow-up check was blocked; not visible in (cached) media list at 08:13Z"}
+ {
+  "date": "2026-12-03T01:05Z",
+  "file": "reels/reel1_light_facts.mp4",
+  "topic": "3 facts about light that sound fake (sunlight 8 min, light circles Earth 7.5x/s, core energy 10,000+ yrs)",
+  "media_id": "18118503362584101",
+  "permalink": "https://www.instagram.com/reel/Dgd6Gl1h83C/"
+ },
+ {
+  "date": "2026-12-03T02:06Z",
+  "file": "reels/reel_20261203_0206_physiological_sigh.mp4",
+  "topic": "calm: guided physiological sigh / cyclic sighing (Stanford 2023 study, 5 min/day lifted mood)",
+  "media_id": "17888621844625601",
+  "permalink": "https://www.instagram.com/reel/DgeBg8AB1PE/"
+ },
+ {
+  "date": "2026-12-03T03:07Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_0307_neutron_stars.mp4",
+  "topic": "neutron stars: heavier than Sun but ~20 km across, sugar cube ~1 billion tons, fastest spins 43,000/min, magnetic field trillions x Earth's (NASA)",
+  "media_id": "17980127688189886",
+  "permalink": null
+ },
+ {
+  "date": "2026-12-03T04:08Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_0407_box_breathing.mp4",
+  "topic": "calm: guided box breathing 4-4-4-4 (Navy SEALs use it, per Cleveland Clinic)",
+  "media_id": "17900312655414062",
+  "permalink": null
+ },
+ {
+  "date": "2026-12-03T05:08Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_0507_sun_scale.mp4",
+  "topic": "the Sun: 1.3 million Earths fit inside, 99.8% of solar system mass, surface 5,500 C vs corona 2 million C, light bounces ~170,000 years through radiative zone (NASA)",
+  "media_id": "18150590998573999",
+  "permalink": "https://www.instagram.com/reel/DgeWMrYiv5i/"
+ },
+ {
+  "date": "2026-12-03T06:08Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_0607_478_breathing.mp4",
+  "topic": "calm: guided 4-7-8 breathing for sleep (in 4 nose, hold 7, out 8 mouth, 4 rounds; popularized by Dr. Andrew Weil, per Cleveland Clinic/Univ. of Arizona)",
+  "media_id": "18124556447059075",
+  "permalink": "https://www.instagram.com/reel/Dgec2XyBTWi/"
+ },
+ {
+  "date": "2026-12-03T07:09Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_0707_moon_secrets.mp4",
+  "topic": "the Moon: always shows same face, reflects ~1/10 of sunlight, moonlight arrives in ~1.3 s (385,000 km), drifts away ~3.8 cm/yr (NASA, JPL lunar laser ranging)",
+  "media_id": "18026052944933291",
+  "permalink": "https://www.instagram.com/reel/Dgej0QWqmC6/"
+ },
+ {
+  "date": "2026-12-03T08:09Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_0807_54321_grounding.mp4",
+  "topic": "calm: guided 5-4-3-2-1 grounding (5 see, 4 touch, 3 hear, 2 smell, 1 taste; per Cleveland Clinic)",
+  "media_id": "17984806494124762",
+  "permalink": "https://www.instagram.com/reel/DgeqtQAqC4a/",
+  "note": "first create_video_post call timed out but the reel did publish (confirmed via media list at 09:08Z)"
+ }
 ]

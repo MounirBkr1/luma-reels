@@ -1,0 +1,9 @@
+{"name": "reel_20261203_0907_andromeda", "duration": 26,
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["There is a whole galaxy", "Bold", 88, "white"], ["you can see with your own eyes", "Bold", 84, "gold"]]},
+  {"start": 3.6, "end": 8.4, "blocks": [["1", "Bold", 150, "gold"], ["It is called Andromeda, about 2.5 million light-years away.", "SemiBold", 70, "white"]]},
+  {"start": 8.4, "end": 13.2, "blocks": [["2", "Bold", 150, "gold"], ["The light you see tonight left it 2.5 million years ago.", "SemiBold", 70, "white"]]},
+  {"start": 13.2, "end": 17.8, "blocks": [["3", "Bold", 150, "gold"], ["You can spot it without a telescope on a dark, moonless night.", "SemiBold", 68, "white"]]},
+  {"start": 17.8, "end": 22.6, "blocks": [["4", "Bold", 150, "gold"], ["It is moving toward us fast enough to reach the Moon in one hour.", "SemiBold", 66, "white"]]},
+  {"start": 22.6, "end": 26, "blocks": [["Have you ever seen it?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
