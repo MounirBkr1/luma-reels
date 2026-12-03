@@ -1,0 +1,9 @@
+{"name": "reel_20261203_0307_neutron_stars", "duration": 26,
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["The strangest stars", "Bold", 92, "white"], ["are only city-sized", "Bold", 92, "gold"]]},
+  {"start": 3.6, "end": 8.8, "blocks": [["1", "Bold", 150, "gold"], ["A neutron star can be heavier than our Sun, yet only about 20 km across.", "SemiBold", 70, "white"]]},
+  {"start": 8.8, "end": 14.0, "blocks": [["2", "Bold", 150, "gold"], ["One sugar cube of its matter would weigh about 1 billion tons on Earth.", "SemiBold", 70, "white"]]},
+  {"start": 14.0, "end": 19.0, "blocks": [["3", "Bold", 150, "gold"], ["The fastest known one spins 43,000 times every minute.", "SemiBold", 70, "white"]]},
+  {"start": 19.0, "end": 23.0, "blocks": [["4", "Bold", 150, "gold"], ["Its magnetic field is trillions of times stronger than Earth's.", "SemiBold", 70, "white"]]},
+  {"start": 23.0, "end": 26, "blocks": [["Which one blew your mind?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
