@@ -345,5 +345,28 @@
   "facebook": "video 4092001917608225, post 1432631699942222_122095565595575923",
   "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (skipped this run)",
   "tiktok": "skipped (cadence)"
+ },
+ {
+  "date": "2026-12-03T18:07Z",
+  "theme": "calm",
+  "format": "single fact explained in steps",
+  "file": "reels/reel_20261203_1807_muscle_release.mp4",
+  "topic": "calm: progressive muscle relaxation (Jacobson, 1920s) for holiday stress: tense each group 5 s on inhale, release 5-10 s on exhale, toes up to forehead (Cleveland Clinic)",
+  "hook": "Squeeze your muscles to let go of holiday stress",
+  "background": {
+   "style": "flow",
+   "palette": "dawn"
+  },
+  "hashtags": [
+   "#meditation",
+   "#innerpeace",
+   "#sleepbetter",
+   "#progressivemusclerelaxation",
+   "#relaxingvideos"
+  ],
+  "media_id": "18124592401969328",
+  "facebook": "video 2228732758057872, post 1432631699942222_122095597203575923",
+  "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (skipped)",
+  "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
  }
 ]
