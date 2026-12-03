@@ -1,0 +1,9 @@
+{"name": "reel_20261203_0607_478_breathing", "duration": 26.5,
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Can't fall asleep?", "Bold", 92, "white"], ["Try the 4-7-8 breath", "Bold", 84, "gold"]]},
+  {"start": 3.6, "end": 8.3, "blocks": [["4", "Bold", 150, "gold"], ["Breathe in quietly through your nose for 4.", "SemiBold", 70, "white"]]},
+  {"start": 8.3, "end": 13.0, "blocks": [["7", "Bold", 150, "gold"], ["Hold your breath for 7.", "SemiBold", 70, "white"]]},
+  {"start": 13.0, "end": 18.0, "blocks": [["8", "Bold", 150, "gold"], ["Exhale through your mouth with a soft whoosh for 8.", "SemiBold", 70, "white"]]},
+  {"start": 18.0, "end": 22.8, "blocks": [["Repeat for 4 rounds.", "SemiBold", 66, "white"], ["Popularized by Dr. Andrew Weil to help the body relax.", "Medium", 58, "soft"]]},
+  {"start": 22.8, "end": 26.5, "blocks": [["How did round 4 feel?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
