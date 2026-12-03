@@ -277,5 +277,28 @@
   "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (unverified channel daily cap)",
   "tiktok": "skipped (cadence)",
   "error": null
+ },
+ {
+  "date": "2026-12-03T15:15Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_1515_moon_venus_dawn.mp4",
+  "topic": "Crescent Moon meets Venus and Spica before sunrise Dec 4-5, 2026 (High Point Scientific Dec 2026 sky guide; Farmers' Almanac: Venus the Morning Star all month); Venus hottest planet ~900 F, day longer than its year (NASA)",
+  "background": {
+   "style": "planet",
+   "palette": "earth"
+  },
+  "hashtags": [
+   "#universe",
+   "#nightsky",
+   "#spacefacts",
+   "#venus",
+   "#sciencereels"
+  ],
+  "media_id": null,
+  "instagram": "unconfirmed: create_video_post timed out at 60s; not in cached media list yet, not retried to avoid a double post",
+  "facebook": "video 1457017006069885, post 1432631699942222_122095483059575923",
+  "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (unverified channel daily cap)",
+  "tiktok": "skipped (cadence)",
+  "error": null
  }
 ]
