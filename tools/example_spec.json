@@ -1,0 +1,6 @@
+{"name": "reel_example", "duration": 14,
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Hook line one", "Bold", 92, "white"], ["hook line two", "Bold", 92, "gold"]]},
+  {"start": 3.6, "end": 9.4, "blocks": [["1", "Bold", 150, "gold"], ["A short verified fact, under 20 words.", "SemiBold", 70, "white"]]},
+  {"start": 9.4, "end": 14, "blocks": [["Call to action question?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}

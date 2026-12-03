@@ -242,3 +242,12 @@ elif sys.argv[1] == "breathe":
             im = Image.alpha_composite(im, with_alpha(outro_L, a))
         return Image.alpha_composite(im, watermark())
     encode("reel3_breathe_with_the_light", dur, frame)
+
+elif sys.argv[1] == "spec":
+    # python3 render.py spec OUTDIR spec.json
+    # spec: {"name": "reel_x", "segments": [{"start":0,"end":3.6,"blocks":[["text","Bold",92,"white|gold|soft"]]}], "duration": 28}
+    import json
+    spec = json.load(open(sys.argv[3]))
+    cmap = {"white": WHITE, "gold": GOLD, "soft": SOFT}
+    segs = [(s["start"], s["end"], [(t, wt, int(sz), cmap.get(c, WHITE)) for t, wt, sz, c in s["blocks"]], s.get("cy", 760)) for s in spec["segments"]]
+    slideshow(spec["name"], segs, float(spec["duration"]))
