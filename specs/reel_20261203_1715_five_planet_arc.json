@@ -1,0 +1,10 @@
+{"name": "reel_20261203_1715_five_planet_arc", "duration": 27,
+ "background": {"style": "planet", "palette": "mars"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Quick quiz:", "Bold", 80, "gold"], ["how many planets share", "Bold", 84, "white"], ["the sky this December?", "Bold", 84, "white"]]},
+  {"start": 3.6, "end": 8.4, "blocks": [["Late December", "Bold", 90, "gold"], ["after about 10 p.m.", "SemiBold", 70, "white"], ["look east", "SemiBold", 70, "white"]]},
+  {"start": 8.4, "end": 13.2, "blocks": [["Mars and Jupiter", "Bold", 90, "gold"], ["shine side by side in Leo", "SemiBold", 68, "white"], ["no telescope needed", "Medium", 58, "white"]]},
+  {"start": 13.2, "end": 18.0, "blocks": [["Saturn glows in the southwest", "Bold", 76, "white"], ["Neptune hides just below it", "SemiBold", 66, "gold"], ["Uranus sits high in the south", "SemiBold", 66, "white"]]},
+  {"start": 18.0, "end": 23.2, "blocks": [["Answer: 5 planets", "Bold", 92, "gold"], ["in one arc across half the sky", "SemiBold", 66, "white"], ["Uranus and Neptune need binoculars", "Medium", 56, "white"]]},
+  {"start": 23.2, "end": 27, "blocks": [["Did you guess right?", "Bold", 82, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
