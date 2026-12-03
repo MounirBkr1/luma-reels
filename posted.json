@@ -322,5 +322,28 @@
   "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (unverified channel daily cap)",
   "tiktok": "skipped (cadence)",
   "error": null
+ },
+ {
+  "date": "2026-12-03T17:15Z",
+  "theme": "facts",
+  "format": "quiz question with the answer at the end",
+  "file": "reels/reel_20261203_1715_five_planet_arc.mp4",
+  "topic": "late-December 2026 evening planet parade: after ~10 p.m. Mars, Jupiter, Uranus, Saturn, Neptune form an arc across half the sky; Mars and Jupiter near Regulus in Leo (east), Saturn southwest with Neptune below, Uranus high south, Uranus/Neptune need binoculars (National Geographic Dec 2026 sky guide; BBC Sky at Night Magazine)",
+  "hook": "Quick quiz: how many planets share the sky this December?",
+  "background": {
+   "style": "planet",
+   "palette": "mars"
+  },
+  "hashtags": [
+   "#astronomy",
+   "#nightsky",
+   "#astrophysics",
+   "#planetparade",
+   "#sciencereels"
+  ],
+  "media_id": "18129462718905927",
+  "facebook": "video 4092001917608225, post 1432631699942222_122095565595575923",
+  "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (skipped this run)",
+  "tiktok": "skipped (cadence)"
  }
 ]
