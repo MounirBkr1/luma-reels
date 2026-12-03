@@ -1,0 +1,10 @@
+{"name": "reel_20261203_1307_christmas_supermoon", "duration": 26,
+ "background": {"style": "planet", "palette": "ice"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["This Christmas Eve", "Bold", 88, "white"], ["the closest full Moon since 2018", "Bold", 80, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["1", "Bold", 150, "gold"], ["December's Cold Moon peaks the night of Dec 23-24.", "SemiBold", 68, "white"]]},
+  {"start": 8.6, "end": 13.6, "blocks": [["2", "Bold", 150, "gold"], ["It will be about 221,667 miles away. The closest full Moon of 2026.", "SemiBold", 64, "white"]]},
+  {"start": 13.6, "end": 18.4, "blocks": [["3", "Bold", 150, "gold"], ["Up to 14% bigger and 30% brighter than the year's faintest full Moon.", "SemiBold", 64, "white"]]},
+  {"start": 18.4, "end": 22.6, "blocks": [["4", "Bold", 150, "gold"], ["Look east 20-30 minutes after sunset to see it rise.", "SemiBold", 68, "white"]]},
+  {"start": 22.6, "end": 26, "blocks": [["Who will you watch it with?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
