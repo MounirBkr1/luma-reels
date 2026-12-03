@@ -1,0 +1,9 @@
+{"name": "reel_20261203_0206_physiological_sigh", "duration": 25,
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Stressed right now?", "Bold", 92, "white"], ["Breathe with me", "Bold", 92, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["1", "Bold", 150, "gold"], ["Inhale slowly through your nose.", "SemiBold", 70, "white"]]},
+  {"start": 8.6, "end": 13.1, "blocks": [["2", "Bold", 150, "gold"], ["Take one more short sip of air on top.", "SemiBold", 70, "white"]]},
+  {"start": 13.1, "end": 18.6, "blocks": [["3", "Bold", 150, "gold"], ["Now let it all go. A long, slow exhale through your mouth.", "SemiBold", 70, "white"]]},
+  {"start": 18.6, "end": 22.4, "blocks": [["Stanford researchers called it cyclic sighing.", "SemiBold", 66, "white"], ["5 minutes a day lifted mood in their study.", "Medium", 58, "soft"]]},
+  {"start": 22.4, "end": 25, "blocks": [["How do you feel now?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
