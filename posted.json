@@ -61,5 +61,13 @@
   "media_id": "17984806494124762",
   "permalink": "https://www.instagram.com/reel/DgeqtQAqC4a/",
   "note": "first create_video_post call timed out but the reel did publish (confirmed via media list at 09:08Z)"
+ },
+ {
+  "date": "2026-12-03T09:10Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_0907_andromeda.mp4",
+  "topic": "Andromeda galaxy: ~2.5 million light-years away, its light left 2.5 million years ago, naked-eye visible on dark moonless nights, approaching ~250,000 mph (Earth-Moon in 1 hour) (NASA, Space.com)",
+  "media_id": "17938918638415874",
+  "permalink": null
  }
 ]
