@@ -1,0 +1,10 @@
+{"name": "reel_20261203_1107_geminids_2026", "duration": 27,
+ "background": {"style": "nebula", "palette": "teal"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["The best meteor shower of 2026", "Bold", 84, "white"], ["starts tomorrow", "Bold", 92, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["1", "Bold", 150, "gold"], ["The Geminids run Dec 4-20 and peak the night of Dec 13-14.", "SemiBold", 68, "white"]]},
+  {"start": 8.6, "end": 13.6, "blocks": [["2", "Bold", 150, "gold"], ["Under dark skies: up to 120 meteors an hour.", "SemiBold", 70, "white"]]},
+  {"start": 13.6, "end": 18.4, "blocks": [["3", "Bold", 150, "gold"], ["A thin crescent Moon sets early. Look after midnight.", "SemiBold", 70, "white"]]},
+  {"start": 18.4, "end": 23.0, "blocks": [["4", "Bold", 150, "gold"], ["They come from an asteroid, 3200 Phaethon, not a comet.", "SemiBold", 68, "white"]]},
+  {"start": 23.0, "end": 27, "blocks": [["Who are you watching it with?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
