@@ -1,4 +1,5 @@
-import sys, math, subprocess, wave
+import sys, os, math, subprocess, wave
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -169,17 +170,47 @@ def drifting_orbs(sec):
     ]
 
 
-def slideshow(name, segments, dur):
-    """segments: list of (start, end, blocks, cy)"""
+def scrim(cy, strength=0.5):
+    """Soft dark band behind the text so it stays readable on bright backgrounds."""
+    y = np.arange(H, dtype=np.float32)
+    a = strength * np.exp(-((y - cy) / 430) ** 2)
+    arr = np.zeros((H, W, 4), np.uint8)
+    arr[..., 3] = (a * 255).astype(np.uint8)[:, None]
+    return Image.fromarray(arr)
+
+
+def shifted(layer, dy):
+    if dy == 0:
+        return layer
+    out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    out.paste(layer, (0, dy))
+    return out
+
+
+def slideshow(name, segments, dur, bg=None):
+    """segments: list of (start, end, blocks, cy). bg: dict {style, palette} from tools/backgrounds.py, or None for the old orbs."""
     layers = [(s, e, text_layer(b, cy)) for s, e, b, cy in segments]
     orbs = drifting_orbs(0)
+    anim = None
+    if bg:
+        import backgrounds
+        anim = backgrounds.make(bg.get("style", "nebula"), bg.get("palette"), bg.get("seed"))
+    SCRIM = scrim(segments[0][3] if segments else 760)
 
     def frame(sec):
-        im = background(sec, orbs).convert("RGBA")
+        if anim:
+            im = anim.frame(sec).convert("RGBA")
+            im = Image.alpha_composite(im, SCRIM)
+        else:
+            im = background(sec, orbs).convert("RGBA")
         for s, e, L in layers:
             a = fade(sec, s, e)
             if a > 0:
-                im = Image.alpha_composite(im, with_alpha(L, a))
+                rise = 0
+                if anim and sec - s < 0.6:  # text eases up into place as it fades in
+                    k = 1 - (sec - s) / 0.6
+                    rise = int(36 * k * k)
+                im = Image.alpha_composite(im, with_alpha(shifted(L, rise), a))
         return Image.alpha_composite(im, watermark())
     encode(name, dur, frame)
 
@@ -250,4 +281,4 @@ elif sys.argv[1] == "spec":
     spec = json.load(open(sys.argv[3]))
     cmap = {"white": WHITE, "gold": GOLD, "soft": SOFT}
     segs = [(s["start"], s["end"], [(t, wt, int(sz), cmap.get(c, WHITE)) for t, wt, sz, c in s["blocks"]], s.get("cy", 760)) for s in spec["segments"]]
-    slideshow(spec["name"], segs, float(spec["duration"]))
+    slideshow(spec["name"], segs, float(spec["duration"]), spec.get("background"))
