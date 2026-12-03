@@ -1,0 +1,10 @@
+{"name": "reel_20261203_0407_box_breathing", "duration": 27,
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Mind racing?", "Bold", 92, "white"], ["Draw a box with your breath", "Bold", 84, "gold"]]},
+  {"start": 3.6, "end": 7.6, "blocks": [["1", "Bold", 150, "gold"], ["Breathe in for 4 counts.", "SemiBold", 70, "white"]]},
+  {"start": 7.6, "end": 11.6, "blocks": [["2", "Bold", 150, "gold"], ["Hold gently for 4.", "SemiBold", 70, "white"]]},
+  {"start": 11.6, "end": 15.6, "blocks": [["3", "Bold", 150, "gold"], ["Breathe out slowly for 4.", "SemiBold", 70, "white"]]},
+  {"start": 15.6, "end": 19.6, "blocks": [["4", "Bold", 150, "gold"], ["Rest, empty, for 4. Then repeat.", "SemiBold", 70, "white"]]},
+  {"start": 19.6, "end": 23.6, "blocks": [["It is called box breathing.", "SemiBold", 66, "white"], ["Navy SEALs use it to stay calm under pressure.", "Medium", 58, "soft"]]},
+  {"start": 23.6, "end": 27, "blocks": [["How many boxes did you draw?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
