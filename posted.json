@@ -417,5 +417,28 @@
   "youtube": "error: YouTube rate-limited the upload (2 tries); likely daily upload cap on unverified channel",
   "tiktok": "skipped (cadence: December Metricool quota used by backlog)",
   "note": "run started 20:06 UTC, cut off by an API limit, resumed 22:01 UTC"
+ },
+ {
+  "date": "2026-12-04T09:43Z",
+  "theme": "calm",
+  "format": "guided moment",
+  "file": "reels/reel_20261204_0935_winter_awe_walk.mp4",
+  "topic": "calm: winter 'awe walk' (UCSF study, Emotion 2020, Sturm et al.: older adults, 15-min outdoor walk weekly for 8 weeks; awe group told to look for awe and go somewhere new; more joy, gratitude, compassion, less daily distress; per Harvard Health, BPS Research Digest)",
+  "hook": "Scientists tested a 15-minute 'awe walk'",
+  "background": {
+   "style": "aurora",
+   "palette": "green"
+  },
+  "hashtags": [
+   "#mindfulness",
+   "#slowliving",
+   "#mentalhealth",
+   "#awewalk",
+   "#calmvibes"
+  ],
+  "media_id": "18121754530998954",
+  "facebook": "1432631699942222_122096077635575923",
+  "youtube": "error: The user has exceeded the number of videos they may upload (skipped)",
+  "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
  }
 ]
