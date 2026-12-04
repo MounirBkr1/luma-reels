@@ -1,0 +1,9 @@
+{"name": "reel_20261204_1515_why_snow_is_white", "duration": 25,
+ "background": {"style": "nebula", "palette": "teal"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Ice is clear.", "Bold", 92, "white"], ["So why is snow white?", "Bold", 88, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["Clue 1", "Bold", 110, "gold"], ["Each snowflake starts as water vapor freezing onto a tiny particle in the air.", "SemiBold", 66, "white"]]},
+  {"start": 8.6, "end": 13.6, "blocks": [["Clue 2", "Bold", 110, "gold"], ["Ice crystals grow in a six-sided pattern, so every flake has six sides.", "SemiBold", 66, "white"]]},
+  {"start": 13.6, "end": 19.2, "blocks": [["The answer", "Bold", 110, "gold"], ["Countless uneven crystals scatter every color of light in all directions.", "SemiBold", 66, "white"], ["All colors together look white.", "SemiBold", 66, "gold"]]},
+  {"start": 19.2, "end": 25, "blocks": [["Did you guess it?", "Bold", 84, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
