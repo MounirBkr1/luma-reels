@@ -1,0 +1,9 @@
+{"name": "reel_20261204_1415_money_buy_happiness", "duration": 25,
+ "background": {"style": "warp", "palette": "gold"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Money can't buy happiness,", "Bold", 84, "white"], ["but science says it can buy you...", "Bold", 80, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["A happier evening", "Bold", 96, "gold"], ["People given $5 or $20 to spend on someone else felt happier that day than those who spent it on themselves.", "SemiBold", 62, "white"], ["Harvard & UBC, Science, 2008", "Medium", 48, "gold"]]},
+  {"start": 8.6, "end": 13.8, "blocks": [["Free time", "Bold", 96, "gold"], ["Paying to skip a chore you dislike was linked to more life satisfaction in 6,000+ people.", "SemiBold", 64, "white"], ["PNAS, 2017", "Medium", 48, "gold"]]},
+  {"start": 13.8, "end": 19, "blocks": [["Memories", "Bold", 96, "gold"], ["Experiences tend to bring more lasting joy than things.", "SemiBold", 68, "white"], ["Cornell research", "Medium", 48, "gold"]]},
+  {"start": 19, "end": 25, "blocks": [["This season the average US home plans to spend $1,654.", "SemiBold", 62, "white"], ["Spend some of it on people.", "Bold", 76, "gold"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
