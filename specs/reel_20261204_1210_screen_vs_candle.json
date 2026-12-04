@@ -1,0 +1,10 @@
+{"name": "reel_20261204_1210_screen_vs_candle", "duration": 28,
+ "background": {"style": "flow", "palette": "dawn"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Long December evenings", "Bold", 84, "white"], ["Screen glow or candle glow?", "Bold", 90, "gold"]]},
+  {"start": 3.6, "end": 9.0, "blocks": [["THIS", "Bold", 120, "gold"], ["Bright screens at night", "SemiBold", 70, "white"], ["In a Harvard study, blue light held back melatonin about twice as long as green light", "SemiBold", 58, "white"]]},
+  {"start": 9.0, "end": 14.2, "blocks": [["It also shifted body clocks", "SemiBold", 68, "white"], ["3 hours vs 1.5 hours", "Bold", 88, "gold"]]},
+  {"start": 14.2, "end": 19.6, "blocks": [["THAT", "Bold", 120, "gold"], ["Dim, warm light", "SemiBold", 70, "white"], ["Red light is less likely to shift your rhythm or suppress melatonin", "SemiBold", 60, "white"]]},
+  {"start": 19.6, "end": 24.2, "blocks": [["Try it tonight", "Bold", 84, "gold"], ["Screens off 2 to 3 hours before bed", "SemiBold", 68, "white"], ["Let the room glow softly", "SemiBold", 64, "white"]]},
+  {"start": 24.2, "end": 28, "blocks": [["Candle or screen tonight?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
