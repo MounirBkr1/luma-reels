@@ -1,0 +1,9 @@
+{"name": "reel_20261204_0935_winter_awe_walk", "duration": 26,
+ "background": {"style": "aurora", "palette": "green"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Scientists tested a", "Bold", 84, "white"], ["15-minute 'awe walk'", "Bold", 92, "gold"]]},
+  {"start": 3.6, "end": 8.8, "blocks": [["The study", "Bold", 64, "gold"], ["Older adults walked outside 15 minutes a week, for 8 weeks.", "SemiBold", 66, "white"]]},
+  {"start": 8.8, "end": 14.0, "blocks": [["The twist", "Bold", 64, "gold"], ["Half were told to look for awe, and to go somewhere new.", "SemiBold", 66, "white"]]},
+  {"start": 14.0, "end": 19.4, "blocks": [["The result", "Bold", 64, "gold"], ["More joy, gratitude and compassion. Less daily distress.", "SemiBold", 66, "white"]]},
+  {"start": 19.4, "end": 26, "blocks": [["Your winter walk today:", "Bold", 72, "white"], ["Look up. Notice one small detail.", "SemiBold", 64, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
