@@ -1,544 +1,570 @@
 [
-  {
-    "date": "2026-12-03T00:28Z",
-    "file": "reels/reel2_looking_at_the_past.mp4",
-    "topic": "Every time you look up, you're looking into the past (Moon 1.3 s, Sun 8 min, Sirius 8.6 yrs, Andromeda 2.5 million yrs)",
-    "note": "original reel, TikTok only",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-14T17:00Z",
-      "id": "452572553",
-      "via": "metricool backlog"
-    },
-    "youtube": "https://www.youtube.com/watch?v=SmqhtZRyeL0 (backlog, scheduled public 2026-12-04T18:36Z)"
+ {
+  "date": "2026-12-03T00:28Z",
+  "file": "reels/reel2_looking_at_the_past.mp4",
+  "topic": "Every time you look up, you're looking into the past (Moon 1.3 s, Sun 8 min, Sirius 8.6 yrs, Andromeda 2.5 million yrs)",
+  "note": "original reel, TikTok only",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-14T17:00Z",
+   "id": "452572553",
+   "via": "metricool backlog"
   },
-  {
-    "date": "2026-12-03T00:28Z",
-    "file": "reels/reel3_breathe_with_the_light.mp4",
-    "topic": "calm: 60-second guided breathing with the light (in, hold, out, hold)",
-    "note": "original reel, TikTok only",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-17T17:00Z",
-      "id": "452572654",
-      "via": "metricool backlog"
-    },
-    "youtube": "https://www.youtube.com/watch?v=ZSt9A1CwSDs (backlog, scheduled public 2026-12-04T19:36Z)"
+  "youtube": "https://www.youtube.com/watch?v=SmqhtZRyeL0 (backlog, scheduled public 2026-12-04T18:36Z)"
+ },
+ {
+  "date": "2026-12-03T00:28Z",
+  "file": "reels/reel3_breathe_with_the_light.mp4",
+  "topic": "calm: 60-second guided breathing with the light (in, hold, out, hold)",
+  "note": "original reel, TikTok only",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-17T17:00Z",
+   "id": "452572654",
+   "via": "metricool backlog"
   },
-  {
-    "date": "2026-12-03T01:05Z",
-    "file": "reels/reel1_light_facts.mp4",
-    "topic": "3 facts about light that sound fake (sunlight 8 min, light circles Earth 7.5x/s, core energy 10,000+ yrs)",
-    "media_id": "18118503362584101",
-    "permalink": "https://www.instagram.com/reel/Dgd6Gl1h83C/",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-10T17:00Z",
-      "id": "452571876",
-      "via": "metricool backlog"
-    },
-    "youtube": "https://www.youtube.com/watch?v=o_zPgWCLWpc (backlog, scheduled public 2026-12-04T16:36Z)"
+  "youtube": "https://www.youtube.com/watch?v=ZSt9A1CwSDs (backlog, scheduled public 2026-12-04T19:36Z)"
+ },
+ {
+  "date": "2026-12-03T01:05Z",
+  "file": "reels/reel1_light_facts.mp4",
+  "topic": "3 facts about light that sound fake (sunlight 8 min, light circles Earth 7.5x/s, core energy 10,000+ yrs)",
+  "media_id": "18118503362584101",
+  "permalink": "https://www.instagram.com/reel/Dgd6Gl1h83C/",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-10T17:00Z",
+   "id": "452571876",
+   "via": "metricool backlog"
   },
-  {
-    "date": "2026-12-03T02:06Z",
-    "file": "reels/reel_20261203_0206_physiological_sigh.mp4",
-    "topic": "calm: guided physiological sigh / cyclic sighing (Stanford 2023 study, 5 min/day lifted mood)",
-    "media_id": "17888621844625601",
-    "permalink": "https://www.instagram.com/reel/DgeBg8AB1PE/",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-05T17:00Z",
-      "id": "452571693",
-      "via": "metricool backlog"
-    },
-    "youtube": "https://www.youtube.com/watch?v=ELTl6SsigS4 (backlog, scheduled public 2026-12-04T17:36Z)"
+  "youtube": "https://www.youtube.com/watch?v=o_zPgWCLWpc (backlog, scheduled public 2026-12-04T16:36Z)"
+ },
+ {
+  "date": "2026-12-03T02:06Z",
+  "file": "reels/reel_20261203_0206_physiological_sigh.mp4",
+  "topic": "calm: guided physiological sigh / cyclic sighing (Stanford 2023 study, 5 min/day lifted mood)",
+  "media_id": "17888621844625601",
+  "permalink": "https://www.instagram.com/reel/DgeBg8AB1PE/",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-05T17:00Z",
+   "id": "452571693",
+   "via": "metricool backlog"
   },
-  {
-    "date": "2026-12-03T03:07Z",
-    "theme": "facts",
-    "file": "reels/reel_20261203_0307_neutron_stars.mp4",
-    "topic": "neutron stars: heavier than Sun but ~20 km across, sugar cube ~1 billion tons, fastest spins 43,000/min, magnetic field trillions x Earth's (NASA)",
-    "media_id": "17980127688189886",
-    "permalink": null,
-    "youtube": "https://www.youtube.com/watch?v=S1Byok08qUk (backlog, scheduled public 2026-12-03T22:36Z)",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-08T17:00Z",
-      "id": "452571799",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T04:08Z",
-    "theme": "calm",
-    "file": "reels/reel_20261203_0407_box_breathing.mp4",
-    "topic": "calm: guided box breathing 4-4-4-4 (Navy SEALs use it, per Cleveland Clinic)",
-    "media_id": "17900312655414062",
-    "permalink": null,
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-07T17:00Z",
-      "id": "452571764",
-      "via": "metricool backlog"
-    },
-    "youtube": "https://www.youtube.com/watch?v=Jd3ATjNRI4w (backlog, scheduled public 2026-12-04T15:36Z)"
-  },
-  {
-    "date": "2026-12-03T05:08Z",
-    "theme": "facts",
-    "file": "reels/reel_20261203_0507_sun_scale.mp4",
-    "topic": "the Sun: 1.3 million Earths fit inside, 99.8% of solar system mass, surface 5,500 C vs corona 2 million C, light bounces ~170,000 years through radiative zone (NASA)",
-    "media_id": "18150590998573999",
-    "permalink": "https://www.instagram.com/reel/DgeWMrYiv5i/",
-    "youtube": "https://www.youtube.com/watch?v=S5IB4D3ON9E (backlog, scheduled public 2026-12-03T20:36Z)",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-16T17:00Z",
-      "id": "452572613",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T06:08Z",
-    "theme": "calm",
-    "file": "reels/reel_20261203_0607_478_breathing.mp4",
-    "topic": "calm: guided 4-7-8 breathing for sleep (in 4 nose, hold 7, out 8 mouth, 4 rounds; popularized by Dr. Andrew Weil, per Cleveland Clinic/Univ. of Arizona)",
-    "media_id": "18124556447059075",
-    "permalink": "https://www.instagram.com/reel/Dgec2XyBTWi/",
-    "youtube": "https://www.youtube.com/watch?v=9w0w7Ci6Hok (backlog, scheduled public 2026-12-03T21:36Z)",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-09T17:00Z",
-      "id": "452571842",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T07:09Z",
-    "theme": "facts",
-    "file": "reels/reel_20261203_0707_moon_secrets.mp4",
-    "topic": "the Moon: always shows same face, reflects ~1/10 of sunlight, moonlight arrives in ~1.3 s (385,000 km), drifts away ~3.8 cm/yr (NASA, JPL lunar laser ranging)",
-    "media_id": "18026052944933291",
-    "permalink": "https://www.instagram.com/reel/Dgej0QWqmC6/",
-    "youtube": "https://www.youtube.com/watch?v=d2R1iKmVrAI (backlog, scheduled public 2026-12-03T18:36Z)",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-12T17:00Z",
-      "id": "452572484",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T08:09Z",
-    "theme": "calm",
-    "file": "reels/reel_20261203_0807_54321_grounding.mp4",
-    "topic": "calm: guided 5-4-3-2-1 grounding (5 see, 4 touch, 3 hear, 2 smell, 1 taste; per Cleveland Clinic)",
-    "media_id": "17984806494124762",
-    "permalink": "https://www.instagram.com/reel/DgeqtQAqC4a/",
-    "note": "first create_video_post call timed out but the reel did publish (confirmed via media list at 09:08Z)",
-    "youtube": "https://www.youtube.com/watch?v=NlZ3bwTH0W8 (backlog, scheduled public 2026-12-03T19:36Z)",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-11T17:00Z",
-      "id": "452571905",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T09:10Z",
-    "theme": "facts",
-    "file": "reels/reel_20261203_0907_andromeda.mp4",
-    "topic": "Andromeda galaxy: ~2.5 million light-years away, its light left 2.5 million years ago, naked-eye visible on dark moonless nights, approaching ~250,000 mph (Earth-Moon in 1 hour) (NASA, Space.com)",
-    "media_id": "17938918638415874",
-    "permalink": null,
-    "youtube": "https://www.youtube.com/watch?v=5YFjcU-vvPY (backlog, scheduled public 2026-12-03T16:36Z)",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-06T17:00Z",
-      "id": "452571734",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T10:13Z",
-    "theme": "calm",
-    "file": "reels/reel_20261203_1008_cyclic_sighing.mp4",
-    "topic": "calm: cyclic sighing for December/holiday stress (double inhale nose, long exhale mouth, 5 min/day; Stanford 2023 study, Cell Reports Medicine: improved mood more than mindfulness meditation)",
-    "background": {
-      "style": "flow",
-      "palette": "lavender"
-    },
-    "hashtags": [
-      "#selfcare",
-      "#breathingexercise",
-      "#anxietyrelief",
-      "#cyclicsighing",
-      "#calmvibes"
-    ],
-    "media_id": "18027993920928309",
-    "youtube": "https://www.youtube.com/watch?v=JJsyERAr_h8 (backlog, scheduled public 2026-12-03T15:36Z)",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-13T17:00Z",
-      "id": "452572525",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T11:12Z",
-    "theme": "facts",
-    "file": "reels/reel_20261203_1107_geminids_2026.mp4",
-    "topic": "Geminids 2026: active Dec 4-20, peak night Dec 13-14, up to 120/hr dark skies, crescent Moon sets early so watch after midnight, parent asteroid 3200 Phaethon (EarthSky, Farmers' Almanac, Star Walk)",
-    "background": {
-      "style": "nebula",
-      "palette": "teal"
-    },
-    "hashtags": [
-      "#astronomy",
-      "#meteorshower",
-      "#stargazing",
-      "#geminids",
-      "#sciencereels"
-    ],
-    "media_id": "18403395934205094",
-    "youtube": "https://www.youtube.com/watch?v=G4BAnaxQUNE (backlog, scheduled public 2026-12-03T14:36Z)",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-04T17:00Z",
-      "id": "452571149",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T12:13Z",
-    "theme": "calm",
-    "file": "reels/reel_20261203_1207_humming_breath.mp4",
-    "topic": "calm: humming / Bee Breath (bhramari) trend, inhale nose, slow humming exhale, 2 min; one study 15x nasal nitric oxide (The Conversation; Marie Claire Nov 2026)",
-    "background": {
-      "style": "aurora",
-      "palette": "pink"
-    },
-    "hashtags": [
-      "#meditation",
-      "#breathwork",
-      "#calmmind",
-      "#beebreath",
-      "#relaxingvideos"
-    ],
-    "media_id": "18506075176104145",
-    "youtube": "https://www.youtube.com/watch?v=Xb4h0rU1-JA (backlog, scheduled public 2026-12-03T17:36Z)",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-15T17:00Z",
-      "id": "452572588",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T13:15Z",
-    "theme": "facts",
-    "file": "reels/reel_20261203_1307_christmas_supermoon.mp4",
-    "topic": "Christmas Eve 2026 supermoon (Cold Moon): peaks night of Dec 23-24 (01:28 UTC Dec 24), ~221,667 miles, closest full Moon of 2026 and since 2018, up to 14% bigger/30% brighter than year's faintest; look east 20-30 min after sunset (NatGeo, Sky at Night, PopSci)",
-    "background": {
-      "style": "planet",
-      "palette": "ice"
-    },
-    "hashtags": [
-      "#space",
-      "#moon",
-      "#astronomyfacts",
-      "#supermoon",
-      "#reels"
-    ],
-    "media_id": "18033571589920875",
-    "facebook": "video 1449124950230396, post 1432631699942222_122095417149575923",
-    "youtube": "https://www.youtube.com/watch?v=i9b55diOX4o",
-    "tiktok": {
-      "status": "scheduled",
-      "date": "2026-12-18T17:00Z",
-      "id": "452572686",
-      "via": "metricool backlog"
-    }
-  },
-  {
-    "date": "2026-12-03T14:12Z",
-    "theme": "calm",
-    "file": "reels/reel_20261203_1407_moon_breathing.mp4",
-    "topic": "calm: viral TikTok 'Moon Breathing' (Chandra Bhedana, left-nostril breathing) for sleep on long December nights; right thumb closes right nostril, breathe in/out slowly through left, start 1 min build to 5 (Marie Claire UK, T3)",
-    "background": {
-      "style": "flow",
-      "palette": "ocean"
-    },
-    "hashtags": [
-      "#mindfulness",
-      "#sleepbetter",
-      "#breathingexercise",
-      "#moonbreathing",
-      "#relaxingvideos"
-    ],
-    "media_id": "18170937619489706",
-    "permalink": "https://www.instagram.com/reel/DgfUH1YhFsE/",
-    "facebook": "video 2176607463242030, post 1432631699942222_122095446171575923",
-    "youtube": "error: HTTP 400 exceeded the number of videos they may upload (backlog retry 2026-12-04T14:25Z, still pending)",
-    "tiktok": "skipped (cadence)",
-    "error": null
-  },
-  {
-    "date": "2026-12-03T15:15Z",
-    "theme": "facts",
-    "file": "reels/reel_20261203_1515_moon_venus_dawn.mp4",
-    "topic": "Crescent Moon meets Venus and Spica before sunrise Dec 4-5, 2026 (High Point Scientific Dec 2026 sky guide; Farmers' Almanac: Venus the Morning Star all month); Venus hottest planet ~900 F, day longer than its year (NASA)",
-    "background": {
-      "style": "planet",
-      "palette": "earth"
-    },
-    "hashtags": [
-      "#universe",
-      "#nightsky",
-      "#spacefacts",
-      "#venus",
-      "#sciencereels"
-    ],
-    "media_id": null,
-    "instagram": "unconfirmed: create_video_post timed out at 60s; not in cached media list yet, not retried to avoid a double post",
-    "facebook": "video 1457017006069885, post 1432631699942222_122095483059575923",
-    "youtube": "https://www.youtube.com/watch?v=wfQysmXJh38 (backlog, scheduled public 2026-12-04T20:36Z)",
-    "tiktok": "skipped (cadence)",
-    "error": null
-  },
-  {
-    "date": "2026-12-03T16:12Z",
-    "theme": "calm",
-    "file": "reels/reel_20261203_1607_five_finger_breathing.mp4",
-    "topic": "calm: Five Finger Breathing / five finger relaxation for December stress: trace one hand with the other index finger, inhale up each finger, exhale down (Cleveland Clinic; Healio Nov 20 2026; Bustle/Glam TikTok trend)",
-    "background": {
-      "style": "aurora",
-      "palette": "cyan"
-    },
-    "hashtags": [
-      "#selfcare",
-      "#mentalhealth",
-      "#stressrelief",
-      "#fivefingerbreathing",
-      "#calmvibes"
-    ],
-    "media_id": "18101284100663655",
-    "facebook": "video 995496989850072, post 1432631699942222_122095518333575923",
-    "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (unverified channel daily cap)",
-    "tiktok": "skipped (cadence)",
-    "error": null
-  },
-  {
-    "date": "2026-12-03T17:15Z",
-    "theme": "facts",
-    "format": "quiz question with the answer at the end",
-    "file": "reels/reel_20261203_1715_five_planet_arc.mp4",
-    "topic": "late-December 2026 evening planet parade: after ~10 p.m. Mars, Jupiter, Uranus, Saturn, Neptune form an arc across half the sky; Mars and Jupiter near Regulus in Leo (east), Saturn southwest with Neptune below, Uranus high south, Uranus/Neptune need binoculars (National Geographic Dec 2026 sky guide; BBC Sky at Night Magazine)",
-    "hook": "Quick quiz: how many planets share the sky this December?",
-    "background": {
-      "style": "planet",
-      "palette": "mars"
-    },
-    "hashtags": [
-      "#astronomy",
-      "#nightsky",
-      "#astrophysics",
-      "#planetparade",
-      "#sciencereels"
-    ],
-    "media_id": "18129462718905927",
-    "facebook": "video 4092001917608225, post 1432631699942222_122095565595575923",
-    "youtube": "https://www.youtube.com/watch?v=cGZa4ZOFHqw (backlog, scheduled public 2026-12-04T22:36Z)",
-    "tiktok": "skipped (cadence)"
-  },
-  {
-    "date": "2026-12-03T18:07Z",
-    "theme": "calm",
-    "format": "single fact explained in steps",
-    "file": "reels/reel_20261203_1807_muscle_release.mp4",
-    "topic": "calm: progressive muscle relaxation (Jacobson, 1920s) for holiday stress: tense each group 5 s on inhale, release 5-10 s on exhale, toes up to forehead (Cleveland Clinic)",
-    "hook": "Squeeze your muscles to let go of holiday stress",
-    "background": {
-      "style": "flow",
-      "palette": "dawn"
-    },
-    "hashtags": [
-      "#meditation",
-      "#innerpeace",
-      "#sleepbetter",
-      "#progressivemusclerelaxation",
-      "#relaxingvideos"
-    ],
-    "media_id": "18124592401969328",
-    "facebook": "video 2228732758057872, post 1432631699942222_122095597203575923",
-    "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (skipped)",
-    "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
-  },
-  {
-    "date": "2026-12-03T18:50Z",
-    "theme": "relatable",
-    "format": "numbered stages list",
-    "file": "reels/reel_20261203_1848_five_stages_of_december.mp4",
-    "topic": "The 5 stages of December (optimism, party mode, broke, panic, new year new me): '5 Stages' Reel trend, Swiss Motion style made with Lemo-Opuscar; one-off manual post requested by Miir, not part of the hourly job",
-    "hook": "The 5 stages of December",
-    "background": {
-      "style": "swiss-motion (lemo-opuscar)",
-      "palette": "paper/red"
-    },
-    "hashtags": [
-      "#december",
-      "#endofyear",
-      "#relatable",
-      "#newyearnewme",
-      "#reels"
-    ],
-    "media_id": null,
-    "instagram": "posted (create_video_post timed out at 60s, but Miir confirmed the reel is live in the app; media_id not yet known)",
-    "facebook": "not posted (Instagram only)",
-    "youtube": "not posted",
-    "tiktok": "not posted",
-    "error": null
-  },
-  {
-    "date": "2026-12-03T22:05Z",
-    "theme": "facts",
-    "format": "POV/second-person story",
-    "file": "reels/reel_20261203_2205_europa_clipper_slingshot.mp4",
-    "topic": "NASA Europa Clipper Earth gravity-assist flyby today (Dec 3 2026): ~3,200 km (2,000 mi) from Earth; with earlier Mars flyby gives energy to reach Jupiter; arrives April 2030, nearly 50 Europa flybys; goal: could the ocean under Europa's ice support life (NASA mission timeline, Wikipedia, Starlust)",
-    "hook": "Today a NASA probe used Earth as a slingshot",
-    "background": {
-      "style": "warp",
-      "palette": "blue"
-    },
-    "hashtags": [
-      "#space",
-      "#nasa",
-      "#cosmos",
-      "#europaclipper",
-      "#reels"
-    ],
-    "media_id": "18142158674532831",
-    "facebook": "video 2105753840078050, post 1432631699942222_122095722021575923",
-    "youtube": "https://www.youtube.com/watch?v=yG2Sb6qj70s (backlog, scheduled public 2026-12-04T21:36Z)",
-    "tiktok": "skipped (cadence: December Metricool quota used by backlog)",
-    "note": "run started 20:06 UTC, cut off by an API limit, resumed 22:01 UTC"
-  },
-  {
-    "date": "2026-12-04T09:43Z",
-    "theme": "calm",
-    "format": "guided moment",
-    "file": "reels/reel_20261204_0935_winter_awe_walk.mp4",
-    "topic": "calm: winter 'awe walk' (UCSF study, Emotion 2020, Sturm et al.: older adults, 15-min outdoor walk weekly for 8 weeks; awe group told to look for awe and go somewhere new; more joy, gratitude, compassion, less daily distress; per Harvard Health, BPS Research Digest)",
-    "hook": "Scientists tested a 15-minute 'awe walk'",
-    "background": {
-      "style": "aurora",
-      "palette": "green"
-    },
-    "hashtags": [
-      "#mindfulness",
-      "#slowliving",
-      "#mentalhealth",
-      "#awewalk",
-      "#calmvibes"
-    ],
-    "media_id": "18121754530998954",
-    "facebook": "1432631699942222_122096077635575923",
-    "youtube": "error: The user has exceeded the number of videos they may upload (skipped)",
-    "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
-  },
-  {
-    "date": "2026-12-04T11:20Z",
-    "theme": "facts",
-    "format": "myth vs fact",
-    "file": "reels/reel_20261204_1115_solstice_myths.mp4",
-    "topic": "December 21 2026 winter solstice myths: Earth is closest to the Sun in early January (~147M km vs ~152M km in July), seasons come from Earth's 23.4 deg axial tilt, north leans farthest away on Dec 21 while the south has summer (NASA Space Place, Scientific American, EarthSky, PopSci and RMG Dec 2026 sky guides)",
-    "background": {
-      "style": "planet",
-      "palette": "earth"
-    },
-    "hashtags": [
-      "#universe",
-      "#sciencefacts",
-      "#spacefacts",
-      "#wintersolstice",
-      "#reels"
-    ],
-    "media_id": "18109206215143538",
-    "permalink": "https://www.instagram.com/reel/DghkuYlSfKq/",
-    "facebook": "4209935839306448 (post 1432631699942222_122096126613575923)",
-    "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
-    "tiktok": "skipped (cadence: December Metricool posts used by backlog)"
-  },
-  {
-    "date": "2026-12-04T12:20Z",
-    "theme": "calm",
-    "format": "this or that comparison",
-    "file": "reels/reel_20261204_1210_screen_vs_candle.mp4",
-    "topic": "calm: light and sleep on long December evenings, screen glow vs candle/dim warm light (Harvard study: blue light suppressed melatonin ~2x as long as green, shifted circadian rhythm 3 h vs 1.5 h; Harvard Health tips: avoid bright screens 2-3 h before bed, dim red night lights); tied to the 'dark showering' low-light trend",
-    "background": {
-      "style": "flow",
-      "palette": "dawn"
-    },
-    "hashtags": [
-      "#selfcare",
-      "#sleepbetter",
-      "#calmmind",
-      "#bluelight",
-      "#relaxingvideos"
-    ],
-    "media_id": "18103424912086919",
-    "facebook": {
-      "video_id": "1463466158633060",
-      "post_id": "1432631699942222_122096151723575923"
-    },
-    "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
-    "tiktok": "skipped (cadence, December Metricool quota used by backlog)"
-  },
-  {
-    "date": "2026-12-04T13:11Z",
-    "theme": "facts",
-    "format": "countdown",
-    "file": "reels/reel_20261204_1315_orion_nebula_countdown.mp4",
-    "topic": "Orion Nebula (M42) to find during the Dec 8-9 2026 new moon: closest large star-forming region, ~1,500 ly (NASA Hubble M42 page); naked-eye fuzzy glow below Orion's Belt; Hubble 2006 view showed 3,000+ stars, ~2 million years old (Space.com citing ESA/JPL); protoplanetary disks may be forming planets (NASA); new moon date per National Geographic Dec 2026 sky guide",
-    "hook": "Next week's new moon unlocks a star nursery",
-    "background": {
-      "style": "nebula",
-      "palette": "violet"
-    },
-    "hashtags": [
-      "#astronomy",
-      "#cosmos",
-      "#astrophysics",
-      "#orionnebula",
-      "#sciencereels"
-    ],
-    "media_id": "17944841616400960",
-    "permalink": "https://www.instagram.com/reel/Dghx6Efz4TD/",
-    "note": "create_video_post timed out at 60s but published; verified via get_data before any retry",
-    "facebook": "video 2365748607557137, post 1432631699942222_122096180799575923",
-    "youtube": "https://www.youtube.com/watch?v=gh6cXrwXo0A",
-    "tiktok": "skipped (cadence: December Metricool posts used by backlog)"
-  },
-  {
-    "date": "2026-12-04T14:15Z",
-    "theme": "money",
-    "format": "money can't buy happiness, but... list",
-    "file": "reels/reel_20261204_1415_money_buy_happiness.mp4",
-    "topic": "money and happiness research for holiday spending season: prosocial spending (Dunn, Aknin & Norton, Science 2008: $5 or $20 spent on others made people happier that day; NPR), buying time (Whillans et al., PNAS 2017, 6,000+ people; time-saving purchases linked to more life satisfaction), experiences vs things (Cornell, Van Boven & Gilovich); Deloitte 2026 holiday forecast $1,654 per household, up 4% (press release Oct 15 2026); trending 'Money can't buy happiness, but it can buy you...' format",
-    "background": {
-      "style": "warp",
-      "palette": "gold"
-    },
-    "hashtags": [
-      "#money",
-      "#personalfinance",
-      "#financialliteracy",
-      "#moneymindset",
-      "#reels"
-    ],
-    "media_id": "18160925077519224",
-    "facebook": "reel 1129915059916326 (post 1432631699942222_122096214177575923)",
-    "youtube": "https://www.youtube.com/watch?v=HDy32B8TCgQ",
-    "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
+  "youtube": "https://www.youtube.com/watch?v=ELTl6SsigS4 (backlog, scheduled public 2026-12-04T17:36Z)"
+ },
+ {
+  "date": "2026-12-03T03:07Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_0307_neutron_stars.mp4",
+  "topic": "neutron stars: heavier than Sun but ~20 km across, sugar cube ~1 billion tons, fastest spins 43,000/min, magnetic field trillions x Earth's (NASA)",
+  "media_id": "17980127688189886",
+  "permalink": null,
+  "youtube": "https://www.youtube.com/watch?v=S1Byok08qUk (backlog, scheduled public 2026-12-03T22:36Z)",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-08T17:00Z",
+   "id": "452571799",
+   "via": "metricool backlog"
   }
+ },
+ {
+  "date": "2026-12-03T04:08Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_0407_box_breathing.mp4",
+  "topic": "calm: guided box breathing 4-4-4-4 (Navy SEALs use it, per Cleveland Clinic)",
+  "media_id": "17900312655414062",
+  "permalink": null,
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-07T17:00Z",
+   "id": "452571764",
+   "via": "metricool backlog"
+  },
+  "youtube": "https://www.youtube.com/watch?v=Jd3ATjNRI4w (backlog, scheduled public 2026-12-04T15:36Z)"
+ },
+ {
+  "date": "2026-12-03T05:08Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_0507_sun_scale.mp4",
+  "topic": "the Sun: 1.3 million Earths fit inside, 99.8% of solar system mass, surface 5,500 C vs corona 2 million C, light bounces ~170,000 years through radiative zone (NASA)",
+  "media_id": "18150590998573999",
+  "permalink": "https://www.instagram.com/reel/DgeWMrYiv5i/",
+  "youtube": "https://www.youtube.com/watch?v=S5IB4D3ON9E (backlog, scheduled public 2026-12-03T20:36Z)",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-16T17:00Z",
+   "id": "452572613",
+   "via": "metricool backlog"
+  }
+ },
+ {
+  "date": "2026-12-03T06:08Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_0607_478_breathing.mp4",
+  "topic": "calm: guided 4-7-8 breathing for sleep (in 4 nose, hold 7, out 8 mouth, 4 rounds; popularized by Dr. Andrew Weil, per Cleveland Clinic/Univ. of Arizona)",
+  "media_id": "18124556447059075",
+  "permalink": "https://www.instagram.com/reel/Dgec2XyBTWi/",
+  "youtube": "https://www.youtube.com/watch?v=9w0w7Ci6Hok (backlog, scheduled public 2026-12-03T21:36Z)",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-09T17:00Z",
+   "id": "452571842",
+   "via": "metricool backlog"
+  }
+ },
+ {
+  "date": "2026-12-03T07:09Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_0707_moon_secrets.mp4",
+  "topic": "the Moon: always shows same face, reflects ~1/10 of sunlight, moonlight arrives in ~1.3 s (385,000 km), drifts away ~3.8 cm/yr (NASA, JPL lunar laser ranging)",
+  "media_id": "18026052944933291",
+  "permalink": "https://www.instagram.com/reel/Dgej0QWqmC6/",
+  "youtube": "https://www.youtube.com/watch?v=d2R1iKmVrAI (backlog, scheduled public 2026-12-03T18:36Z)",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-12T17:00Z",
+   "id": "452572484",
+   "via": "metricool backlog"
+  }
+ },
+ {
+  "date": "2026-12-03T08:09Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_0807_54321_grounding.mp4",
+  "topic": "calm: guided 5-4-3-2-1 grounding (5 see, 4 touch, 3 hear, 2 smell, 1 taste; per Cleveland Clinic)",
+  "media_id": "17984806494124762",
+  "permalink": "https://www.instagram.com/reel/DgeqtQAqC4a/",
+  "note": "first create_video_post call timed out but the reel did publish (confirmed via media list at 09:08Z)",
+  "youtube": "https://www.youtube.com/watch?v=NlZ3bwTH0W8 (backlog, scheduled public 2026-12-03T19:36Z)",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-11T17:00Z",
+   "id": "452571905",
+   "via": "metricool backlog"
+  }
+ },
+ {
+  "date": "2026-12-03T09:10Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_0907_andromeda.mp4",
+  "topic": "Andromeda galaxy: ~2.5 million light-years away, its light left 2.5 million years ago, naked-eye visible on dark moonless nights, approaching ~250,000 mph (Earth-Moon in 1 hour) (NASA, Space.com)",
+  "media_id": "17938918638415874",
+  "permalink": null,
+  "youtube": "https://www.youtube.com/watch?v=5YFjcU-vvPY (backlog, scheduled public 2026-12-03T16:36Z)",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-06T17:00Z",
+   "id": "452571734",
+   "via": "metricool backlog"
+  }
+ },
+ {
+  "date": "2026-12-03T10:13Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_1008_cyclic_sighing.mp4",
+  "topic": "calm: cyclic sighing for December/holiday stress (double inhale nose, long exhale mouth, 5 min/day; Stanford 2023 study, Cell Reports Medicine: improved mood more than mindfulness meditation)",
+  "background": {
+   "style": "flow",
+   "palette": "lavender"
+  },
+  "hashtags": [
+   "#selfcare",
+   "#breathingexercise",
+   "#anxietyrelief",
+   "#cyclicsighing",
+   "#calmvibes"
+  ],
+  "media_id": "18027993920928309",
+  "youtube": "https://www.youtube.com/watch?v=JJsyERAr_h8 (backlog, scheduled public 2026-12-03T15:36Z)",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-13T17:00Z",
+   "id": "452572525",
+   "via": "metricool backlog"
+  }
+ },
+ {
+  "date": "2026-12-03T11:12Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_1107_geminids_2026.mp4",
+  "topic": "Geminids 2026: active Dec 4-20, peak night Dec 13-14, up to 120/hr dark skies, crescent Moon sets early so watch after midnight, parent asteroid 3200 Phaethon (EarthSky, Farmers' Almanac, Star Walk)",
+  "background": {
+   "style": "nebula",
+   "palette": "teal"
+  },
+  "hashtags": [
+   "#astronomy",
+   "#meteorshower",
+   "#stargazing",
+   "#geminids",
+   "#sciencereels"
+  ],
+  "media_id": "18403395934205094",
+  "youtube": "https://www.youtube.com/watch?v=G4BAnaxQUNE (backlog, scheduled public 2026-12-03T14:36Z)",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-04T17:00Z",
+   "id": "452571149",
+   "via": "metricool backlog"
+  }
+ },
+ {
+  "date": "2026-12-03T12:13Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_1207_humming_breath.mp4",
+  "topic": "calm: humming / Bee Breath (bhramari) trend, inhale nose, slow humming exhale, 2 min; one study 15x nasal nitric oxide (The Conversation; Marie Claire Nov 2026)",
+  "background": {
+   "style": "aurora",
+   "palette": "pink"
+  },
+  "hashtags": [
+   "#meditation",
+   "#breathwork",
+   "#calmmind",
+   "#beebreath",
+   "#relaxingvideos"
+  ],
+  "media_id": "18506075176104145",
+  "youtube": "https://www.youtube.com/watch?v=Xb4h0rU1-JA (backlog, scheduled public 2026-12-03T17:36Z)",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-15T17:00Z",
+   "id": "452572588",
+   "via": "metricool backlog"
+  }
+ },
+ {
+  "date": "2026-12-03T13:15Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_1307_christmas_supermoon.mp4",
+  "topic": "Christmas Eve 2026 supermoon (Cold Moon): peaks night of Dec 23-24 (01:28 UTC Dec 24), ~221,667 miles, closest full Moon of 2026 and since 2018, up to 14% bigger/30% brighter than year's faintest; look east 20-30 min after sunset (NatGeo, Sky at Night, PopSci)",
+  "background": {
+   "style": "planet",
+   "palette": "ice"
+  },
+  "hashtags": [
+   "#space",
+   "#moon",
+   "#astronomyfacts",
+   "#supermoon",
+   "#reels"
+  ],
+  "media_id": "18033571589920875",
+  "facebook": "video 1449124950230396, post 1432631699942222_122095417149575923",
+  "youtube": "https://www.youtube.com/watch?v=i9b55diOX4o",
+  "tiktok": {
+   "status": "scheduled",
+   "date": "2026-12-18T17:00Z",
+   "id": "452572686",
+   "via": "metricool backlog"
+  }
+ },
+ {
+  "date": "2026-12-03T14:12Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_1407_moon_breathing.mp4",
+  "topic": "calm: viral TikTok 'Moon Breathing' (Chandra Bhedana, left-nostril breathing) for sleep on long December nights; right thumb closes right nostril, breathe in/out slowly through left, start 1 min build to 5 (Marie Claire UK, T3)",
+  "background": {
+   "style": "flow",
+   "palette": "ocean"
+  },
+  "hashtags": [
+   "#mindfulness",
+   "#sleepbetter",
+   "#breathingexercise",
+   "#moonbreathing",
+   "#relaxingvideos"
+  ],
+  "media_id": "18170937619489706",
+  "permalink": "https://www.instagram.com/reel/DgfUH1YhFsE/",
+  "facebook": "video 2176607463242030, post 1432631699942222_122095446171575923",
+  "youtube": "error: HTTP 400 exceeded the number of videos they may upload (backlog retry 2026-12-04T14:25Z, still pending)",
+  "tiktok": "skipped (cadence)",
+  "error": null
+ },
+ {
+  "date": "2026-12-03T15:15Z",
+  "theme": "facts",
+  "file": "reels/reel_20261203_1515_moon_venus_dawn.mp4",
+  "topic": "Crescent Moon meets Venus and Spica before sunrise Dec 4-5, 2026 (High Point Scientific Dec 2026 sky guide; Farmers' Almanac: Venus the Morning Star all month); Venus hottest planet ~900 F, day longer than its year (NASA)",
+  "background": {
+   "style": "planet",
+   "palette": "earth"
+  },
+  "hashtags": [
+   "#universe",
+   "#nightsky",
+   "#spacefacts",
+   "#venus",
+   "#sciencereels"
+  ],
+  "media_id": null,
+  "instagram": "unconfirmed: create_video_post timed out at 60s; not in cached media list yet, not retried to avoid a double post",
+  "facebook": "video 1457017006069885, post 1432631699942222_122095483059575923",
+  "youtube": "https://www.youtube.com/watch?v=wfQysmXJh38 (backlog, scheduled public 2026-12-04T20:36Z)",
+  "tiktok": "skipped (cadence)",
+  "error": null
+ },
+ {
+  "date": "2026-12-03T16:12Z",
+  "theme": "calm",
+  "file": "reels/reel_20261203_1607_five_finger_breathing.mp4",
+  "topic": "calm: Five Finger Breathing / five finger relaxation for December stress: trace one hand with the other index finger, inhale up each finger, exhale down (Cleveland Clinic; Healio Nov 20 2026; Bustle/Glam TikTok trend)",
+  "background": {
+   "style": "aurora",
+   "palette": "cyan"
+  },
+  "hashtags": [
+   "#selfcare",
+   "#mentalhealth",
+   "#stressrelief",
+   "#fivefingerbreathing",
+   "#calmvibes"
+  ],
+  "media_id": "18101284100663655",
+  "facebook": "video 995496989850072, post 1432631699942222_122095518333575923",
+  "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (unverified channel daily cap)",
+  "tiktok": "skipped (cadence)",
+  "error": null
+ },
+ {
+  "date": "2026-12-03T17:15Z",
+  "theme": "facts",
+  "format": "quiz question with the answer at the end",
+  "file": "reels/reel_20261203_1715_five_planet_arc.mp4",
+  "topic": "late-December 2026 evening planet parade: after ~10 p.m. Mars, Jupiter, Uranus, Saturn, Neptune form an arc across half the sky; Mars and Jupiter near Regulus in Leo (east), Saturn southwest with Neptune below, Uranus high south, Uranus/Neptune need binoculars (National Geographic Dec 2026 sky guide; BBC Sky at Night Magazine)",
+  "hook": "Quick quiz: how many planets share the sky this December?",
+  "background": {
+   "style": "planet",
+   "palette": "mars"
+  },
+  "hashtags": [
+   "#astronomy",
+   "#nightsky",
+   "#astrophysics",
+   "#planetparade",
+   "#sciencereels"
+  ],
+  "media_id": "18129462718905927",
+  "facebook": "video 4092001917608225, post 1432631699942222_122095565595575923",
+  "youtube": "https://www.youtube.com/watch?v=cGZa4ZOFHqw (backlog, scheduled public 2026-12-04T22:36Z)",
+  "tiktok": "skipped (cadence)"
+ },
+ {
+  "date": "2026-12-03T18:07Z",
+  "theme": "calm",
+  "format": "single fact explained in steps",
+  "file": "reels/reel_20261203_1807_muscle_release.mp4",
+  "topic": "calm: progressive muscle relaxation (Jacobson, 1920s) for holiday stress: tense each group 5 s on inhale, release 5-10 s on exhale, toes up to forehead (Cleveland Clinic)",
+  "hook": "Squeeze your muscles to let go of holiday stress",
+  "background": {
+   "style": "flow",
+   "palette": "dawn"
+  },
+  "hashtags": [
+   "#meditation",
+   "#innerpeace",
+   "#sleepbetter",
+   "#progressivemusclerelaxation",
+   "#relaxingvideos"
+  ],
+  "media_id": "18124592401969328",
+  "facebook": "video 2228732758057872, post 1432631699942222_122095597203575923",
+  "youtube": "error: HTTP 400 user has exceeded the number of videos they may upload (skipped)",
+  "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
+ },
+ {
+  "date": "2026-12-03T18:50Z",
+  "theme": "relatable",
+  "format": "numbered stages list",
+  "file": "reels/reel_20261203_1848_five_stages_of_december.mp4",
+  "topic": "The 5 stages of December (optimism, party mode, broke, panic, new year new me): '5 Stages' Reel trend, Swiss Motion style made with Lemo-Opuscar; one-off manual post requested by Miir, not part of the hourly job",
+  "hook": "The 5 stages of December",
+  "background": {
+   "style": "swiss-motion (lemo-opuscar)",
+   "palette": "paper/red"
+  },
+  "hashtags": [
+   "#december",
+   "#endofyear",
+   "#relatable",
+   "#newyearnewme",
+   "#reels"
+  ],
+  "media_id": null,
+  "instagram": "posted (create_video_post timed out at 60s, but Miir confirmed the reel is live in the app; media_id not yet known)",
+  "facebook": "not posted (Instagram only)",
+  "youtube": "not posted",
+  "tiktok": "not posted",
+  "error": null
+ },
+ {
+  "date": "2026-12-03T22:05Z",
+  "theme": "facts",
+  "format": "POV/second-person story",
+  "file": "reels/reel_20261203_2205_europa_clipper_slingshot.mp4",
+  "topic": "NASA Europa Clipper Earth gravity-assist flyby today (Dec 3 2026): ~3,200 km (2,000 mi) from Earth; with earlier Mars flyby gives energy to reach Jupiter; arrives April 2030, nearly 50 Europa flybys; goal: could the ocean under Europa's ice support life (NASA mission timeline, Wikipedia, Starlust)",
+  "hook": "Today a NASA probe used Earth as a slingshot",
+  "background": {
+   "style": "warp",
+   "palette": "blue"
+  },
+  "hashtags": [
+   "#space",
+   "#nasa",
+   "#cosmos",
+   "#europaclipper",
+   "#reels"
+  ],
+  "media_id": "18142158674532831",
+  "facebook": "video 2105753840078050, post 1432631699942222_122095722021575923",
+  "youtube": "https://www.youtube.com/watch?v=yG2Sb6qj70s (backlog, scheduled public 2026-12-04T21:36Z)",
+  "tiktok": "skipped (cadence: December Metricool quota used by backlog)",
+  "note": "run started 20:06 UTC, cut off by an API limit, resumed 22:01 UTC"
+ },
+ {
+  "date": "2026-12-04T09:43Z",
+  "theme": "calm",
+  "format": "guided moment",
+  "file": "reels/reel_20261204_0935_winter_awe_walk.mp4",
+  "topic": "calm: winter 'awe walk' (UCSF study, Emotion 2020, Sturm et al.: older adults, 15-min outdoor walk weekly for 8 weeks; awe group told to look for awe and go somewhere new; more joy, gratitude, compassion, less daily distress; per Harvard Health, BPS Research Digest)",
+  "hook": "Scientists tested a 15-minute 'awe walk'",
+  "background": {
+   "style": "aurora",
+   "palette": "green"
+  },
+  "hashtags": [
+   "#mindfulness",
+   "#slowliving",
+   "#mentalhealth",
+   "#awewalk",
+   "#calmvibes"
+  ],
+  "media_id": "18121754530998954",
+  "facebook": "1432631699942222_122096077635575923",
+  "youtube": "error: The user has exceeded the number of videos they may upload (skipped)",
+  "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
+ },
+ {
+  "date": "2026-12-04T11:20Z",
+  "theme": "facts",
+  "format": "myth vs fact",
+  "file": "reels/reel_20261204_1115_solstice_myths.mp4",
+  "topic": "December 21 2026 winter solstice myths: Earth is closest to the Sun in early January (~147M km vs ~152M km in July), seasons come from Earth's 23.4 deg axial tilt, north leans farthest away on Dec 21 while the south has summer (NASA Space Place, Scientific American, EarthSky, PopSci and RMG Dec 2026 sky guides)",
+  "background": {
+   "style": "planet",
+   "palette": "earth"
+  },
+  "hashtags": [
+   "#universe",
+   "#sciencefacts",
+   "#spacefacts",
+   "#wintersolstice",
+   "#reels"
+  ],
+  "media_id": "18109206215143538",
+  "permalink": "https://www.instagram.com/reel/DghkuYlSfKq/",
+  "facebook": "4209935839306448 (post 1432631699942222_122096126613575923)",
+  "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
+  "tiktok": "skipped (cadence: December Metricool posts used by backlog)"
+ },
+ {
+  "date": "2026-12-04T12:20Z",
+  "theme": "calm",
+  "format": "this or that comparison",
+  "file": "reels/reel_20261204_1210_screen_vs_candle.mp4",
+  "topic": "calm: light and sleep on long December evenings, screen glow vs candle/dim warm light (Harvard study: blue light suppressed melatonin ~2x as long as green, shifted circadian rhythm 3 h vs 1.5 h; Harvard Health tips: avoid bright screens 2-3 h before bed, dim red night lights); tied to the 'dark showering' low-light trend",
+  "background": {
+   "style": "flow",
+   "palette": "dawn"
+  },
+  "hashtags": [
+   "#selfcare",
+   "#sleepbetter",
+   "#calmmind",
+   "#bluelight",
+   "#relaxingvideos"
+  ],
+  "media_id": "18103424912086919",
+  "facebook": {
+   "video_id": "1463466158633060",
+   "post_id": "1432631699942222_122096151723575923"
+  },
+  "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
+  "tiktok": "skipped (cadence, December Metricool quota used by backlog)"
+ },
+ {
+  "date": "2026-12-04T13:11Z",
+  "theme": "facts",
+  "format": "countdown",
+  "file": "reels/reel_20261204_1315_orion_nebula_countdown.mp4",
+  "topic": "Orion Nebula (M42) to find during the Dec 8-9 2026 new moon: closest large star-forming region, ~1,500 ly (NASA Hubble M42 page); naked-eye fuzzy glow below Orion's Belt; Hubble 2006 view showed 3,000+ stars, ~2 million years old (Space.com citing ESA/JPL); protoplanetary disks may be forming planets (NASA); new moon date per National Geographic Dec 2026 sky guide",
+  "hook": "Next week's new moon unlocks a star nursery",
+  "background": {
+   "style": "nebula",
+   "palette": "violet"
+  },
+  "hashtags": [
+   "#astronomy",
+   "#cosmos",
+   "#astrophysics",
+   "#orionnebula",
+   "#sciencereels"
+  ],
+  "media_id": "17944841616400960",
+  "permalink": "https://www.instagram.com/reel/Dghx6Efz4TD/",
+  "note": "create_video_post timed out at 60s but published; verified via get_data before any retry",
+  "facebook": "video 2365748607557137, post 1432631699942222_122096180799575923",
+  "youtube": "https://www.youtube.com/watch?v=gh6cXrwXo0A",
+  "tiktok": "skipped (cadence: December Metricool posts used by backlog)"
+ },
+ {
+  "date": "2026-12-04T14:15Z",
+  "theme": "money",
+  "format": "money can't buy happiness, but... list",
+  "file": "reels/reel_20261204_1415_money_buy_happiness.mp4",
+  "topic": "money and happiness research for holiday spending season: prosocial spending (Dunn, Aknin & Norton, Science 2008: $5 or $20 spent on others made people happier that day; NPR), buying time (Whillans et al., PNAS 2017, 6,000+ people; time-saving purchases linked to more life satisfaction), experiences vs things (Cornell, Van Boven & Gilovich); Deloitte 2026 holiday forecast $1,654 per household, up 4% (press release Oct 15 2026); trending 'Money can't buy happiness, but it can buy you...' format",
+  "background": {
+   "style": "warp",
+   "palette": "gold"
+  },
+  "hashtags": [
+   "#money",
+   "#personalfinance",
+   "#financialliteracy",
+   "#moneymindset",
+   "#reels"
+  ],
+  "media_id": "18160925077519224",
+  "facebook": "reel 1129915059916326 (post 1432631699942222_122096214177575923)",
+  "youtube": "https://www.youtube.com/watch?v=HDy32B8TCgQ",
+  "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
+ },
+ {
+  "date": "2026-12-04T15:20Z",
+  "theme": "science",
+  "format": "quiz question with the answer at the end",
+  "file": "reels/reel_20261204_1515_why_snow_is_white.mp4",
+  "topic": "winter science quiz: why snow is white though ice is clear (irregular crystals scatter all visible wavelengths in all directions, Live Science citing Caltech's Kenneth Libbrecht); snowflakes form as water vapor condenses on a particle and have six sides because ice's crystal structure is six-sided (NOAA SciJinks)",
+  "hook": "Ice is clear. So why is snow white?",
+  "background": {
+   "style": "nebula",
+   "palette": "teal"
+  },
+  "hashtags": [
+   "#science",
+   "#didyouknow",
+   "#physics",
+   "#snowflakes",
+   "#sciencereels"
+  ],
+  "media_id": "18080894198444659",
+  "facebook": {
+   "video_id": "1470468464482339",
+   "post_id": "1432631699942222_122096258181575923"
+  },
+  "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
+  "tiktok": "skipped (cadence)"
+ }
 ]
