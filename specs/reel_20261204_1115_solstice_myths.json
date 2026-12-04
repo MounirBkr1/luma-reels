@@ -1,0 +1,9 @@
+{"name": "reel_20261204_1115_solstice_myths", "duration": 26,
+ "background": {"style": "planet", "palette": "earth"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Winter officially starts December 21", "Bold", 82, "white"], ["2 myths, busted", "Bold", 96, "gold"]]},
+  {"start": 3.6, "end": 9.2, "blocks": [["MYTH", "Bold", 110, "gold"], ["Winter is cold because Earth is far from the Sun", "SemiBold", 64, "white"], ["FACT: Earth is closest to the Sun in early January", "SemiBold", 60, "gold"]]},
+  {"start": 9.2, "end": 14.6, "blocks": [["About 147 million km in January", "SemiBold", 66, "white"], ["about 152 million km in July", "SemiBold", 66, "white"], ["Distance barely matters", "Bold", 70, "gold"]]},
+  {"start": 14.6, "end": 20.0, "blocks": [["MYTH", "Bold", 110, "gold"], ["The Sun gets weaker in winter", "SemiBold", 64, "white"], ["FACT: Earth is tilted 23.4 degrees. On Dec 21 the north leans farthest away", "SemiBold", 58, "gold"]]},
+  {"start": 20.0, "end": 26, "blocks": [["At that same moment it is summer in the south", "SemiBold", 66, "white"], ["Which myth did you believe?", "Bold", 76, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
