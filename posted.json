@@ -440,5 +440,28 @@
   "facebook": "1432631699942222_122096077635575923",
   "youtube": "error: The user has exceeded the number of videos they may upload (skipped)",
   "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
+ },
+ {
+  "date": "2026-12-04T11:20Z",
+  "theme": "facts",
+  "format": "myth vs fact",
+  "file": "reels/reel_20261204_1115_solstice_myths.mp4",
+  "topic": "December 21 2026 winter solstice myths: Earth is closest to the Sun in early January (~147M km vs ~152M km in July), seasons come from Earth's 23.4 deg axial tilt, north leans farthest away on Dec 21 while the south has summer (NASA Space Place, Scientific American, EarthSky, PopSci and RMG Dec 2026 sky guides)",
+  "background": {
+   "style": "planet",
+   "palette": "earth"
+  },
+  "hashtags": [
+   "#universe",
+   "#sciencefacts",
+   "#spacefacts",
+   "#wintersolstice",
+   "#reels"
+  ],
+  "media_id": "18109206215143538",
+  "permalink": "https://www.instagram.com/reel/DghkuYlSfKq/",
+  "facebook": "4209935839306448 (post 1432631699942222_122096126613575923)",
+  "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
+  "tiktok": "skipped (cadence: December Metricool posts used by backlog)"
  }
 ]
