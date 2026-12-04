@@ -488,5 +488,30 @@
   },
   "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
   "tiktok": "skipped (cadence, December Metricool quota used by backlog)"
+ },
+ {
+  "date": "2026-12-04T13:11Z",
+  "theme": "facts",
+  "format": "countdown",
+  "file": "reels/reel_20261204_1315_orion_nebula_countdown.mp4",
+  "topic": "Orion Nebula (M42) to find during the Dec 8-9 2026 new moon: closest large star-forming region, ~1,500 ly (NASA Hubble M42 page); naked-eye fuzzy glow below Orion's Belt; Hubble 2006 view showed 3,000+ stars, ~2 million years old (Space.com citing ESA/JPL); protoplanetary disks may be forming planets (NASA); new moon date per National Geographic Dec 2026 sky guide",
+  "hook": "Next week's new moon unlocks a star nursery",
+  "background": {
+   "style": "nebula",
+   "palette": "violet"
+  },
+  "hashtags": [
+   "#astronomy",
+   "#cosmos",
+   "#astrophysics",
+   "#orionnebula",
+   "#sciencereels"
+  ],
+  "media_id": "17944841616400960",
+  "permalink": "https://www.instagram.com/reel/Dghx6Efz4TD/",
+  "note": "create_video_post timed out at 60s but published; verified via get_data before any retry",
+  "facebook": "video 2365748607557137, post 1432631699942222_122096180799575923",
+  "youtube": "https://www.youtube.com/watch?v=gh6cXrwXo0A",
+  "tiktok": "skipped (cadence: December Metricool posts used by backlog)"
  }
 ]
