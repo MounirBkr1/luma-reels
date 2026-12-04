@@ -463,5 +463,30 @@
   "facebook": "4209935839306448 (post 1432631699942222_122096126613575923)",
   "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
   "tiktok": "skipped (cadence: December Metricool posts used by backlog)"
+ },
+ {
+  "date": "2026-12-04T12:20Z",
+  "theme": "calm",
+  "format": "this or that comparison",
+  "file": "reels/reel_20261204_1210_screen_vs_candle.mp4",
+  "topic": "calm: light and sleep on long December evenings, screen glow vs candle/dim warm light (Harvard study: blue light suppressed melatonin ~2x as long as green, shifted circadian rhythm 3 h vs 1.5 h; Harvard Health tips: avoid bright screens 2-3 h before bed, dim red night lights); tied to the 'dark showering' low-light trend",
+  "background": {
+   "style": "flow",
+   "palette": "dawn"
+  },
+  "hashtags": [
+   "#selfcare",
+   "#sleepbetter",
+   "#calmmind",
+   "#bluelight",
+   "#relaxingvideos"
+  ],
+  "media_id": "18103424912086919",
+  "facebook": {
+   "video_id": "1463466158633060",
+   "post_id": "1432631699942222_122096151723575923"
+  },
+  "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
+  "tiktok": "skipped (cadence, December Metricool quota used by backlog)"
  }
 ]
