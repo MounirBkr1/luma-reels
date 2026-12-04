@@ -1,0 +1,10 @@
+{"name": "reel_20261204_1315_orion_nebula_countdown", "duration": 26,
+ "background": {"style": "nebula", "palette": "violet"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Next week's new moon", "Bold", 84, "white"], ["unlocks a star nursery", "Bold", 90, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["3", "Bold", 150, "gold"], ["The Orion Nebula is the closest big star factory to Earth.", "SemiBold", 70, "white"], ["About 1,500 light-years away", "Medium", 56, "gold"]]},
+  {"start": 8.6, "end": 13.6, "blocks": [["2", "Bold", 150, "gold"], ["You can see it with no telescope:", "SemiBold", 70, "white"], ["a fuzzy glow just below Orion's Belt", "Medium", 58, "gold"]]},
+  {"start": 13.6, "end": 18.6, "blocks": [["1", "Bold", 150, "gold"], ["Hubble counted over 3,000 stars inside it.", "SemiBold", 70, "white"], ["Many are only about 2 million years old", "Medium", 56, "gold"]]},
+  {"start": 18.6, "end": 22.6, "blocks": [["0", "Bold", 150, "gold"], ["Around some newborn stars, dusty disks may be building new planets.", "SemiBold", 66, "white"]]},
+  {"start": 22.6, "end": 26, "blocks": [["Look up on December 8-9", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
