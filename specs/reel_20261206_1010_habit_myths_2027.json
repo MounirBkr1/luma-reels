@@ -1,0 +1,9 @@
+{"name": "reel_20261206_1010_habit_myths_2027", "duration": 27,
+ "background": {"style": "warp", "palette": "gold"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["26 days until 2027.", "Bold", 92, "white"], ["3 habit myths to drop first", "Bold", 80, "gold"]]},
+  {"start": 3.6, "end": 9.2, "blocks": [["Myth: 21 days", "Bold", 96, "gold"], ["A UCL study found new habits took 66 days on average to feel automatic.", "SemiBold", 64, "white"], ["Some took 18 days, some far longer.", "SemiBold", 60, "gold"]]},
+  {"start": 9.2, "end": 14.6, "blocks": [["Myth: one miss ruins it", "Bold", 88, "gold"], ["In the same study, missing a single day did not really set people back.", "SemiBold", 64, "white"], ["Just come back tomorrow.", "SemiBold", 60, "gold"]]},
+  {"start": 14.6, "end": 20.6, "blocks": [["Myth: quitting works best", "Bold", 84, "gold"], ["In a year-long study of New Year's resolutions, goals to start something worked better than goals to stop.", "SemiBold", 62, "white"], ["About 59% vs 47% success.", "SemiBold", 62, "gold"]]},
+  {"start": 20.6, "end": 27, "blocks": [["Start one small habit today.", "Bold", 82, "white"], ["Your winter arc begins now.", "SemiBold", 66, "gold"], ["Follow for more light", "Medium", 54, "white"]]}
+ ]}
