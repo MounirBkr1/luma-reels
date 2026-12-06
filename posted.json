@@ -639,5 +639,28 @@
   "facebook": "1432631699942222_122098126509575923",
   "youtube": "error: Windsor daily YouTube upload capacity used up (resets midnight Pacific)",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-06T19:00Z",
+  "theme": "space",
+  "trend": "holiday 'POV' reels + astronauts spending the holidays in orbit",
+  "format": "POV story",
+  "file": "reels/reel_20261206_1900_iss_holidays_pov.mp4",
+  "topic": "POV: holidays on the ISS: ~5 miles (8 km) per second, orbit every 90 min, 16 sunrises/sunsets a day, 109 m long (almost a football field), Moon-and-back distance per day (NASA ISS facts and figures)",
+  "background": {
+   "style": "planet",
+   "palette": "earth"
+  },
+  "hashtags": [
+   "#space",
+   "#astronaut",
+   "#nasa",
+   "#internationalspacestation",
+   "#sciencereels"
+  ],
+  "media_id": "18128701465700981",
+  "facebook": "2194631684595362 (post 1432631699942222_122098210047575923)",
+  "youtube": "error: Windsor daily YouTube upload capacity used up (resets midnight Pacific)",
+  "tiktok": "skipped (December quota)"
  }
 ]
