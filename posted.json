@@ -615,5 +615,29 @@
   "facebook": "1200628882632817 (post 1432631699942222_122098017213575923)",
   "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-06T17:05Z",
+  "theme": "trend",
+  "trend": "animal facts / nature 'did you know' reels; winter survival",
+  "format": "mini-story",
+  "file": "reels/reel_20261206_1700_frozen_frog.mp4",
+  "topic": "wood frog freezes in Alaska winter: heart stops, no breathing, eyes turn white (NPS Gates of the Arctic); up to 60% of body freezes for as long as 7 months, glucose up to 10x normal as cryoprotectant (Audubon); thaws inside out, heart restarts first (NPS)",
+  "hook": "Every winter in Alaska, this animal's heart stops.",
+  "background": {
+   "style": "aurora",
+   "palette": "cyan"
+  },
+  "hashtags": [
+   "#nature",
+   "#animalfacts",
+   "#wildlife",
+   "#woodfrog",
+   "#sciencereels"
+  ],
+  "media_id": "18423178411158562",
+  "facebook": "1432631699942222_122098126509575923",
+  "youtube": "error: Windsor daily YouTube upload capacity used up (resets midnight Pacific)",
+  "tiktok": "skipped (December quota)"
  }
 ]
