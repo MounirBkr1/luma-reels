@@ -1,0 +1,10 @@
+{"name": "reel_20261206_1900_iss_holidays_pov", "duration": 26,
+ "background": {"style": "planet", "palette": "earth"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["POV: you spend the holidays", "Bold", 84, "white"], ["on the Space Station", "Bold", 92, "gold"]]},
+  {"start": 3.6, "end": 8.4, "blocks": [["Your home flies at", "SemiBold", 66, "white"], ["5 miles every second", "Bold", 96, "gold"], ["that's about 8 km per second", "SemiBold", 58, "white"]]},
+  {"start": 8.4, "end": 13.2, "blocks": [["You circle Earth every 90 minutes", "SemiBold", 68, "white"], ["16 sunrises", "Bold", 104, "gold"], ["and 16 sunsets a day", "SemiBold", 70, "white"]]},
+  {"start": 13.2, "end": 18.0, "blocks": [["Your house is 109 meters long", "SemiBold", 70, "white"], ["almost a full", "SemiBold", 66, "white"], ["football field", "Bold", 100, "gold"]]},
+  {"start": 18.0, "end": 22.4, "blocks": [["In one day you travel as far as", "SemiBold", 66, "white"], ["the Moon and back", "Bold", 96, "gold"]]},
+  {"start": 22.4, "end": 26, "blocks": [["Would you spend New Year up there?", "Bold", 76, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
