@@ -592,5 +592,28 @@
   },
   "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload.",
   "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
+ },
+ {
+  "date": "2026-12-06T14:56Z",
+  "theme": "birthday",
+  "format": "single mind-blowing fact in steps",
+  "file": "reels/reel_20261206_1500_birthday_paradox.mp4",
+  "topic": "birthday paradox: 23 people give a better than 50/50 chance two share a birthday (253 pairs); 70 people 99.9% (Wikipedia Birthday problem, Scientific American)",
+  "hook": "How many people do you need to share a birthday?",
+  "background": {
+   "style": "nebula",
+   "palette": "fire"
+  },
+  "hashtags": [
+   "#birthday",
+   "#funfacts",
+   "#mathfacts",
+   "#birthdayparadox",
+   "#reels"
+  ],
+  "media_id": "18080242085581950",
+  "facebook": "1200628882632817 (post 1432631699942222_122098017213575923)",
+  "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
+  "tiktok": "skipped (December quota)"
  }
 ]
