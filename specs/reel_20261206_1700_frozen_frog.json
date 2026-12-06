@@ -1,0 +1,10 @@
+{"name": "reel_20261206_1700_frozen_frog", "duration": 27,
+ "background": {"style": "aurora", "palette": "cyan"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Every winter in Alaska,", "Bold", 84, "white"], ["this animal's heart stops.", "Bold", 90, "gold"]]},
+  {"start": 3.6, "end": 8.8, "blocks": [["No heartbeat.", "Bold", 96, "gold"], ["No breathing. Its eyes turn white.", "SemiBold", 70, "white"]]},
+  {"start": 8.8, "end": 14.0, "blocks": [["Up to 60%", "Bold", 130, "gold"], ["of its body freezes solid, for as long as 7 months.", "SemiBold", 68, "white"]]},
+  {"start": 14.0, "end": 19.4, "blocks": [["Then spring comes.", "Bold", 90, "white"], ["It thaws from the inside out. The heart starts first.", "SemiBold", 66, "gold"]]},
+  {"start": 19.4, "end": 23.6, "blocks": [["It's the wood frog.", "Bold", 96, "gold"], ["Up to 10x more sugar in its body acts as antifreeze.", "SemiBold", 64, "white"]]},
+  {"start": 23.6, "end": 27, "blocks": [["Which animal should we cover next?", "Bold", 76, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
