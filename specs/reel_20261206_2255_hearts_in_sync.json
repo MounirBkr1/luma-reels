@@ -1,0 +1,10 @@
+{"name": "reel_20261206_2255_hearts_in_sync", "duration": 25,
+ "background": {"style": "flow", "palette": "lavender"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Cuffing season science:", "Bold", 80, "white"], ["your hearts may sync", "Bold", 92, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["UC Davis tested", "SemiBold", 70, "white"], ["32 couples", "Bold", 130, "gold"], ["sitting quietly, a few feet apart.", "SemiBold", 64, "white"]]},
+  {"start": 8.6, "end": 13.6, "blocks": [["No talking.", "Bold", 90, "white"], ["No touching.", "Bold", 90, "gold"], ["Just heart and breathing monitors.", "SemiBold", 64, "white"]]},
+  {"start": 13.6, "end": 18.6, "blocks": [["Their heart rates synced.", "Bold", 80, "white"], ["They breathed in and out together.", "SemiBold", 66, "gold"]]},
+  {"start": 18.6, "end": 21.8, "blocks": [["Paired with strangers?", "Bold", 80, "white"], ["No sync.", "Bold", 110, "gold"]]},
+  {"start": 21.8, "end": 25, "blocks": [["Send this to the heart", "Bold", 76, "white"], ["that beats with yours", "Bold", 80, "gold"], ["Follow for more light", "Medium", 54, "white"]]}
+ ]}
