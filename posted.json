@@ -566,5 +566,31 @@
   },
   "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload",
   "tiktok": "skipped (cadence)"
+ },
+ {
+  "date": "2026-12-06T10:15Z",
+  "theme": "newyear",
+  "format": "myth vs fact",
+  "file": "reels/reel_20261206_1010_habit_myths_2027.mp4",
+  "topic": "26 days until 2027: 3 habit myths. 21-day myth (Maltz 1960) vs UCL Lally et al. study: 66 days average to automaticity, range 18 to ~254; missing one day did not significantly affect habit formation (UCL news 2009, UCL BSH blog 2012). Approach vs avoidance resolutions: 58.9% vs 47.1% successful (Oscarsson et al., PLOS ONE 2020, Stockholm Univ., 1,066 participants). Tied to 'winter arc' trend.",
+  "background": {
+   "style": "warp",
+   "palette": "gold"
+  },
+  "hashtags": [
+   "#newyear",
+   "#newyearsresolution",
+   "#goals2027",
+   "#habits",
+   "#reels"
+  ],
+  "media_id": null,
+  "error": "instagram: luma.ne.world is inactive in Windsor (reason: password_changed); needs reconnect. Not posted. (Only other IG in Windsor is miss_carmene_1, not used.)",
+  "facebook": {
+   "video_id": "1658807082382788",
+   "post_id": "1432631699942222_122097797391575923"
+  },
+  "youtube": "error: HTTP 400 The user has exceeded the number of videos they may upload.",
+  "tiktok": "skipped (cadence: December Metricool quota used by backlog)"
  }
 ]
