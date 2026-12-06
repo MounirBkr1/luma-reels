@@ -16,3 +16,10 @@ Styles and palettes (`tools/backgrounds.py`):
 - `planet` (earth, mars, ice): sunrise over a planet from orbit. Earth, Moon, planets, missions, ISS.
 - `flow` (dawn, ocean, lavender): silky light ribbons and rising bokeh. Calm/breathing reels.
 Text slides up as it fades in, and a soft dark band keeps it readable. A 25 s reel renders in about 70 s.
+
+## Music
+Every spec render gets a new procedurally generated track (`tools/music.py`, royalty-free, no downloads).
+Set `"theme"` in the spec; the renderer picks a mood for that theme (lofi, upbeat_pluck, acoustic, piano_arp, music_box,
+synthwave, cinematic, dreamy_pad, ambient_space, warm_keys), never the same mood as the last 3 reels and never a
+mood+key+progression combo already used, reading `"music"` entries in `posted.json`. It prints `MUSIC: {...}` and writes
+`reels/<name>.music.json`; copy that object into the reel's posted.json entry as `"music"`.

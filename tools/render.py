@@ -1,4 +1,5 @@
 import sys, os, math, subprocess, wave
+from json import dumps as json_dumps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -150,9 +151,16 @@ A3, C4, E4, F3, A4, G3, B3, D4, G4, C5 = 220, 261.63, 329.63, 174.61, 440, 196, 
 CHORDS = [[A3, C4, E4], [F3, A3, C4, E4], [C4, E4, G4], [G3, B3, D4]]
 
 
+MUSIC = None  # set by "spec" mode: dict from tools/music.py; None = old pad
+
+
 def encode(name, dur, frame_fn):
     wav = f"{OUT}/{name}.wav"
-    pad_audio(wav, dur, CHORDS)
+    if MUSIC:
+        import music
+        print("MUSIC:", json_dumps(MUSIC), music.render(wav, dur, MUSIC), flush=True)
+    else:
+        pad_audio(wav, dur, CHORDS)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-profile:v", "high",
                           "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", f"{OUT}/{name}.mp4"], stdin=subprocess.PIPE)
@@ -280,5 +288,14 @@ elif sys.argv[1] == "spec":
     import json
     spec = json.load(open(sys.argv[3]))
     cmap = {"white": WHITE, "gold": GOLD, "soft": SOFT}
+    # Music: spec "music" = {"mood","key","prog","bpm","seed"} or {"theme": ...}; default = a fresh
+    # track for spec "theme" that differs from every "music" entry in posted.json.
+    import music as _music
+    _m = spec.get("music") or {}
+    if not all(k in _m for k in ("mood", "key", "prog", "bpm", "seed")):
+        _root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        _m = _music.pick(_m.get("theme") or spec.get("theme"), _music.load_posted(_root))
+    MUSIC = _m
+    json.dump(_m, open(f"{OUT}/{spec['name']}.music.json", "w"))
     segs = [(s["start"], s["end"], [(t, wt, int(sz), cmap.get(c, WHITE)) for t, wt, sz, c in s["blocks"]], s.get("cy", 760)) for s in spec["segments"]]
     slideshow(spec["name"], segs, float(spec["duration"]), spec.get("background"))
