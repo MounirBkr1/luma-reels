@@ -778,5 +778,35 @@
   "facebook": "2189173685016569",
   "youtube": "error: Windsor daily YouTube upload limit (1/day for team), resets midnight Pacific",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-07T18:58Z",
+  "theme": "love",
+  "trend": "'pebbling' love language (viral TikTok/Instagram term inspired by penguins: sending small gifts/memes to say 'I thought of you')",
+  "format": "POV story",
+  "file": "reels/reel_20261207_1900_penguin_pebbling.mp4",
+  "topic": "penguin pebbling: gentoo/Adelie/chinstrap penguins build nests from pebbles (lift eggs off frozen ground) and pass stones beak to beak to mates; humans' 'pebbling' named after it (Discover Wildlife/BBC; Psychology Today; avoided the unproven 'perfect pebble proposal' myth per Snopes)",
+  "background": {
+   "style": "aurora",
+   "palette": "pink"
+  },
+  "music": {
+   "mood": "piano_arp",
+   "key": "G",
+   "prog": "doo",
+   "bpm": 78,
+   "seed": 1762539096
+  },
+  "hashtags": [
+   "#love",
+   "#lovelanguage",
+   "#penguins",
+   "#pebbling",
+   "#reelsinstagram"
+  ],
+  "media_id": "18095474855292744",
+  "facebook": "1432631699942222_122099085111575923",
+  "youtube": "error: Windsor daily YouTube upload limit (1/day for team), resets midnight Pacific",
+  "tiktok": "skipped (December quota)"
  }
 ]
