@@ -716,5 +716,35 @@
   "facebook": "1432631699942222_122098751835575923",
   "youtube": "https://www.youtube.com/watch?v=m28k2xFNPUE",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-07T14:58Z",
+  "theme": "trend",
+  "trend": "holiday reindeer season / Arctic animal facts niche",
+  "format": "this-or-that comparison",
+  "file": "reels/reel_20261207_1500_reindeer_eyes.mp4",
+  "topic": "reindeer eyes change color: tapetum lucidum golden in summer, deep blue in winter, scattering more light onto photoreceptors for Arctic darkness (Jeffery et al., UCL & Univ. of Tromso, Proc. R. Soc. B 2013; Royal Society news; National Geographic)",
+  "background": {
+   "style": "nebula",
+   "palette": "teal"
+  },
+  "music": {
+   "mood": "lofi",
+   "key": "D#",
+   "prog": "pulse",
+   "bpm": 84,
+   "seed": 63604355
+  },
+  "hashtags": [
+   "#nature",
+   "#animalfacts",
+   "#arcticwildlife",
+   "#reindeer",
+   "#sciencereels"
+  ],
+  "media_id": "18399528580161312",
+  "facebook": "1432631699942222_122098908927575923",
+  "youtube": "https://www.youtube.com/watch?v=YzXzVbsupOU",
+  "tiktok": "skipped (December quota)"
  }
 ]
