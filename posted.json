@@ -685,5 +685,36 @@
   "facebook": "3494926607354214 (post 1432631699942222_122098319349575923)",
   "youtube": "error: Windsor daily YouTube upload capacity used up (resets midnight Pacific)",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-07T11:57Z",
+  "theme": "science",
+  "trend": "Spotify Wrapped 2026 (released Dec 2, 2026) / music-recap season",
+  "format": "numbered facts list",
+  "file": "reels/reel_20261207_1200_earworm_science.mp4",
+  "topic": "earworms (songs stuck in your head): Durham Univ. survey of ~3,000 people, Bad Romance most named, earworm songs fast, simple melodies with unexpected leaps (CBS News); Univ. of Reading study of 98 volunteers: chewing gum cut 'hearing' the song by one third (Reading press release 2015)",
+  "hook": "Wrapped season: why that song is stuck in your head",
+  "background": {
+   "style": "warp",
+   "palette": "blue"
+  },
+  "music": {
+   "mood": "upbeat_pluck",
+   "key": "G",
+   "prog": "pop",
+   "bpm": 104,
+   "seed": 587901464
+  },
+  "hashtags": [
+   "#music",
+   "#musicpsychology",
+   "#brainfacts",
+   "#earworm",
+   "#reels"
+  ],
+  "media_id": "17879468613650343",
+  "facebook": "1432631699942222_122098751835575923",
+  "youtube": "https://www.youtube.com/watch?v=m28k2xFNPUE",
+  "tiktok": "skipped (December quota)"
  }
 ]
