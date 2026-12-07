@@ -1,0 +1,10 @@
+{"name": "reel_20261207_1900_penguin_pebbling", "duration": 27, "theme": "love",
+ "background": {"style": "aurora", "palette": "pink"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["The love language", "Bold", 86, "white"], ["borrowed from penguins", "Bold", 90, "gold"]]},
+  {"start": 3.6, "end": 8.4, "blocks": [["POV:", "Bold", 120, "gold"], ["You are a gentoo penguin in Antarctica. No twigs here. Only stones.", "SemiBold", 68, "white"]]},
+  {"start": 8.4, "end": 13.2, "blocks": [["Pebbles build your nest", "Bold", 76, "gold"], ["and lift your eggs off the frozen ground.", "SemiBold", 68, "white"]]},
+  {"start": 13.2, "end": 18.0, "blocks": [["So you pass stones", "Bold", 76, "gold"], ["beak to beak to your partner on the nest.", "SemiBold", 68, "white"]]},
+  {"start": 18.0, "end": 22.6, "blocks": [["Humans call it pebbling", "Bold", 76, "gold"], ["a tiny gift, a meme, a song: I thought of you.", "SemiBold", 68, "white"]]},
+  {"start": 22.6, "end": 27, "blocks": [["Who sends you pebbles?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
