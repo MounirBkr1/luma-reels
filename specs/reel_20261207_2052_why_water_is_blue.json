@@ -1,0 +1,9 @@
+{"name": "reel_20261207_2052_why_water_is_blue", "duration": 25, "theme": "science",
+ "background": {"style": "warp", "palette": "blue"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Pantone's 2027 Color of the Year", "Bold", 80, "white"], ["is Aqua Splash.", "Bold", 90, "gold"], ["So why is water blue?", "Bold", 80, "white"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["MYTH", "Bold", 120, "gold"], ["The sea is blue only because it reflects the sky.", "SemiBold", 70, "white"]]},
+  {"start": 8.6, "end": 13.8, "blocks": [["FACT", "Bold", 120, "gold"], ["Water itself absorbs red light and lets blue light through.", "SemiBold", 70, "white"]]},
+  {"start": 13.8, "end": 19, "blocks": [["FACT", "Bold", 120, "gold"], ["The cause is how water molecules vibrate, a rare color source in nature.", "SemiBold", 66, "white"]]},
+  {"start": 19, "end": 25, "blocks": [["A glass looks clear. A few meters of water look blue.", "Bold", 72, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
