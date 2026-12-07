@@ -1,0 +1,10 @@
+{"name": "reel_20261207_1700_card_vs_cash_quiz", "duration": 26, "theme": "money",
+ "background": {"style": "warp", "palette": "gold"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Is girl math", "Bold", 84, "white"], ["actually real science?", "Bold", 88, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["QUIZ", "Bold", 120, "gold"], ["MIT ran an auction", "SemiBold", 70, "white"], ["for Boston Celtics tickets.", "SemiBold", 66, "white"]]},
+  {"start": 8.6, "end": 13.6, "blocks": [["Half could pay only in cash.", "SemiBold", 68, "white"], ["Half could pay by credit card.", "SemiBold", 68, "white"], ["Who bid more?", "Bold", 90, "gold"]]},
+  {"start": 13.6, "end": 18.6, "blocks": [["ANSWER", "Bold", 120, "gold"], ["The card group.", "Bold", 80, "white"], ["Their average bid was", "SemiBold", 66, "white"], ["nearly twice as high.", "Bold", 80, "gold"]]},
+  {"start": 18.6, "end": 22.6, "blocks": [["Cash feels like a loss.", "SemiBold", 68, "white"], ["A card hides it.", "SemiBold", 68, "white"], ["Economists call it", "SemiBold", 62, "white"], ["mental accounting.", "Bold", 80, "gold"]]},
+  {"start": 22.6, "end": 26, "blocks": [["Did you guess right?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
