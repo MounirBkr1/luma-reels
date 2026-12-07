@@ -838,5 +838,36 @@
   "facebook": "video 3332461146938274, post 1432631699942222_122099158611575923",
   "youtube": "error: Windsor daily YouTube upload limit (1/day per team) reached",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-07T22:58Z",
+  "theme": "calm",
+  "trend": "TikTok 'cozymaxxing' cozy self-care trend (Healthline, Bustle, Dec 2026)",
+  "format": "countdown",
+  "file": "reels/reel_20261207_2300_cozymaxxing_science.mp4",
+  "topic": "cozymaxxing backed by science: warm bath/shower 1-2 h before bed at 104-109F (40-43C), fall asleep ~10 min faster (UT Austin, Sleep Medicine Reviews 2019); warm hands/feet (distal vasodilation) best predictor of rapid sleep onset (Krauchi et al., Nature 1999); bedroom ~65F/18.3C (Sleep Foundation)",
+  "hook": "Cozymaxxing tonight? 3 cozy habits science backs",
+  "background": {
+   "style": "flow",
+   "palette": "dawn"
+  },
+  "music": {
+   "mood": "dreamy_pad",
+   "key": "E",
+   "prog": "pop",
+   "bpm": 60,
+   "seed": 425434054
+  },
+  "hashtags": [
+   "#selfcare",
+   "#cozymaxxing",
+   "#sleeptips",
+   "#cozyvibes",
+   "#reelsinstagram"
+  ],
+  "media_id": "18012693030005711",
+  "facebook": "1432631699942222_122099258349575923",
+  "youtube": "error: Windsor daily YouTube upload limit (1/day per team), resets midnight Pacific",
+  "tiktok": "skipped (December quota)"
  }
 ]
