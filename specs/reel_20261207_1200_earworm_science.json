@@ -1,0 +1,10 @@
+{"name": "reel_20261207_1200_earworm_science", "duration": 25, "theme": "science",
+ "background": {"style": "warp", "palette": "blue"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Wrapped season:", "Bold", 80, "white"], ["why that song is stuck in your head", "Bold", 84, "gold"]]},
+  {"start": 3.6, "end": 8.8, "blocks": [["1", "Bold", 150, "gold"], ["Scientists call it an earworm.", "SemiBold", 70, "white"], ["About 3,000 people named theirs.", "SemiBold", 64, "white"]]},
+  {"start": 8.8, "end": 13.8, "blocks": [["2", "Bold", 150, "gold"], ["Number one:", "SemiBold", 70, "white"], ["Bad Romance", "Bold", 96, "gold"]]},
+  {"start": 13.8, "end": 18.8, "blocks": [["3", "Bold", 150, "gold"], ["Catchy songs are fast and simple,", "SemiBold", 66, "white"], ["with unexpected leaps.", "SemiBold", 66, "white"]]},
+  {"start": 18.8, "end": 22, "blocks": [["4", "Bold", 150, "gold"], ["Chewing gum cut it by", "SemiBold", 70, "white"], ["one third", "Bold", 110, "gold"]]},
+  {"start": 22, "end": 25, "blocks": [["What song is stuck in yours?", "Bold", 76, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
