@@ -1,0 +1,9 @@
+{"name": "reel_20261207_2300_cozymaxxing_science", "duration": 26, "theme": "calm",
+ "background": {"style": "flow", "palette": "dawn"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Cozymaxxing tonight?", "Bold", 92, "white"], ["3 cozy habits science backs", "Bold", 78, "gold"]]},
+  {"start": 3.6, "end": 9.0, "blocks": [["3", "Bold", 150, "gold"], ["A warm bath or shower 1-2 hours before bed", "SemiBold", 68, "white"], ["helped people fall asleep about 10 minutes faster", "Medium", 58, "gold"]]},
+  {"start": 9.0, "end": 14.4, "blocks": [["2", "Bold", 150, "gold"], ["Warm hands and feet are a top sign", "SemiBold", 68, "white"], ["that sleep is coming fast. Hello, cozy socks.", "Medium", 58, "gold"]]},
+  {"start": 14.4, "end": 19.8, "blocks": [["1", "Bold", 150, "gold"], ["Keep the room cool, the blanket warm.", "SemiBold", 68, "white"], ["About 18 C (65 F) is ideal for most people.", "Medium", 58, "gold"]]},
+  {"start": 19.8, "end": 26, "blocks": [["Which one are you doing tonight?", "Bold", 80, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
