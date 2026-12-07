@@ -1,0 +1,10 @@
+{"name": "reel_20261207_1500_reindeer_eyes", "duration": 25, "theme": "trend",
+ "background": {"style": "nebula", "palette": "teal"},
+ "segments": [
+  {"start": 0, "end": 3.6, "blocks": [["Reindeer season fact:", "Bold", 80, "white"], ["their eyes change color", "Bold", 88, "gold"]]},
+  {"start": 3.6, "end": 8.6, "blocks": [["SUMMER", "Bold", 120, "gold"], ["Golden eyes,", "SemiBold", 72, "white"], ["like most mammals.", "SemiBold", 66, "white"]]},
+  {"start": 8.6, "end": 13.6, "blocks": [["WINTER", "Bold", 120, "white"], ["Deep blue eyes,", "SemiBold", 72, "white"], ["for months of Arctic darkness.", "SemiBold", 66, "white"]]},
+  {"start": 13.6, "end": 18.8, "blocks": [["Why?", "Bold", 120, "gold"], ["A mirror layer behind the eye", "SemiBold", 66, "white"], ["shifts from gold to blue.", "SemiBold", 66, "white"]]},
+  {"start": 18.8, "end": 22, "blocks": [["Blue scatters more light", "SemiBold", 68, "white"], ["inside the eye,", "SemiBold", 68, "white"], ["to see in the dark.", "Bold", 80, "gold"]]},
+  {"start": 22, "end": 25, "blocks": [["Summer eyes or winter eyes?", "Bold", 76, "white"], ["Follow for more light", "Medium", 54, "gold"]]}
+ ]}
