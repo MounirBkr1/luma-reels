@@ -808,5 +808,35 @@
   "facebook": "1432631699942222_122099085111575923",
   "youtube": "error: Windsor daily YouTube upload limit (1/day for team), resets midnight Pacific",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-07T20:57Z",
+  "theme": "science",
+  "trend": "Pantone names Aqua Splash the 2027 Color of the Year (announced early Dec 2026; Dezeen, ABC7, FashionUnited)",
+  "format": "myth vs fact",
+  "file": "reels/reel_20261207_2052_why_water_is_blue.mp4",
+  "topic": "why water is blue: not only sky reflection; water absorbs red light and transmits blue (NOAA Ocean Service, WHOI); caused by molecular vibrational overtone absorption, a rare color source in nature (Braun & Smirnov, J. Chem. Educ. 1993, Dartmouth); blue only visible through a few meters of water",
+  "background": {
+   "style": "warp",
+   "palette": "blue"
+  },
+  "music": {
+   "mood": "synthwave",
+   "key": "E",
+   "prog": "deep",
+   "bpm": 93,
+   "seed": 1767443126
+  },
+  "hashtags": [
+   "#ocean",
+   "#physicsfacts",
+   "#colorscience",
+   "#aquasplash",
+   "#explorepage"
+  ],
+  "media_id": "18110348762344833",
+  "facebook": "video 3332461146938274, post 1432631699942222_122099158611575923",
+  "youtube": "error: Windsor daily YouTube upload limit (1/day per team) reached",
+  "tiktok": "skipped (December quota)"
  }
 ]
