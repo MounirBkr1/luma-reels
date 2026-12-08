@@ -1,0 +1,57 @@
+{
+ "name": "reel_20261208_1900_emperors_diary",
+ "theme": "stoic",
+ "voice": "bm_george",
+ "speed": 1.06,
+ "highlight": "green",
+ "background": {
+  "style": "aurora",
+  "palette": "green"
+ },
+ "lines": [
+  {
+   "say": "The most powerful man on Earth kept a secret diary...",
+   "screen": "The most *powerful man*"
+  },
+  {
+   "say": "and it was full of reminders to stay calm.",
+   "screen": "A *secret diary*"
+  },
+  {
+   "say": "Marcus Aurelius. Emperor of Rome.",
+   "screen": "*Marcus Aurelius*"
+  },
+  {
+   "say": "In the 170s, he was leading wars along the Danube.",
+   "screen": "At war on the *Danube*"
+  },
+  {
+   "say": "And at night, he wrote notes... to himself. In Greek.",
+   "screen": "Notes *to himself*"
+  },
+  {
+   "say": "His notes became the book Meditations. He may never have meant anyone to read them.",
+   "screen": "Never meant *for us?*"
+  },
+  {
+   "say": "One note says: in the morning, when you don't want to get up...",
+   "screen": "When you *don't want* to get up"
+  },
+  {
+   "say": "remember, you're rising to do the work of a human being.",
+   "screen": "Do the work of a *human being*"
+  },
+  {
+   "say": "He ruled an empire. And he still had to talk himself out of bed.",
+   "screen": "Even *emperors* struggle"
+  },
+  {
+   "say": "But that's the point. Discipline isn't a feeling. It's a choice you make again... every morning.",
+   "screen": "Discipline is a *choice*"
+  },
+  {
+   "say": "Save this for tomorrow morning... and remember,",
+   "screen": "*Save* this for tomorrow"
+  }
+ ]
+}
