@@ -902,5 +902,39 @@
   "facebook": "1432631699942222_122099696391575923",
   "youtube": "https://www.youtube.com/watch?v=DdPhT1LX0Ho",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-08T14:51Z",
+  "theme": "psychology",
+  "niche": "psychology",
+  "trend": "psychology-fact reels (cognitive effects, 'why your brain does X', open-loop hooks) among most-shared faceless niches this week",
+  "format": "voiceover",
+  "file": "reels/reel_20261208_1500_zeigarnik_effect.mp4",
+  "topic": "psychology: Zeigarnik effect, interrupted tasks recalled ~2x as often as finished ones (Bluma Zeigarnik, 1927, Psychologische Forschung); waiter anecdote told as 'the story goes'; writing a plan helps the mind let go (Masicampo & Baumeister 2011). Sources: simplypsychology.org/zeigarnik-effect.html, psychologytoday.com/us/basics/zeigarnik-effect",
+  "hook": "Your brain can't let go of things you didn't finish.",
+  "voice": "af_heart",
+  "background": {
+   "style": "flow",
+   "palette": "lavender"
+  },
+  "music": {
+   "mood": "piano_arp",
+   "key": "E",
+   "prog": "lift",
+   "bpm": 74,
+   "seed": 1766234168
+  },
+  "hashtags": [
+   "#psychology",
+   "#psychologyfacts",
+   "#mindset",
+   "#zeigarnikeffect",
+   "#reelsviral"
+  ],
+  "media_id": "18135410534307191",
+  "permalink": "https://www.instagram.com/reel/DgsQgZUPetN/",
+  "facebook": "2626353494503234 (post 1432631699942222_122099816595575923)",
+  "youtube": "error: Windsor daily YouTube limit (1 upload/day per team) reached, skipped",
+  "tiktok": "skipped (December quota)"
  }
 ]
