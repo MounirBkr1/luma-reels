@@ -1035,5 +1035,40 @@
   "facebook": "video 948857491528426, post 1432631699942222_122100129459575923",
   "youtube": "error: Windsor daily YouTube limit (1 upload/day per team) reached, skipped",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-08T22:50Z",
+  "theme": "story",
+  "niche": "story",
+  "trend": "storytime / true-story faceless videos remain a top format on TikTok and Reels in Dec 2026 (virlo.ai storytime guide, ghostshorts 2026 storytime guide); loyal-animal true stories are evergreen viral",
+  "format": "voiceover",
+  "file": "reels/reel_20261208_2300_hachiko_waited.mp4",
+  "topic": "story: Hachiko, Akita adopted by Prof. Hidesaburo Ueno in Tokyo 1924; Ueno died at work May 21 1925; Hachiko waited at Shibuya Station ~9 years 9 months until his death Mar 8 1935; bronze statue unveiled Apr 21 1934 with Hachiko present; grave beside Ueno at Aoyama Cemetery (sources: en.wikipedia.org/wiki/Hachik%C5%8D, nippon.com/en/japan-glances/jg00137)",
+  "hook": "This dog waited for his owner... for almost ten years.",
+  "voice": "bf_emma",
+  "background": {
+   "style": "nebula",
+   "palette": "gold"
+  },
+  "music": {
+   "mood": "lofi",
+   "key": "F#",
+   "prog": "drift",
+   "bpm": 79,
+   "seed": 995884809
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": [
+   "#dogsofinstagram",
+   "#truestories",
+   "#loyaldog",
+   "#hachiko",
+   "#reelsinstagram"
+  ],
+  "media_id": "18116177648144344",
+  "permalink": "https://www.instagram.com/reel/DgtHZ-yBFai/",
+  "facebook": "1432631699942222_122100236007575923",
+  "youtube": "error: Windsor daily YouTube upload limit (1/day per team) reached, resets midnight Pacific",
+  "tiktok": "skipped (December quota)"
  }
 ]
