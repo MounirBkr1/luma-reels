@@ -1,0 +1,14 @@
+{"name": "reel_example_voiceover", "theme": "psychology", "voice": "am_michael", "speed": 1.08,
+ "background": {"style": "flow", "palette": "ocean"},
+ "lines": [
+  {"say": "Want someone to like you? Ask them for a favor.", "screen": "Want them to *like you?*"},
+  {"say": "Not do one. Ask for one.", "screen": "ASK for a *favor*"},
+  {"say": "In the 1700s, Benjamin Franklin had a rival who couldn't stand him.", "screen": "Franklin had a *rival*"},
+  {"say": "So Franklin asked to borrow one of his rare books.", "screen": "He asked for a *rare book*"},
+  {"say": "The rival lent it. Franklin returned it a week later... with a thank-you note.", "screen": "Returned it with a *thank-you*"},
+  {"say": "The next time they met, the man spoke to him for the first time. Politely.", "screen": "Then... the man *talked to him*"},
+  {"say": "They became friends for life.", "screen": "Friends *for life*"},
+  {"say": "Psychologists call it the Ben Franklin effect.", "screen": "The *Ben Franklin effect*"},
+  {"say": "Your brain sees itself helping someone, and decides: I must like this person.", "screen": "Your brain decides: *I like them*"},
+  {"say": "So comment the name of the person you'll ask a favor today... because if you want someone to like you,", "screen": "Who will you *ask?*"}
+ ]}
