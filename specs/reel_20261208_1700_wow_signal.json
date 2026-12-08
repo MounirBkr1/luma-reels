@@ -1,0 +1,17 @@
+{"name": "reel_20261208_1700_wow_signal", "theme": "mystery", "voice": "am_onyx", "speed": 1.04,
+ "highlight": "cyan", "background": {"style": "nebula", "palette": "violet"},
+ "lines": [
+  {"say": "In 1977, space sent us a message... and then went silent.", "screen": "Space *sent a message*"},
+  {"say": "August 15th. Ohio State's Big Ear radio telescope is scanning the sky.", "screen": "*Big Ear* telescope, 1977"},
+  {"say": "Suddenly, a signal spikes, far louder than the background noise.", "screen": "A signal *spikes*"},
+  {"say": "It lasts seventy-two seconds.", "screen": "*72 seconds*"},
+  {"say": "Days later, astronomer Jerry Ehman reads the printout.", "screen": "Jerry Ehman *reads it*"},
+  {"say": "He circles six characters in red ink... and writes one word. Wow!", "screen": "He writes: *WOW!*"},
+  {"say": "Astronomers pointed telescopes back at that spot. Again and again.", "screen": "They *looked again*"},
+  {"say": "Nothing. It never came back.", "screen": "It *never returned*"},
+  {"say": "But that's not the strange part.", "screen": "But wait..."},
+  {"say": "In 2024, researchers proposed a new answer.", "screen": "A *2024* theory"},
+  {"say": "A burst from a magnetar may have hit a cold hydrogen cloud... making it flash, like a cosmic laser.", "screen": "A cloud *flashed*"},
+  {"say": "Not aliens. Probably. But no one has proven it yet.", "screen": "Not aliens... *probably*"},
+  {"say": "Aliens or nature? Comment your guess. Because", "screen": "Aliens or *nature?*"}
+ ]}
