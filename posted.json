@@ -869,5 +869,38 @@
   "facebook": "1432631699942222_122099258349575923",
   "youtube": "error: Windsor daily YouTube upload limit (1/day per team), resets midnight Pacific",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-08T11:54Z",
+  "theme": "story",
+  "niche": "story",
+  "trend": "faceless storytime/true-story reels among top faceless niches for 2026 (storytime format guides, faceless niche lists)",
+  "format": "voiceover",
+  "file": "reels/reel_20261208_1200_lightning_ranger.mp4",
+  "topic": "story: Roy Sullivan, Shenandoah park ranger struck by lightning 7 times (1942-1977), 1977 strike while fishing then a bear tried to steal his trout, Guinness record holder, people avoided him (sources: Wikipedia Roy Sullivan; Guinness World Records news 2023)",
+  "hook": "This man was struck by lightning... seven times.",
+  "voice": "bm_fable",
+  "background": {
+   "style": "nebula",
+   "palette": "fire"
+  },
+  "music": {
+   "mood": "ambient_space",
+   "key": "G#",
+   "prog": "epic",
+   "bpm": 57,
+   "seed": 1154034468
+  },
+  "hashtags": [
+   "#storytime",
+   "#truestory",
+   "#unbelievablefacts",
+   "#lightningstrike",
+   "#viralreels"
+  ],
+  "media_id": "18140206520500165",
+  "facebook": "1432631699942222_122099696391575923",
+  "youtube": "https://www.youtube.com/watch?v=DdPhT1LX0Ho",
+  "tiktok": "skipped (December quota)"
  }
 ]
