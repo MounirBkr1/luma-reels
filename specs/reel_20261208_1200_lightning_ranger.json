@@ -1,0 +1,61 @@
+{
+ "name": "reel_20261208_1200_lightning_ranger",
+ "theme": "story",
+ "voice": "bm_fable",
+ "speed": 1.12,
+ "highlight": "gold",
+ "background": {
+  "style": "nebula",
+  "palette": "fire"
+ },
+ "lines": [
+  {
+   "say": "This man was struck by lightning... seven times.",
+   "screen": "Struck by lightning *7 times*"
+  },
+  {
+   "say": "And he survived every single one.",
+   "screen": "He *survived* them all"
+  },
+  {
+   "say": "His name? Roy Sullivan, a park ranger in Virginia.",
+   "screen": "Roy Sullivan, *park ranger*"
+  },
+  {
+   "say": "1942. A bolt burns his leg... and leaves a hole in his shoe.",
+   "screen": "1942: a *hole* in his shoe"
+  },
+  {
+   "say": "1969. It comes through his truck window. His eyebrows... gone.",
+   "screen": "1969: eyebrows *gone*"
+  },
+  {
+   "say": "Then his shoulder. Then his hair catches fire. Then his ankle.",
+   "screen": "Shoulder. Hair. *Ankle.*"
+  },
+  {
+   "say": "But that's not the strange part.",
+   "screen": "Not the *strange part*"
+  },
+  {
+   "say": "1977. Number seven hits him while he's fishing.",
+   "screen": "1977: strike *number 7*"
+  },
+  {
+   "say": "And then a bear tries to steal his trout.",
+   "screen": "A *bear* steals his fish"
+  },
+  {
+   "say": "With his hair still burning, Roy hits the bear with a branch.",
+   "screen": "He fights it... *on fire*"
+  },
+  {
+   "say": "Guinness lists him as the most lightning-struck person ever recorded.",
+   "screen": "A *Guinness* world record"
+  },
+  {
+   "say": "Would you stand next to him in a storm? Comment below... because remember,",
+   "screen": "Would you *stand next to him?*"
+  }
+ ]
+}
