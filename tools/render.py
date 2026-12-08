@@ -225,6 +225,14 @@ def slideshow(name, segments, dur, bg=None):
 
 GOLD, WHITE, SOFT = (255, 214, 150), (255, 255, 255), (220, 226, 255)
 
+# polite follow/subscribe + like line for voiceover reels (rotated by reel name)
+OUTROS = [
+    {"say": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!", "screen": "*Follow* for more & *like*"},
+    {"say": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.", "screen": "A *like* & *follow* mean a lot"},
+    {"say": "If you learned something new, please subscribe and give this video a like. Thank you!", "screen": "*Subscribe* & give it a *like*"},
+    {"say": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!", "screen": "Hit *like* & *follow*"},
+]
+
 if sys.argv[1] == "facts":
     slideshow("reel1_light_facts", [
         (0.0, 3.6, [("3 facts about light", "Bold", 92, WHITE), ("that sound fake", "Bold", 92, GOLD)], 760),
@@ -315,7 +323,13 @@ elif sys.argv[1] == "voiceover":
     voice, speed = spec.get("voice", "am_michael"), float(spec.get("speed", 1.05))
 
     # 1) voice: one clip per line -> exact caption timing
-    lines = spec["lines"]
+    lines = list(spec["lines"])
+    # polite follow/subscribe + like line, always added just before the final loop line (Miir, 2026-12-08)
+    _o = spec.get("outro", True)
+    if _o:
+        if not isinstance(_o, dict):
+            _o = OUTROS[sum(map(ord, name)) % len(OUTROS)]
+        lines.insert(max(1, len(lines) - 1), dict(_o))
     clips = tts.synth_lines([ln["say"] for ln in lines], voice, speed)
     sr = tts.SR
     t, timing = 0.12, []

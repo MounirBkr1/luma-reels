@@ -37,6 +37,10 @@ a fresh soft music track ducked under the voice. Spec:
 - One line = one caption. Keep `screen` to 2-6 words; `say` is what the voice reads (punctuation drives intonation:
   `...` = pause, `?` = rising, short sentences = punch). No stage directions inside `say`.
 - Line 1 is the hook (0-3 s). The last line should flow back into line 1 so the video loops.
+- The renderer always inserts a polite "follow/subscribe + like" line (voice + caption, ~4-5 s, one of `OUTROS` in
+  `tools/render.py`, rotated by reel name) just before the last line, so: payoff + comment CTA, then the follow/like
+  line, then a short last line (3-8 words) that loops back into the hook. Keep the script itself to ~75-100 words so
+  the total stays under 45 s. `"outro": {"say": ..., "screen": ...}` overrides the text; `"outro": false` disables it.
 - Themes (music mood): psychology, story, mystery, stoic, tech + the older space/calm/science/money/love/birthday/newyear/trend.
 - Voices: am_michael, am_onyx, am_puck, am_fenrir, af_heart, af_bella, af_nicole, bm_george, bm_fable, bf_emma.
 - Outputs `<name>.mp4`, `.music.json` (copy to posted.json "music"), `.voice.json`; don't commit the `.wav` files.
