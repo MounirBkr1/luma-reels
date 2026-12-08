@@ -23,3 +23,21 @@ Set `"theme"` in the spec; the renderer picks a mood for that theme (lofi, upbea
 synthwave, cinematic, dreamy_pad, ambient_space, warm_keys), never the same mood as the last 3 reels and never a
 mood+key+progression combo already used, reading `"music"` entries in `posted.json`. It prints `MUSIC: {...}` and writes
 `reels/<name>.music.json`; copy that object into the reel's posted.json entry as `"music"`.
+
+## Voiceover reels (faceless format, since 2026-12-08)
+`python3 tools/render.py voiceover reels <spec.json>` makes a 30-45 s reel with an English AI voiceover (Kokoro-82M,
+free, offline, Apache-2.0; `tools/tts.py` fetches the weights from npm on first use, ~120 MB, ~1 min), big punchy
+captions synced line by line (wrap a word in `*stars*` to highlight it), a progress bar, an animated background and
+a fresh soft music track ducked under the voice. Spec:
+```json
+{"name": "reel_YYYYMMDD_HHMM_slug", "theme": "psychology", "voice": "am_michael", "speed": 1.08,
+ "highlight": "gold", "background": {"style": "flow", "palette": "ocean"},
+ "lines": [{"say": "exact words spoken", "screen": "SHORT on-screen *text*", "pause": 0.3}, ...]}
+```
+- One line = one caption. Keep `screen` to 2-6 words; `say` is what the voice reads (punctuation drives intonation:
+  `...` = pause, `?` = rising, short sentences = punch). No stage directions inside `say`.
+- Line 1 is the hook (0-3 s). The last line should flow back into line 1 so the video loops.
+- Themes (music mood): psychology, story, mystery, stoic, tech + the older space/calm/science/money/love/birthday/newyear/trend.
+- Voices: am_michael, am_onyx, am_puck, am_fenrir, af_heart, af_bella, af_nicole, bm_george, bm_fable, bf_emma.
+- Outputs `<name>.mp4`, `.music.json` (copy to posted.json "music"), `.voice.json`; don't commit the `.wav` files.
+- Rendering a 40 s reel takes about 5 minutes on the cloud CPU.

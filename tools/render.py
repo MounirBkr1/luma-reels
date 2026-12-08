@@ -299,3 +299,108 @@ elif sys.argv[1] == "spec":
     json.dump(_m, open(f"{OUT}/{spec['name']}.music.json", "w"))
     segs = [(s["start"], s["end"], [(t, wt, int(sz), cmap.get(c, WHITE)) for t, wt, sz, c in s["blocks"]], s.get("cy", 760)) for s in spec["segments"]]
     slideshow(spec["name"], segs, float(spec["duration"]), spec.get("background"))
+
+elif sys.argv[1] == "voiceover":
+    # python3 render.py voiceover OUTDIR spec.json   (faceless voiceover format, see README "Voiceover reels")
+    import json
+    import music as _music
+    import tts
+    spec = json.load(open(sys.argv[3]))
+    name = spec["name"]
+    _root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    _m = spec.get("music") or {}
+    if not all(k in _m for k in ("mood", "key", "prog", "bpm", "seed")):
+        _m = _music.pick(_m.get("theme") or spec.get("theme"), _music.load_posted(_root))
+    json.dump(_m, open(f"{OUT}/{name}.music.json", "w"))
+    voice, speed = spec.get("voice", "am_michael"), float(spec.get("speed", 1.05))
+
+    # 1) voice: one clip per line -> exact caption timing
+    lines = spec["lines"]
+    clips = tts.synth_lines([ln["say"] for ln in lines], voice, speed)
+    sr = tts.SR
+    t, timing = 0.12, []
+    for i, (ln, c) in enumerate(zip(lines, clips)):
+        d = len(c) / sr
+        timing.append((t, t + d))
+        t += d + float(ln.get("pause", 0.32 if i == 0 else 0.14))
+    dur = round(timing[-1][1] + float(spec.get("tail", 0.7)), 2)
+    vbuf = np.zeros(int(dur * sr) + sr, np.float32)
+    for (s, _), c in zip(timing, clips):
+        a = int(s * sr)
+        vbuf[a:a + len(c)] += c
+    vbuf = vbuf[: int(dur * sr)]
+    vbuf = vbuf / (np.abs(vbuf).max() + 1e-6) * 0.92
+    vwav, mwav = f"{OUT}/{name}.voice.wav", f"{OUT}/{name}.wav"
+    tts.write_wav(vwav, vbuf, sr)
+    print("MUSIC:", json_dumps(_m), _music.render(mwav, dur, _m), flush=True)
+    print(f"VOICE: {voice} speed {speed}, duration {dur}s", flush=True)
+
+    # 2) captions: short punchy on-screen text, *word* = highlighted
+    HI = {"gold": GOLD, "white": WHITE, "red": (255, 92, 92), "cyan": (110, 230, 255), "green": (120, 255, 160)}
+    hi_col = HI.get(spec.get("highlight", "gold"), GOLD)
+    CW, CH = W, 760
+
+    def caption(text, size):
+        f = font("Black" if os.path.exists(FONT_DIR + "InterDisplay-Black.otf") else "Bold", size)
+        words = [(w.strip("*"), w.startswith("*") or w.endswith("*")) for w in text.split()]
+        rows, cur, cw = [], [], 0
+        sp = f.getlength(" ")
+        for w, h in words:
+            wl = f.getlength(w)
+            if cur and cw + sp + wl > CW - 140:
+                rows.append(cur); cur, cw = [], 0
+            cur.append((w, h, wl)); cw += (sp if len(cur) > 1 else 0) + wl
+        rows.append(cur)
+        lh = int(size * 1.12)
+        L = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
+        d = ImageDraw.Draw(L)
+        y = CH // 2 - lh * len(rows) // 2
+        for r in rows:
+            x = CW / 2 - (sum(w[2] for w in r) + sp * (len(r) - 1)) / 2
+            for w, h, wl in r:
+                d.text((x, y), w, font=f, fill=hi_col if h else WHITE, stroke_width=max(4, size // 14), stroke_fill=(0, 0, 0))
+                x += wl + sp
+            y += lh
+        sh = L.filter(ImageFilter.GaussianBlur(10))
+        sa = np.array(sh); sa[..., :3] = 0; sa[..., 3] = (sa[..., 3] * 0.8).astype(np.uint8)
+        return Image.alpha_composite(Image.fromarray(sa), L)
+
+    caps = []
+    for i, ((s, e), ln) in enumerate(zip(timing, lines)):
+        nxt = timing[i + 1][0] if i + 1 < len(timing) else dur
+        caps.append((s, nxt, caption(ln.get("screen") or ln["say"], int(ln.get("size", 118 if i == 0 else 96)))))
+    CY = int(spec.get("caption_y", 900))
+
+    import backgrounds
+    bgs = spec.get("background", {"style": "flow", "palette": "ocean"})
+    anim = backgrounds.make(bgs.get("style", "flow"), bgs.get("palette"), bgs.get("seed"))
+    SCR = scrim(CY, 0.42)
+    # thin progress bar at the top keeps people watching to the end
+    def frame(sec):
+        im = Image.alpha_composite(anim.frame(sec).convert("RGBA"), SCR)
+        for s, e, L in caps:
+            if s - 0.05 <= sec < e:
+                k = min(1.0, (sec - s + 0.05) / 0.14)
+                sc = 0.86 + 0.14 * (1 - (1 - k) ** 3)
+                Ls = L if sc >= 0.999 else L.resize((int(CW * sc), int(CH * sc)), Image.BILINEAR)
+                im.alpha_composite(with_alpha(Ls, min(1.0, k * 1.6)), (int((W - Ls.width) / 2), int(CY - Ls.height / 2)))
+                break
+        d = ImageDraw.Draw(im)
+        d.rectangle([0, 0, int(W * min(1, sec / dur)), 9], fill=hi_col + (230,))
+        return Image.alpha_composite(im, watermark())
+
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                          "-i", vwav, "-i", mwav, "-filter_complex",
+                          "[1:a]aresample=44100,pan=stereo|c0=c0|c1=c0,asplit=2[v1][v2];"
+                          f"[2:a]volume={float(spec.get('music_volume', 0.2))}[m];"
+                          "[m][v1]sidechaincompress=threshold=0.04:ratio=5:attack=15:release=350[md];"
+                          "[md][v2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]",
+                          "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                          "-profile:v", "high", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", f"{OUT}/{name}.mp4"],
+                         stdin=subprocess.PIPE)
+    for i in range(int(dur * FPS)):
+        p.stdin.write(frame(i / FPS).convert("RGB").tobytes())
+    p.stdin.close(); p.wait()
+    json.dump({"voice": voice, "speed": speed, "duration": dur, "timing": [[round(a, 2), round(b, 2)] for a, b in timing]},
+              open(f"{OUT}/{name}.voice.json", "w"))
+    print("DONE", f"{OUT}/{name}.mp4", dur, flush=True)

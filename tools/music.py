@@ -44,6 +44,11 @@ THEME_MOODS = {
     "newyear":  ["upbeat_pluck", "synthwave", "cinematic"],
     "science":  ["lofi", "synthwave", "piano_arp", "ambient_space", "upbeat_pluck"],
     "money":    ["lofi", "upbeat_pluck", "cinematic", "warm_keys"],
+    "psychology": ["lofi", "piano_arp", "warm_keys", "dreamy_pad"],
+    "story":    ["cinematic", "ambient_space", "lofi", "piano_arp"],
+    "mystery":  ["cinematic", "ambient_space", "synthwave", "dreamy_pad"],
+    "stoic":    ["cinematic", "piano_arp", "dreamy_pad", "ambient_space"],
+    "tech":     ["synthwave", "upbeat_pluck", "lofi", "piano_arp"],
     "trend":    ["lofi", "upbeat_pluck", "synthwave", "acoustic", "piano_arp", "warm_keys"],
 }
 
