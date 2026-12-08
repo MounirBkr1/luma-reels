@@ -1,0 +1,61 @@
+{
+ "name": "reel_20261208_2300_hachiko_waited",
+ "theme": "story",
+ "voice": "bf_emma",
+ "speed": 1.05,
+ "highlight": "gold",
+ "background": {
+  "style": "nebula",
+  "palette": "gold"
+ },
+ "lines": [
+  {
+   "say": "This dog waited for his owner... for almost ten years.",
+   "screen": "He waited *10 years*"
+  },
+  {
+   "say": "Tokyo, 1924. A professor adopts a puppy named Hachiko.",
+   "screen": "Tokyo, *1924*"
+  },
+  {
+   "say": "Every evening, Hachiko meets him at Shibuya Station.",
+   "screen": "Every evening... *Shibuya*"
+  },
+  {
+   "say": "Then, in May 1925, the professor doesn't come home.",
+   "screen": "He *never came home*"
+  },
+  {
+   "say": "He died suddenly, at work.",
+   "screen": "He died *at work*"
+  },
+  {
+   "say": "But Hachiko kept coming. Every single day.",
+   "screen": "Hachiko *kept coming*"
+  },
+  {
+   "say": "For nine years... and nine months.",
+   "screen": "*9 years, 9 months*"
+  },
+  {
+   "say": "But that's not the incredible part.",
+   "screen": "Not the *incredible part*"
+  },
+  {
+   "say": "In 1934, the city unveiled a bronze statue of him... and Hachiko was there.",
+   "screen": "A statue... *while he lived*"
+  },
+  {
+   "say": "Today, his grave stands beside the professor's.",
+   "screen": "Beside him... *forever*"
+  },
+  {
+   "say": "Who's the most loyal soul you know? Tell me in the comments.",
+   "screen": "Who's *your* Hachiko?"
+  },
+  {
+   "say": "Because believe it or not,",
+   "screen": "Believe it *or not*"
+  }
+ ]
+}
