@@ -1,0 +1,15 @@
+{"name": "reel_20261208_2100_first_computer_bug", "theme": "tech", "voice": "am_michael", "speed": 1.06,
+ "highlight": "cyan", "background": {"style": "warp", "palette": "violet"},
+ "lines": [
+  {"say": "The first computer bug... was a real bug.", "screen": "The first bug was *REAL*"},
+  {"say": "September 9th, 1947. Harvard University.", "screen": "*1947*. Harvard."},
+  {"say": "A giant room-sized computer, the Mark Two, had a problem.", "screen": "The *Mark II* had a problem"},
+  {"say": "So the engineers opened it up and went hunting.", "screen": "They went *hunting*"},
+  {"say": "Inside, stuck in relay number seventy... was a moth.", "screen": "Relay 70... a *moth*"},
+  {"say": "They pulled it out, taped it into the logbook, and wrote: first actual case of bug being found.", "screen": "*First actual case* of bug"},
+  {"say": "But that's not the funny part.", "screen": "But here's the *twist*"},
+  {"say": "Engineers were already calling glitches bugs. Thomas Edison did it in the 1870s.", "screen": "*Edison* said bug in the 1870s"},
+  {"say": "So the word actual... was a joke.", "screen": "It was a *joke*"},
+  {"say": "And that page, moth still taped on, is now kept by the Smithsonian.", "screen": "Now in the *Smithsonian*"},
+  {"say": "Comment the weirdest bug you've ever had... and remember,", "screen": "Your weirdest *bug?*"}
+ ]}
