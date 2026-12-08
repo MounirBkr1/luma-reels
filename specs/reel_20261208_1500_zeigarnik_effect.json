@@ -1,0 +1,15 @@
+{"name": "reel_20261208_1500_zeigarnik_effect", "theme": "psychology", "voice": "af_heart", "speed": 1.06,
+ "highlight": "cyan", "background": {"style": "flow", "palette": "lavender"},
+ "lines": [
+  {"say": "Your brain can't let go of things you didn't finish.", "screen": "Your brain *can't let go*"},
+  {"say": "In 1920s Berlin, the story goes, a psychologist watched the waiters in a cafe.", "screen": "1920s *Berlin* cafe"},
+  {"say": "They remembered every unpaid order... perfectly.", "screen": "Every *unpaid* order"},
+  {"say": "But once the bill was paid? Gone.", "screen": "Paid? *Gone.*"},
+  {"say": "A young researcher, Bluma Zeigarnik, decided to test it.", "screen": "Bluma *Zeigarnik* tested it"},
+  {"say": "She gave people simple tasks, and interrupted some of them halfway.", "screen": "Tasks... *interrupted*"},
+  {"say": "Later, they recalled the unfinished tasks about twice as often.", "screen": "Remembered *2x* more"},
+  {"say": "Psychologists call it the Zeigarnik effect.", "screen": "The *Zeigarnik effect*"},
+  {"say": "It's why cliffhangers hook you... and why your to-do list keeps you up at night.", "screen": "Why *cliffhangers* work"},
+  {"say": "The fix? Write down your next step. Research shows a plan helps your mind let go.", "screen": "Write the *next step*"},
+  {"say": "Comment the one thing you still haven't finished... and save this, because", "screen": "What's *unfinished?*"}
+ ]}
