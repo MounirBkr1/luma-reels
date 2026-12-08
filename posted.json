@@ -1002,5 +1002,38 @@
   "facebook": "1432631699942222_122100012633575923",
   "youtube": "error: Windsor daily YouTube limit (1 upload/day per team) reached, resets midnight Pacific",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-08T20:57Z",
+  "theme": "tech",
+  "niche": "tech",
+  "trend": "evergreen 'surprising tech history' facts on Shorts/Reels; tech niche unused in last 10 reels",
+  "format": "voiceover",
+  "file": "reels/reel_20261208_2100_first_computer_bug.mp4",
+  "topic": "tech: the first computer bug, a moth found in relay #70 Panel F of Harvard's Mark II on Sept 9 1947, taped into the logbook 'First actual case of bug being found'; 'bug' already used by Edison in the 1870s (1878 letter); logbook at Smithsonian NMAH. Sources: si.edu/object/log-book-computer-bug:nmah_334663, spectrum.ieee.org/did-you-know-edison-coined-the-term-bug, computerhistory.org/tdih/September/9",
+  "hook": "The first computer bug... was a real bug.",
+  "voice": "am_michael",
+  "background": {
+   "style": "warp",
+   "palette": "violet"
+  },
+  "music": {
+   "mood": "upbeat_pluck",
+   "key": "A",
+   "prog": "axis",
+   "bpm": 103,
+   "seed": 437530096
+  },
+  "hashtags": [
+   "#technology",
+   "#techfacts",
+   "#computerhistory",
+   "#computerbug",
+   "#trendingreels"
+  ],
+  "media_id": "18116463895892972",
+  "facebook": "video 948857491528426, post 1432631699942222_122100129459575923",
+  "youtube": "error: Windsor daily YouTube limit (1 upload/day per team) reached, skipped",
+  "tiktok": "skipped (December quota)"
  }
 ]
