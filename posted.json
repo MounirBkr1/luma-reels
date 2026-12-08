@@ -969,5 +969,38 @@
   "facebook": "1432631699942222_122099910603575923",
   "youtube": "error: Windsor daily YouTube limit (1 upload/day per team) reached, skipped",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-08T19:00Z",
+  "theme": "stoic",
+  "niche": "stoic",
+  "trend": "Stoicism/Marcus Aurelius content still a top faceless niche on TikTok/Reels/Shorts in 2026 (Stoicism Reels idea guides, '2.5B views of bad Stoicism' TikTok articles)",
+  "format": "voiceover",
+  "file": "reels/reel_20261208_1900_emperors_diary.mp4",
+  "topic": "stoic: Marcus Aurelius' Meditations, private notes to himself written in Greek, probably early 170s during Danube campaigns, unclear if meant for others (Britannica); Book 5 'rising to do the work of a human being' (Gutenberg, Long transl.)",
+  "hook": "The most powerful man on Earth kept a secret diary...",
+  "voice": "bm_george",
+  "background": {
+   "style": "aurora",
+   "palette": "green"
+  },
+  "music": {
+   "mood": "dreamy_pad",
+   "key": "G#",
+   "prog": "float",
+   "bpm": 60,
+   "seed": 795374419
+  },
+  "hashtags": [
+   "#motivation",
+   "#stoicism",
+   "#dailydiscipline",
+   "#marcusaurelius",
+   "#reelsviral"
+  ],
+  "media_id": "18653139952048284",
+  "facebook": "1432631699942222_122100012633575923",
+  "youtube": "error: Windsor daily YouTube limit (1 upload/day per team) reached, resets midnight Pacific",
+  "tiktok": "skipped (December quota)"
  }
 ]
