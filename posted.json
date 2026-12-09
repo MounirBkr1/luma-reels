@@ -1142,5 +1142,40 @@
   "facebook": "1642007110482476 (post 1432631699942222_122100950037575923)",
   "youtube": "error: Windsor daily YouTube limit (1 upload/day per team) reached, skipped",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-09T16:58Z",
+  "slot": "17:00",
+  "theme": "mystery",
+  "niche": "mystery",
+  "trend": "unsolved/unexplained mystery storytime is a steady top niche on TikTok/Reels (WatchMojo 'unsolved TikTok mysteries', flowshorts mystery ideas); Mary Celeste anniversary Dec 4-5 (History.com This Day in History)",
+  "format": "voiceover",
+  "file": "reels/reel_20261209_1700_mary_celeste.mp4",
+  "topic": "mystery: the Mary Celeste ghost ship, found adrift 4 Dec 1872 near the Azores by the Dei Gratia; Capt. Benjamin Briggs, wife Sarah, daughter Sophia (2) and 7 crew missing; ~1,700 barrels of alcohol; only lifeboat gone; last log slate entry 25 Nov; theories mutiny, insurance fraud, alcohol-vapour explosion fear; never solved (Royal Museums Greenwich rmg.co.uk; History.com)",
+  "hook": "A ship was found sailing itself... with nobody on board.",
+  "voice": "bm_george",
+  "background": {
+   "style": "galaxy",
+   "palette": "violet"
+  },
+  "music": {
+   "mood": "synthwave",
+   "key": "G#",
+   "prog": "night",
+   "bpm": 101,
+   "seed": 751675527
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": [
+   "#history",
+   "#unsolvedmysteries",
+   "#ghostship",
+   "#maryceleste",
+   "#reelsviral"
+  ],
+  "media_id": "17917815816481698",
+  "facebook": "video 29503106309328692, post 1432631699942222_122101076673575923",
+  "youtube": "error: Windsor daily YouTube upload limit (1/day per team) reached, skipped",
+  "tiktok": "skipped (December quota)"
  }
 ]
