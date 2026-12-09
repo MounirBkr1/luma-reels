@@ -1177,5 +1177,42 @@
   "facebook": "video 29503106309328692, post 1432631699942222_122101076673575923",
   "youtube": "error: Windsor daily YouTube upload limit (1/day per team) reached, skipped",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-09T18:58Z",
+  "slot": "19:00",
+  "theme": "stress",
+  "niche": "stress-habits",
+  "structure": "calm-story",
+  "trend": "'secret stressors' / energy-draining-habits listicles and nervous-system regulation content trending on Reels/TikTok this week",
+  "format": "voiceover",
+  "file": "reels/reel_20261209_1900_three_quiet_drains.mp4",
+  "topic": "3 invisible draining habits: constant email checking (Kushlev & Dunn, UBC 2015: checking 3x/day lowered daily stress, psych.ubc.ca), task-switching (APA: switching can cost up to 40% of productive time, apa.org/topics/research/multitasking), no breaks (Albulescu et al. 2022 PLOS ONE meta-analysis: micro-breaks of 10 min or less boost vigor and reduce fatigue, PMC9432722)",
+  "hook": "Three quiet habits are draining you every single day.",
+  "voice": "bf_emma",
+  "background": {
+   "style": "aurora",
+   "palette": "green"
+  },
+  "music": {
+   "mood": "ambient_space",
+   "key": "E",
+   "prog": "night",
+   "bpm": 61,
+   "seed": 1927294698
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": [
+   "#stressrelief",
+   "#burnout",
+   "#mentalhealthtips",
+   "#energydrain",
+   "#explorepage"
+  ],
+  "media_id": "18183776443439760",
+  "facebook": "video 1488837530061903 / post 1432631699942222_122101178361575923",
+  "youtube": "skipped (API credentials not set yet)",
+  "youtube_via": "api",
+  "tiktok": "skipped (December quota)"
  }
 ]
