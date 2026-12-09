@@ -1,0 +1,61 @@
+{
+ "name": "reel_20261209_1700_mary_celeste",
+ "theme": "mystery",
+ "voice": "bm_george",
+ "speed": 1.1,
+ "highlight": "cyan",
+ "background": {
+  "style": "galaxy",
+  "palette": "violet"
+ },
+ "lines": [
+  {
+   "say": "A ship was found sailing itself... with nobody on board.",
+   "screen": "A ship with *nobody* on board"
+  },
+  {
+   "say": "December fourth, 1872.",
+   "screen": "December 4, *1872*"
+  },
+  {
+   "say": "Sailors from another ship climbed aboard the Mary Celeste.",
+   "screen": "The *Mary Celeste*"
+  },
+  {
+   "say": "Ten people were missing. The captain, his wife, their little girl, and seven crew.",
+   "screen": "*10 people* missing"
+  },
+  {
+   "say": "Food and water, still on board.",
+   "screen": "Food and water *left behind*"
+  },
+  {
+   "say": "Seventeen hundred barrels of alcohol in the hold.",
+   "screen": "*1,700* barrels of alcohol"
+  },
+  {
+   "say": "Only one thing was gone... the lifeboat.",
+   "screen": "Only the *lifeboat* gone"
+  },
+  {
+   "say": "The last log entry? Ten days earlier.",
+   "screen": "Last log: *10 days* earlier"
+  },
+  {
+   "say": "Mutiny? An explosion? Nobody knows.",
+   "screen": "Mutiny? *Explosion?*"
+  },
+  {
+   "say": "None of them was ever seen again.",
+   "screen": "Never *seen again*"
+  },
+  {
+   "say": "What do you think happened? Tell me in the comments.",
+   "screen": "What *happened?*"
+  },
+  {
+   "say": "Because somewhere in the Atlantic...",
+   "screen": "Somewhere in *the Atlantic*"
+  }
+ ]
+}
