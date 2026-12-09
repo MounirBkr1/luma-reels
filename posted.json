@@ -1214,5 +1214,44 @@
   "youtube": "skipped (API credentials not set yet)",
   "youtube_via": "api",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-09T20:55Z",
+  "slot": "21:00",
+  "theme": "stress",
+  "niche": "stress-somatic",
+  "structure": "do-this-now",
+  "trend": "resonance/coherent breathing (5 s in, 5 s out) as a viral nervous-system regulation hack (Bustle 'resonance frequency breathing stress hack'; Fast Company 'everyone on TikTok is regulating their nervous system')",
+  "format": "voiceover",
+  "file": "reels/reel_20261209_2100_resonance_breathing.mp4",
+  "topic": "stress-somatic: guided resonance breathing at ~6 breaths/min (5 s in, 5 s out); heart rate rises and falls with the breath (Lehrer & Gevirtz 2014, Frontiers in Psychology, doi 10.3389/fpsyg.2014.00756; Steffen et al. 2017 PubMed 28890890)",
+  "hook": "Your heart has a calm rhythm... let's find it together.",
+  "voice": "am_michael",
+  "background": {
+   "style": "flow",
+   "palette": "lavender"
+  },
+  "music": {
+   "mood": "warm_keys",
+   "key": "C",
+   "prog": "pop",
+   "bpm": 78,
+   "seed": 79384694
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": [
+   "#mentalhealth",
+   "#breathwork",
+   "#nervoussystem",
+   "#resonancebreathing",
+   "#viralreels"
+  ],
+  "media_id": null,
+  "permalink": null,
+  "instagram": "unconfirmed: create_video_post timed out at 60s; Windsor media list cached ~6h so not yet visible; not retried to avoid a double post",
+  "facebook": "video 1133499465983766 / post 1432631699942222_122101244073575923",
+  "youtube": "https://www.youtube.com/watch?v=2aLMqc4xWvk (Buffer post 6b19c036a7edc30928c4759a, sent, public)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
