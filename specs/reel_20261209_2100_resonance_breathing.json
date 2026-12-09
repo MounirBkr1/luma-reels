@@ -1,0 +1,15 @@
+{"name": "reel_20261209_2100_resonance_breathing", "theme": "stress", "voice": "am_michael", "speed": 0.97,
+ "highlight": "cyan", "background": {"style": "flow", "palette": "lavender"}, "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Your heart has a calm rhythm... let's find it together.", "screen": "Your heart's *calm rhythm*"},
+  {"say": "When you're stressed, you breathe fast and shallow.", "screen": "Stress = *fast breathing*"},
+  {"say": "But at about six breaths a minute, something changes.", "screen": "At *six breaths* a minute..."},
+  {"say": "Your heartbeat starts to rise and fall with your breath. Scientists call it resonance breathing.", "screen": "*Resonance* breathing"},
+  {"say": "Do it with me. Breathe in through your nose... two... three... four... five.", "screen": "Breathe in... *5 seconds*"},
+  {"say": "And out, slowly... two... three... four... five.", "screen": "Out... *5 seconds*"},
+  {"say": "Again. In... two... three... four... five.", "screen": "*In...* 2... 3... 4... 5"},
+  {"say": "Out... two... three... four... five.", "screen": "*Out...* 2... 3... 4... 5"},
+  {"say": "Feel your shoulders drop?", "screen": "Shoulders *drop*"},
+  {"say": "Save this, and give it one minute the next time stress hits.", "screen": "*Save* this for later"},
+  {"say": "Because your heart has a calm rhythm...", "screen": "Your heart has a *rhythm*..."}
+ ]}
