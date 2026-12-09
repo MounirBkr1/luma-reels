@@ -1,0 +1,56 @@
+{
+ "name": "reel_20261209_1900_three_quiet_drains",
+ "theme": "stress",
+ "voice": "bf_emma",
+ "speed": 1.0,
+ "highlight": "cyan",
+ "background": {
+  "style": "aurora",
+  "palette": "green"
+ },
+ "music": {
+  "theme": "calm"
+ },
+ "lines": [
+  {
+   "say": "Three quiet habits are draining you every single day.",
+   "screen": "3 habits *draining you*"
+  },
+  {
+   "say": "Habit one... checking email all day.",
+   "screen": "1. Checking *email* nonstop"
+  },
+  {
+   "say": "In a University of British Columbia study, checking just three times a day lowered stress.",
+   "screen": "3 times a day = *less stress*"
+  },
+  {
+   "say": "Habit two... jumping between tasks.",
+   "screen": "2. *Task-switching*"
+  },
+  {
+   "say": "Psychologists say switching can cost up to forty percent of your productive time.",
+   "screen": "Up to *40%* of your time"
+  },
+  {
+   "say": "Habit three... working for hours without a break.",
+   "screen": "3. *No breaks*"
+  },
+  {
+   "say": "Research shows breaks of ten minutes or less boost energy and reduce fatigue.",
+   "screen": "Micro-breaks = *more energy*"
+  },
+  {
+   "say": "The fix is small. Batch your inbox. One task at a time. Stand up and stretch.",
+   "screen": "Batch. *Focus.* Stretch."
+  },
+  {
+   "say": "Save this, and send it to someone who never takes a break.",
+   "screen": "*Save* and send this"
+  },
+  {
+   "say": "Because right now...",
+   "screen": "Because right *now...*"
+  }
+ ]
+}
