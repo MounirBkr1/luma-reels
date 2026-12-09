@@ -1253,5 +1253,50 @@
   "youtube": "https://www.youtube.com/watch?v=2aLMqc4xWvk (Buffer post 6b19c036a7edc30928c4759a, sent, public)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-09T22:54Z",
+  "slot": "23:00",
+  "theme": "stress",
+  "niche": "stress-rumination",
+  "structure": "mistake-vs-solution",
+  "trend": "nighttime overthinking / 'worry list' anti-stress hack on TikTok & Reels; 'why anxiety is worse at night' articles (Fast Company)",
+  "format": "voiceover",
+  "file": "reels/reel_20261209_2300_worry_postponement.mp4",
+  "topic": "Night rumination: why the mind loops in bed + worry postponement ('Not now. Tomorrow at six.'), vs thought suppression rebound. Sources: Borkovec et al. 1983 stimulus control of worry (Penn State, pure.psu.edu); worry postponement RCT 2024 (PMC11303915, Leiden); worry postponement & sleep RCT (eprints.whiterose.ac.uk/235230)",
+  "hook": "Why does your mind get louder... the moment you lie down?",
+  "voice": "af_bella",
+  "background": {
+   "style": "planet",
+   "palette": "ice"
+  },
+  "music": {
+   "mood": "music_box",
+   "key": "B",
+   "prog": "lift",
+   "bpm": 76,
+   "seed": 451254959
+  },
+  "outro": "If you learned something new, please subscribe and give this video a like. Thank you!",
+  "hashtags": [
+   "#mentalhealth",
+   "#overthinking",
+   "#anxietyrelief",
+   "#worrytime",
+   "#reelsinstagram"
+  ],
+  "media_id": "18136583174499943",
+  "permalink": "https://www.instagram.com/reel/Dgvsmv_C3ar/",
+  "facebook": {
+   "video_id": "1012213674783223",
+   "post_id": "1432631699942222_122101321119575923"
+  },
+  "youtube": {
+   "status": "sent",
+   "url": "https://www.youtube.com/watch?v=cBJeUxiHXd4",
+   "buffer_post_id": "6b19dc33ffb6fd582ec0dd2c"
+  },
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
