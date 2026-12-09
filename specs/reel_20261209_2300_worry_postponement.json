@@ -1,0 +1,15 @@
+{"name": "reel_20261209_2300_worry_postponement", "theme": "stress", "voice": "af_bella", "speed": 0.98,
+ "highlight": "cyan", "background": {"style": "planet", "palette": "ice"}, "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Why does your mind get louder... the moment you lie down?", "screen": "Why so *loud* at night?"},
+  {"say": "In the dark, nothing holds your attention... so your brain replays every unfinished problem.", "screen": "Every problem *on replay*"},
+  {"say": "The mistake? Telling yourself... just stop thinking about it.", "screen": "*Mistake:* forcing it away"},
+  {"say": "Pushing a thought away often brings it back stronger.", "screen": "It comes back *stronger*"},
+  {"say": "Instead... postpone it.", "screen": "*Instead:* postpone it"},
+  {"say": "Tell yourself, calmly... not now. Tomorrow, at six.", "screen": "*Not now.* Tomorrow at six."},
+  {"say": "Then give that worry a short, set time the next day.", "screen": "Give it a *set time*"},
+  {"say": "Psychologists call it worry postponement, and studies show it helps people worry less.", "screen": "It's called *worry postponement*"},
+  {"say": "Your brain lets go... because the problem now has a time and a place.", "screen": "A *time* and a *place*"},
+  {"say": "Save this for the next night your mind won't stop.", "screen": "*Save* this for tonight"},
+  {"say": "And if you still wonder...", "screen": "Still *wondering?*"}
+ ]}
