@@ -45,3 +45,12 @@ a fresh soft music track ducked under the voice. Spec:
 - Voices: am_michael, am_onyx, am_puck, am_fenrir, af_heart, af_bella, af_nicole, bm_george, bm_fable, bf_emma.
 - Outputs `<name>.mp4`, `.music.json` (copy to posted.json "music"), `.voice.json`; don't commit the `.wav` files.
 - Rendering a 40 s reel takes about 5 minutes on the cloud CPU.
+
+## YouTube upload via the YouTube Data API v3 (since 2026-12-09)
+Windsor's plan allows only 1 YouTube upload a day, so Shorts go through `tools/youtube_upload.py` (free, Google's own API).
+- Credentials live ONLY in the cloud environment's variables `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`
+  (never in this public repo). `python3 tools/youtube_upload.py check` tests them without using quota.
+- `python3 tools/youtube_upload.py upload reels/<name>.mp4 --title "<hook>" --description "<caption>" --tags "a,b" --category 26`
+  prints one JSON line. `"locked_private": true` = the Google Cloud project hasn't passed the YouTube API audit yet,
+  so YouTube keeps API uploads private. `"kind": "auth"` = refresh token revoked/expired (make a new one).
+- Quota: 10,000 units/day, ~1,600 per upload: max 6 uploads a day.
