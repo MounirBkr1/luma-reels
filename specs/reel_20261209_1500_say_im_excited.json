@@ -1,0 +1,15 @@
+{"name": "reel_20261209_1500_say_im_excited", "theme": "stress", "voice": "af_heart", "speed": 0.98,
+ "highlight": "green", "background": {"style": "flow", "palette": "ocean"}, "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Stop telling yourself to calm down before a big meeting.", "screen": "Stop saying *calm down*"},
+  {"say": "It rarely works.", "screen": "It *rarely* works"},
+  {"say": "Heart racing. Cold hands. Your body is already in high gear.", "screen": "Your body is in *high gear*"},
+  {"say": "Mistake... fighting it.", "screen": "*Mistake:* fighting it"},
+  {"say": "Instead, say three words out loud. I am excited.", "screen": "*Instead:* I am *excited*"},
+  {"say": "A Harvard study tested it.", "screen": "Harvard *tested it*"},
+  {"say": "People who said I am excited before singing karaoke sang more accurately.", "screen": "They sang *more accurately*"},
+  {"say": "Before a speech, they came across as more confident and persuasive.", "screen": "More *confident*"},
+  {"say": "Anxiety and excitement feel almost the same in your body. You just change the label.", "screen": "Same body. *New label*"},
+  {"say": "Save this for your next deadline, pitch, or tough boss.", "screen": "*Save* this for later"},
+  {"say": "So next time the pressure hits...", "screen": "Next time *pressure hits*"}
+ ]}
