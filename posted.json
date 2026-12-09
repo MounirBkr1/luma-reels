@@ -1070,5 +1070,40 @@
   "facebook": "1432631699942222_122100236007575923",
   "youtube": "error: Windsor daily YouTube upload limit (1/day per team) reached, resets midnight Pacific",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-09T11:56Z",
+  "slot": "12:00",
+  "theme": "psychology",
+  "niche": "psychology",
+  "trend": "psychology/'why you overthink being judged' explainers trending on Reels/TikTok Dec 2026 (virlo.ai Dec 2026 trends, flowshorts psychology ideas)",
+  "format": "voiceover",
+  "file": "reels/reel_20261209_1200_spotlight_effect.mp4",
+  "topic": "psychology: spotlight effect, Gilovich, Medvec & Savitsky (2000, JPSP; Cornell): students wearing an embarrassing Barry Manilow T-shirt estimated ~50% of observers noticed, actual ~25% (sources: pubmed.ncbi.nlm.nih.gov/10707330, psychologytoday.com spotlight effect)",
+  "hook": "Nobody is watching you as much as you think.",
+  "voice": "af_bella",
+  "background": {
+   "style": "aurora",
+   "palette": "cyan"
+  },
+  "music": {
+   "mood": "warm_keys",
+   "key": "B",
+   "prog": "float",
+   "bpm": 80,
+   "seed": 1224594860
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": [
+   "#psychology",
+   "#socialpsychology",
+   "#confidencetips",
+   "#spotlighteffect",
+   "#explorepage"
+  ],
+  "media_id": "18223919701346788",
+  "facebook": "1432631699942222_122100812103575923",
+  "youtube": "https://www.youtube.com/watch?v=iFbNiKM0nLY",
+  "tiktok": "skipped (December quota)"
  }
 ]
