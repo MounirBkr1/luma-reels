@@ -1,0 +1,15 @@
+{"name": "reel_20261209_1200_spotlight_effect", "theme": "psychology", "voice": "af_bella", "speed": 1.06, "highlight": "cyan",
+ "background": {"style": "aurora", "palette": "cyan"},
+ "lines": [
+  {"say": "Nobody is watching you as much as you think.", "screen": "Nobody is *watching you*"},
+  {"say": "And there's an experiment that proves it.", "screen": "Science *proved it*"},
+  {"say": "At Cornell, students had to wear a very embarrassing T-shirt...", "screen": "An *embarrassing* T-shirt"},
+  {"say": "a giant face of Barry Manilow.", "screen": "A giant *Barry Manilow*"},
+  {"say": "Then they walked into a room full of strangers.", "screen": "Into a room of *strangers*"},
+  {"say": "They guessed about half the room noticed.", "screen": "They guessed: *50%*"},
+  {"say": "The real number? Only about a quarter.", "screen": "Reality: *about 25%*"},
+  {"say": "Psychologists call it the spotlight effect.", "screen": "The *spotlight effect*"},
+  {"say": "Everyone is too busy worrying about their own spotlight.", "screen": "They're in *their own* spotlight"},
+  {"say": "Save this for the next time you feel judged.", "screen": "*Save* this"},
+  {"say": "Because honestly...", "screen": "Because *honestly...*"}
+ ]}
