@@ -1,0 +1,16 @@
+{"name": "reel_20261210_2100_hand_on_heart", "theme": "stress", "voice": "af_heart", "speed": 0.98, "highlight": "gold",
+ "background": {"style": "aurora", "palette": "green"},
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Feeling tense right now? Use your own hands.", "screen": "Tense? Use your *hands*"},
+  {"say": "Twenty seconds. Do it with me.", "screen": "*20 seconds*. With me."},
+  {"say": "Right hand... on your chest, over your heart.", "screen": "Right hand on your *heart*"},
+  {"say": "Left hand... on your belly.", "screen": "Left hand on your *belly*"},
+  {"say": "Feel the warmth. Breathe slowly... in... and out.", "screen": "Feel the *warmth*"},
+  {"say": "Stay here... ten more seconds.", "screen": "Just *stay here*"},
+  {"say": "Researchers at Goethe University tested this exact touch on a hundred and fifty nine adults.", "screen": "*159 adults* tested"},
+  {"say": "After a stress test, people who held themselves this way had lower cortisol, the stress hormone.", "screen": "Lower *cortisol*"},
+  {"say": "As much as people who got a real hug.", "screen": "Like a *real hug*"},
+  {"say": "Save this for the next tense moment.", "screen": "*Save this* for later"},
+  {"say": "And when you feel tense again...", "screen": "When you feel *tense...*"}
+ ]}
