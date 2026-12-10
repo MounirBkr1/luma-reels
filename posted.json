@@ -1298,5 +1298,42 @@
   },
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-10T11:50Z",
+  "slot": "12:00",
+  "theme": "tech",
+  "niche": "tech",
+  "trend": "QR code 'quishing' scam warnings this Christmas season (Christmas market QR scams, holiday cybersecurity alerts)",
+  "format": "voiceover",
+  "file": "reels/reel_20261210_1200_qr_code_secret.mp4",
+  "topic": "tech: the QR code, invented 1994 by Masahiro Hara at Denso Wave to track car parts, inspired by the game Go; 3 finder squares for any-angle reading; Reed-Solomon level H restores ~30% damage; patent free to use; tip: check link preview vs fake stickers. Sources: spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code, tech.gov.sg QR history, nbcnews.com quishing",
+  "hook": "This little square can lose a third of itself... and still work.",
+  "voice": "am_puck",
+  "background": {
+   "style": "warp",
+   "palette": "blue"
+  },
+  "music": {
+   "mood": "lofi",
+   "key": "E",
+   "prog": "deep",
+   "bpm": 81,
+   "seed": 1150632113
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": [
+   "#technology",
+   "#techfacts",
+   "#cybersecurity",
+   "#qrcode",
+   "#explorepage"
+  ],
+  "media_id": "18101784242674190",
+  "permalink": "https://www.instagram.com/reel/DgxFeJRCuje/",
+  "facebook": "1432631699942222_122101823703575923",
+  "youtube": "https://www.youtube.com/watch?v=hYa0ZpSNKXE",
+  "youtube_via": "windsor",
+  "tiktok": "skipped (December quota)"
  }
 ]
