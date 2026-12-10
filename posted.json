@@ -1453,5 +1453,47 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-10T20:58Z",
+  "slot": "21:00",
+  "theme": "stress",
+  "niche": "stress-somatic",
+  "structure": "do-this-now",
+  "trend": "nervous-system regulation / 'vagus nerve reset' tricks trending on TikTok and Reels (Dazed, Fast Company ME, Hello! 2026)",
+  "format": "voiceover",
+  "file": "reels/reel_20261210_2100_hand_on_heart.mp4",
+  "topic": "stress-somatic: guided 20-second self-soothing touch (right hand on chest over heart, left hand on belly, slow breath). Source: Dreisoerner et al. 2021, Comprehensive Psychoneuroendocrinology, Goethe University Frankfurt, n=159: self-soothing touch and hugs (20 s) both lowered cortisol after the Trier Social Stress Test vs control (https://pmc.ncbi.nlm.nih.gov/articles/PMC9216399)",
+  "hook": "Feeling tense right now? Use your own hands.",
+  "voice": "af_heart",
+  "background": {
+   "style": "aurora",
+   "palette": "green"
+  },
+  "music": {
+   "mood": "ambient_space",
+   "key": "D",
+   "prog": "epic",
+   "bpm": 63,
+   "seed": 1846832484
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#shortvideo",
+    "#viral",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#trending"
+   ]
+  },
+  "media_id": "18123746432069687",
+  "facebook": "video 1028780062987061, post 1432631699942222_122102224533575923",
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
