@@ -1335,5 +1335,43 @@
   "youtube": "https://www.youtube.com/watch?v=hYa0ZpSNKXE",
   "youtube_via": "windsor",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-10T14:56Z",
+  "slot": "15:00",
+  "theme": "stress",
+  "niche": "stress-work",
+  "structure": "do-this-now",
+  "trend": "Burnout / 'crashing out' and task-overload workplace videos trending on TikTok/Reels; quick at-desk resets",
+  "format": "voiceover",
+  "file": "reels/reel_20261210_1500_micro_break_reset.mp4",
+  "topic": "Work overload: guided 30-second micro-break reset (shoulders, jaw, far gaze, slow breath). Source: Albulescu et al. 2022, PLOS ONE meta-analysis of 22 studies, micro-breaks <=10 min increase vigor and reduce fatigue (https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/)",
+  "hook": "Drowning in tasks right now? Give me ten seconds.",
+  "voice": "bf_emma",
+  "background": {
+   "style": "aurora",
+   "palette": "cyan"
+  },
+  "music": {
+   "mood": "piano_arp",
+   "key": "A",
+   "prog": "float",
+   "bpm": 79,
+   "seed": 799206890
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": [
+   "#selfcare",
+   "#workstress",
+   "#burnoutrecovery",
+   "#microbreaks",
+   "#reelsviral"
+  ],
+  "media_id": "18124712548988424",
+  "permalink": "https://www.instagram.com/reel/DgxaexgoSmn/",
+  "facebook": "1432631699942222_122101967271575923",
+  "youtube": "Buffer post 6b1abd522441b43bf7a69877, status 'sending' at 1-min check (no YouTube link yet)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
