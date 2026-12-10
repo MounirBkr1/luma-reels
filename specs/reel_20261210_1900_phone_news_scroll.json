@@ -1,0 +1,16 @@
+{"name": "reel_20261210_1900_phone_news_scroll", "theme": "stress", "voice": "af_bella", "speed": 1.02, "highlight": "cyan",
+ "background": {"style": "flow", "palette": "lavender"},
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Your phone is stressing you out... even face down.", "screen": "Even face down, it *drains you*"},
+  {"say": "Habit one... keeping it on your desk.", "screen": "*Mistake:* phone on the desk"},
+  {"say": "Nearly eight hundred people tested. Phone in another room... sharper thinking.", "screen": "Another room = *sharper mind*"},
+  {"say": "Instead, leave it in another room while you focus.", "screen": "*Instead:* out of sight"},
+  {"say": "Habit two... checking the news again and again.", "screen": "*Mistake:* endless news checks"},
+  {"say": "Texas Tech researchers found heavy news checkers felt far worse, in mind and body.", "screen": "Far worse in *mind and body*"},
+  {"say": "Instead, choose one short news time a day.", "screen": "*Instead:* one news window"},
+  {"say": "Habit three... scrolling with no limit.", "screen": "*Mistake:* scrolling nonstop"},
+  {"say": "Penn students who cut social media to thirty minutes a day felt less lonely in three weeks.", "screen": "*30 minutes* a day"},
+  {"say": "Save this, and change one habit tonight.", "screen": "*Save this* for tonight"},
+  {"say": "Because believe it or not...", "screen": "Believe it or *not...*"}
+ ]}
