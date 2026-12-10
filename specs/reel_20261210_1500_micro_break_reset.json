@@ -1,0 +1,16 @@
+{"name": "reel_20261210_1500_micro_break_reset", "theme": "stress", "voice": "bf_emma", "speed": 0.98,
+ "highlight": "green", "background": {"style": "aurora", "palette": "cyan"}, "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Drowning in tasks right now? Give me ten seconds.", "screen": "Drowning in *tasks?*"},
+  {"say": "Your brain is not lazy... it's running out of fuel.", "screen": "Not lazy... *out of fuel*"},
+  {"say": "A 2022 review of twenty-two studies found something simple.", "screen": "*22 studies* agree"},
+  {"say": "Short breaks, ten minutes or less, boost energy and cut fatigue.", "screen": "Breaks under *10 minutes*"},
+  {"say": "So let's take one together. Right now.", "screen": "Let's do it *now*"},
+  {"say": "Drop your shoulders... and unclench your jaw.", "screen": "Drop your *shoulders*"},
+  {"say": "Look at something far away... not a screen.", "screen": "Look *far away*"},
+  {"say": "Breathe in... two... three... and out, slowly.", "screen": "Breathe... *slowly*"},
+  {"say": "There. Notice how that feels.", "screen": "Notice the *difference*"},
+  {"say": "If the overload never stops, talk to someone you trust.", "screen": "Talk to *someone*"},
+  {"say": "Save this for your next crazy workday.", "screen": "*Save* this"},
+  {"say": "And remember, when you're...", "screen": "And when you're..."}
+ ]}
