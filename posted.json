@@ -1373,5 +1373,42 @@
   "youtube": "Buffer post 6b1abd522441b43bf7a69877, status 'sending' at 1-min check (no YouTube link yet)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-10T17:01Z",
+  "slot": "17:00",
+  "theme": "stoic",
+  "niche": "stoic",
+  "trend": "Stoicism Reels/Shorts this week: 'bad Stoicism' misquote debunks and Seneca-on-anxiety quotes (Seneca 'we suffer more in imagination' widely shared)",
+  "format": "voiceover",
+  "file": "reels/reel_20261210_1700_seneca_imagination.mp4",
+  "topic": "stoic: Seneca (advisor to Nero), Moral Letters to Lucilius, Letter 13 'On Groundless Fears': 'we suffer more often in imagination than in reality'; check whether proofs of future trouble are sure; 'perhaps it will come, perhaps not; in the meantime it is not'; 'not to be unhappy before the crisis comes' (Gummere transl., monadnock.net/seneca/13.html; standardebooks.org Letter XIII)",
+  "hook": "Most of the things you fear... will never happen.",
+  "voice": "am_onyx",
+  "speed": 1.03,
+  "background": {
+   "style": "planet",
+   "palette": "mars"
+  },
+  "music": {
+   "mood": "cinematic",
+   "key": "B",
+   "prog": "pulse",
+   "bpm": 64,
+   "seed": 38216441
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": [
+   "#mindset",
+   "#stoicphilosophy",
+   "#dailystoic",
+   "#seneca",
+   "#trendingreels"
+  ],
+  "media_id": "17921306283262515",
+  "facebook": "video 1898319434626863, post 1432631699942222_122102061519575923",
+  "youtube": "skipped: Buffer error 'daily posting limit for this channel has been reached' (post 6b1adaca2bae04ec7cbaed53, status error, not retried)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
