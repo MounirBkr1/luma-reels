@@ -1,0 +1,16 @@
+{"name": "reel_20261210_1700_seneca_imagination", "theme": "stoic", "voice": "am_onyx", "speed": 1.03,
+ "highlight": "gold", "background": {"style": "planet", "palette": "mars"},
+ "lines": [
+  {"say": "Most of the things you fear... will never happen.", "screen": "Most fears *never happen*"},
+  {"say": "A Roman thinker knew this almost two thousand years ago.", "screen": "Known *2,000 years ago*"},
+  {"say": "His name was Seneca, advisor to Emperor Nero.", "screen": "*Seneca,* advisor to Nero"},
+  {"say": "In a letter to a friend, he wrote one line.", "screen": "One letter. *One line.*"},
+  {"say": "We suffer more often in imagination than in reality.", "screen": "We suffer in *imagination*"},
+  {"say": "How many disasters have you lived... only in your head?", "screen": "Disasters *only in your head*"},
+  {"say": "His fix was simple.", "screen": "His *fix*"},
+  {"say": "First, ask yourself: is the proof of this trouble really sure?", "screen": "Is the proof *really sure?*"},
+  {"say": "Perhaps it will come, perhaps not. In the meantime... it is not.", "screen": "In the meantime... *it is not*"},
+  {"say": "Don't be unhappy before the crisis comes.", "screen": "Don't suffer *in advance*"},
+  {"say": "Save this for the next time worry hits.", "screen": "*Save* this for later"},
+  {"say": "Because most of the things you fear...", "screen": "Most of what you *fear...*"}
+ ]}
