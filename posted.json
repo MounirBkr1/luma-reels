@@ -1410,5 +1410,48 @@
   "youtube": "skipped: Buffer error 'daily posting limit for this channel has been reached' (post 6b1adaca2bae04ec7cbaed53, status error, not retried)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-10T19:00Z",
+  "slot": "19:00",
+  "theme": "stress",
+  "niche": "stress-habits",
+  "structure": "mistake-vs-solution",
+  "trend": "'Nervous system regulation' and digital-habit resets trending on TikTok/Reels (Fast Company ME, Dazed); doomscrolling/phone-distraction angles",
+  "format": "voiceover",
+  "file": "reels/reel_20261210_1900_phone_news_scroll.mp4",
+  "topic": "3 invisible draining habits: phone on the desk (Ward et al. 2017, UT Austin, ~800 people: phone in another room beat phone on desk on cognitive tests, even silenced/face down; news.utexas.edu 2017/06/26); compulsive news checking (McLaughlin, Gotlieb & Mills, Texas Tech, Health Communication 2022: 16.5% of 1,100 US adults severely problematic, far more mental and physical ill-being; sciencedaily 220824102936); unlimited social media (Hunt et al. 2018, UPenn, 143 students, 30 min/day for 3 weeks reduced loneliness and depression; penntoday.upenn.edu)",
+  "hook": "Your phone is stressing you out... even face down.",
+  "voice": "af_bella",
+  "speed": 1.02,
+  "background": {
+   "style": "flow",
+   "palette": "lavender"
+  },
+  "music": {
+   "mood": "music_box",
+   "key": "D#",
+   "prog": "dream",
+   "bpm": 78,
+   "seed": 239747168
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#shortvideo",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#viral"
+   ]
+  },
+  "media_id": "17960862477335711",
+  "facebook": "video 1608030477711432, post 1432631699942222_122102146035575923",
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
