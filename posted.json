@@ -1718,5 +1718,47 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-11T17:00Z",
+  "slot": "17:00",
+  "theme": "stress",
+  "niche": "stress-rumination",
+  "structure": "calm-story",
+  "trend": "nighttime overthinking hacks trending on Reels/TikTok (e.g. viral 'alphabet sleep hack' for racing thoughts)",
+  "format": "voiceover",
+  "file": "reels/reel_20261211_1700_say_your_name.mp4",
+  "topic": "Night rumination: 'I/me/my' self-talk keeps you immersed; distanced self-talk (using your own name) lowered anxiety before a stressful speech and appears to work fast. Sources: Kross et al. 2014 JPSP via U Michigan (lsa.umich.edu 'Talking in the 3rd person lowers anxiety'); Moser et al. 2017 Scientific Reports; Orvell et al. 2020 Clinical Psychological Science.",
+  "hook": "It's late... and your brain won't stop talking.",
+  "voice": "af_bella",
+  "background": {
+   "style": "flow",
+   "palette": "lavender"
+  },
+  "music": {
+   "mood": "dreamy_pad",
+   "key": "B",
+   "prog": "climb",
+   "bpm": 65,
+   "seed": 1374778491
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#trending",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#trending",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "18489512017119748",
+  "facebook": "video 1101997129526888, post 1432631699942222_122102988909575923",
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
