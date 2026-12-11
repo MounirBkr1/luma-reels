@@ -1495,5 +1495,49 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-11T11:56Z",
+  "slot": "12:00",
+  "theme": "story",
+  "niche": "story",
+  "trend": "storytime format still a top TikTok/Reels format (virlo.ai 2026 storytime guide); December holiday season, true Christmas history stories",
+  "format": "voiceover",
+  "file": "reels/reel_20261211_1200_christmas_truce.mp4",
+  "topic": "story: the 1914 Christmas Truce on parts of the Western Front: carols, lanterns and small trees on the German line on Christmas Eve, men meeting in no man's land on Christmas Day, gifts, photos, football kickabouts, burials; faded after Boxing Day (sources: iwm.org.uk/history/the-real-story-of-the-christmas-truce, worldhistory.org/The_Christmas_Truce)",
+  "hook": "Christmas Eve, 1914... the enemy started singing.",
+  "voice": "bm_fable",
+  "background": {
+   "style": "nebula",
+   "palette": "gold"
+  },
+  "music": {
+   "mood": "piano_arp",
+   "key": "F#",
+   "prog": "pop",
+   "bpm": 88,
+   "seed": 1253223474
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#trending",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#shortvideo",
+    "#trending"
+   ]
+  },
+  "media_id": "18083382398724288",
+  "facebook": {
+   "video_id": "1711535617174794",
+   "post_id": "1432631699942222_122102757723575923"
+  },
+  "youtube": "https://www.youtube.com/watch?v=fqlSxybWaMo",
+  "youtube_via": "windsor",
+  "tiktok": "skipped (December quota)"
  }
 ]
