@@ -1,0 +1,61 @@
+{
+ "name": "reel_20261211_1200_christmas_truce",
+ "theme": "story",
+ "voice": "bm_fable",
+ "speed": 1.1,
+ "highlight": "gold",
+ "background": {
+  "style": "nebula",
+  "palette": "gold"
+ },
+ "lines": [
+  {
+   "say": "Christmas Eve, 1914... the enemy started singing.",
+   "screen": "The enemy *started singing*"
+  },
+  {
+   "say": "World War One. British and German soldiers, in frozen trenches.",
+   "screen": "*Frozen* trenches"
+  },
+  {
+   "say": "Then the British saw lanterns... and small Christmas trees, along the German line.",
+   "screen": "Lanterns and *Christmas trees*"
+  },
+  {
+   "say": "The Germans were singing carols.",
+   "screen": "Then... *carols*"
+  },
+  {
+   "say": "On Christmas Day, in places along the front, men climbed out.",
+   "screen": "They *climbed out*"
+  },
+  {
+   "say": "Into no man's land.",
+   "screen": "Into *no man's land*"
+  },
+  {
+   "say": "They shook hands. Swapped gifts. Took photos together.",
+   "screen": "Swapped *gifts*"
+  },
+  {
+   "say": "Some even kicked a football around.",
+   "screen": "Even *football*"
+  },
+  {
+   "say": "Both sides buried their dead.",
+   "screen": "Buried their *dead*"
+  },
+  {
+   "say": "After Boxing Day, it faded... and the war went on.",
+   "screen": "Then... *the war went on*"
+  },
+  {
+   "say": "Would you have climbed out? Tell me in the comments.",
+   "screen": "Would *you* climb out?"
+  },
+  {
+   "say": "Because it all began on...",
+   "screen": "It all began *on...*"
+  }
+ ]
+}
