@@ -1539,5 +1539,54 @@
   "youtube": "https://www.youtube.com/watch?v=fqlSxybWaMo",
   "youtube_via": "windsor",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-11T12:53Z",
+  "slot": "13:00",
+  "theme": "stress",
+  "niche": "stress-work",
+  "structure": "calm-story",
+  "trend": "WorkTok / employees 'crashing out' and not switching off after work (Fast Company, RTE Brainstorm 2026)",
+  "format": "voiceover",
+  "file": "reels/reel_20261211_1300_open_loops_after_work.mp4",
+  "topic": "stress-work: unfinished work tasks replaying at night (open loops / Zeigarnik effect) + write a specific plan before logging off (what, when, first step). Source: Masicampo & Baumeister 2011, J Pers Soc Psychol, 'Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals' (pubmed.ncbi.nlm.nih.gov/21688924); bps.org.uk/psychologist/z-zeigarnik-effect",
+  "hook": "Your laptop is closed... your brain isn't.",
+  "voice": "am_michael",
+  "background": {
+   "style": "flow",
+   "palette": "ocean"
+  },
+  "music": {
+   "mood": "dreamy_pad",
+   "key": "A#",
+   "prog": "lift",
+   "bpm": 72,
+   "seed": 751007049
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#viral"
+   ]
+  },
+  "media_id": "18155731297480626",
+  "facebook": {
+   "video_id": "2250038265547277",
+   "post_id": "1432631699942222_122102800641575923"
+  },
+  "youtube": {
+   "status": "sent",
+   "url": "https://www.youtube.com/watch?v=YFyzdUDUtDA",
+   "buffer_post_id": "6b1bf27cc8ba57817f84b3b2"
+  },
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
