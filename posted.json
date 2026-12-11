@@ -1673,5 +1673,50 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-11T15:52Z",
+  "slot": "16:00",
+  "theme": "stress",
+  "niche": "stress-somatic",
+  "structure": "do-this-now",
+  "trend": "'vagus nerve reset' / cold face and neck icing for anxiety trending on TikTok and Reels (CU Anschutz, Hello!, Harper's Bazaar 2026 coverage)",
+  "format": "voiceover",
+  "file": "reels/reel_20261211_1600_cold_neck_reset.mp4",
+  "topic": "stress-somatic: guided 15-second cold neck reset (something cold pressed to the side of the neck + slow exhale). Source: Jungmann et al. 2018, JMIR Formative Research, RCT: cold stimulation of the lateral neck lowered heart rate and raised HRV (cardiac-vagal activation), cheek cold raised HRV (pubmed.ncbi.nlm.nih.gov/30684416; news.cuanschutz.edu vagus-nerve-icing article, heart patients should ask their doctor)",
+  "hook": "Heart racing? Grab something cold... right now.",
+  "voice": "bf_emma",
+  "background": {
+   "style": "planet",
+   "palette": "ice"
+  },
+  "music": {
+   "mood": "music_box",
+   "key": "D",
+   "prog": "doo",
+   "bpm": 78,
+   "seed": 1624418186
+  },
+  "outro": "(polite follow/like line inserted by tools/render.py)",
+  "hashtags": {
+   "ig_fb": [
+    "#shortvideo",
+    "#viral",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#shortvideo",
+    "#viral"
+   ]
+  },
+  "media_id": "unknown (create_video_post timed out at 60 s; Windsor action history shows it succeeded 15:51:46Z; media list cache 1 h old)",
+  "facebook": {
+   "video_id": "1985409535642601",
+   "post_id": "1432631699942222_122102942127575923"
+  },
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
