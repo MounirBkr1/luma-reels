@@ -1,0 +1,15 @@
+{"name": "reel_20261211_1500_fresh_start_effect", "theme": "psychology", "voice": "am_fenrir", "speed": 1.06,
+ "highlight": "green", "background": {"style": "flow", "palette": "ocean"},
+ "lines": [
+  {"say": "Waiting for January to change your life?", "screen": "Waiting for *January?*"},
+  {"say": "Your brain has a better trick.", "screen": "Your brain has a *better trick*"},
+  {"say": "Researchers at Wharton tracked Google searches for the word diet.", "screen": "They tracked *diet searches*"},
+  {"say": "They spiked at the start of every year... every month... and every single week.", "screen": "Year. Month. *Week.*"},
+  {"say": "Gym visits jumped too. At the start of the week. And right after birthdays.", "screen": "Mondays. *Birthdays.*"},
+  {"say": "Psychologists call it the fresh start effect.", "screen": "The *fresh start* effect"},
+  {"say": "A new chapter helps you leave your old self behind.", "screen": "Leave your *old self* behind"},
+  {"say": "So you don't need January first.", "screen": "You don't need *January 1st*"},
+  {"say": "Pick your own landmark. Next Monday. The first of the month. Your birthday.", "screen": "Pick your own *landmark*"},
+  {"say": "Comment the date your fresh start begins.", "screen": "Comment your *start date*"},
+  {"say": "So tell me... are you still", "screen": "So... are you *still*"}
+ ]}
