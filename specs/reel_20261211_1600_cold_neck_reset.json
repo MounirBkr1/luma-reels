@@ -1,0 +1,16 @@
+{"name": "reel_20261211_1600_cold_neck_reset", "theme": "stress", "voice": "bf_emma", "speed": 0.98,
+ "highlight": "cyan", "background": {"style": "planet", "palette": "ice"},
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Heart racing? Grab something cold... right now.", "screen": "Heart racing? Grab something *cold*"},
+  {"say": "A cold can, a glass, a wet cloth. Anything.", "screen": "A can. A glass. *Anything.*"},
+  {"say": "Press it gently to the side of your neck.", "screen": "Press it to your *neck*"},
+  {"say": "Now breathe out slowly... two... three... four...", "screen": "Breathe out *slowly...*"},
+  {"say": "Stay there. In... and out... long and slow.", "screen": "Long, slow *exhale*"},
+  {"say": "In a 2018 study, cold on the side of the neck slowed heart rate.", "screen": "2018 study: heart rate *slowed*"},
+  {"say": "And raised heart rate variability... a sign your calming system switched on.", "screen": "Your calm system *switched on*"},
+  {"say": "Fifteen seconds. No app. No pills.", "screen": "15 seconds. *No app.*"},
+  {"say": "Heart condition? Ask your doctor first.", "screen": "Heart condition? *Ask first.*"},
+  {"say": "Save this for the next time stress spikes.", "screen": "*Save* this for later"},
+  {"say": "So next time your heart is racing...", "screen": "Next time your *heart races...*"}
+ ]}
