@@ -1,0 +1,15 @@
+{"name": "reel_20261211_1300_open_loops_after_work", "theme": "stress", "voice": "am_michael", "speed": 0.98,
+ "highlight": "cyan", "background": {"style": "flow", "palette": "ocean"}, "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Your laptop is closed... your brain isn't.", "screen": "Laptop closed. *Brain isn't.*"},
+  {"say": "You're in bed, and the unfinished tasks start replaying.", "screen": "The *unfinished tasks* replay"},
+  {"say": "The email you didn't send. The report due Monday.", "screen": "The email. *The report.*"},
+  {"say": "This isn't weakness. It's how your mind holds open loops.", "screen": "It's an *open loop*"},
+  {"say": "Unfinished tasks are known to stick in your mind.", "screen": "Unfinished tasks *stick*"},
+  {"say": "But in 2011, psychologists found something simple.", "screen": "Then in *2011...*"},
+  {"say": "When people made a specific plan for an unfinished goal... the nagging thoughts quieted down.", "screen": "A *specific plan* quiets it"},
+  {"say": "Your brain doesn't need the task done. It needs to know when.", "screen": "It needs to know *when*"},
+  {"say": "So before you log off, write three lines. What. When. First step.", "screen": "*What. When. First step.*"},
+  {"say": "Save this for your next late night at work.", "screen": "*Save* this for tonight"},
+  {"say": "Because tonight, again...", "screen": "Because tonight, *again...*"}
+ ]}
