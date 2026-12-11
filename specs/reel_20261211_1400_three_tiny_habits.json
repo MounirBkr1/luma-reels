@@ -1,0 +1,64 @@
+{
+ "name": "reel_20261211_1400_three_tiny_habits",
+ "theme": "stress",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "highlight": "gold",
+ "background": {
+  "style": "aurora",
+  "palette": "cyan"
+ },
+ "music": {
+  "theme": "calm"
+ },
+ "lines": [
+  {
+   "say": "Three tiny habits are making you more tired... let's check yours.",
+   "screen": "3 habits *draining you*"
+  },
+  {
+   "say": "Question one... coffee late in the day?",
+   "screen": "Coffee *late in the day?*"
+  },
+  {
+   "say": "One study: caffeine six hours before bed cut sleep by over an hour.",
+   "screen": "Over *1 hour* less sleep"
+  },
+  {
+   "say": "Have your last cup six hours before bed.",
+   "screen": "Stop *6 hours* before bed"
+  },
+  {
+   "say": "Question two... sitting for hours?",
+   "screen": "Sitting for *hours?*"
+  },
+  {
+   "say": "Columbia researchers found five minute walks every half hour lifted mood.",
+   "screen": "5-minute walks = *better mood*"
+  },
+  {
+   "say": "Set a timer... and move.",
+   "screen": "*Every 30 minutes,* move"
+  },
+  {
+   "say": "Question three... forgetting to drink water?",
+   "screen": "Forgot your *water?*"
+  },
+  {
+   "say": "A University of Connecticut study found mild dehydration lowered mood and focus.",
+   "screen": "Mild dehydration = *low mood*"
+  },
+  {
+   "say": "Keep a glass where you can see it.",
+   "screen": "Water *in sight*"
+  },
+  {
+   "say": "How many yeses? Comment, and save this.",
+   "screen": "How many *yeses?*"
+  },
+  {
+   "say": "Because three tiny habits...",
+   "screen": "Three tiny *habits...*"
+  }
+ ]
+}
