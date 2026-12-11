@@ -1630,5 +1630,48 @@
   "youtube": "skipped: Buffer error 'daily posting limit for this channel has been reached' (post 6b1c008336ed946992521cd4, status error; 13:00 Buffer post already used today's limit)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-11T14:51Z",
+  "slot": "15:00",
+  "theme": "psychology",
+  "niche": "psychology",
+  "structure": null,
+  "trend": "New Year reset content trending on TikTok/Reels ('Great Lock In', 'Winter Arc', resolution psychology) in December",
+  "format": "voiceover",
+  "file": "reels/reel_20261211_1500_fresh_start_effect.mp4",
+  "topic": "psychology: the fresh start effect (Dai, Milkman & Riis 2014, Management Science): Google searches for 'diet' spike at the start of each week, month and year; UPenn gym visits rise at start of week/month/year/semester and after birthdays; stickK goal commitments too; landmarks help people separate their old self from a better self; you don't need January 1st. Sources: knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/, faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf",
+  "hook": "Waiting for January to change your life?",
+  "voice": "am_fenrir",
+  "background": {
+   "style": "flow",
+   "palette": "ocean"
+  },
+  "music": {
+   "mood": "lofi",
+   "key": "A",
+   "prog": "noir",
+   "bpm": 79,
+   "seed": 355459196
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#trending",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#trending",
+    "#viral"
+   ]
+  },
+  "media_id": "17971848405250279",
+  "permalink": "https://www.instagram.com/reel/Dgz-84wpZjA/",
+  "facebook": "1432631699942222_122102901345575923 (video 1675577354307209)",
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
