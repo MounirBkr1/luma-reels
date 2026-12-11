@@ -1,0 +1,15 @@
+{"name": "reel_20261211_1700_say_your_name", "theme": "stress", "voice": "af_bella", "speed": 0.98,
+ "highlight": "cyan", "background": {"style": "flow", "palette": "lavender"}, "music": {"theme": "calm"},
+ "lines": [
+  {"say": "It's late... and your brain won't stop talking.", "screen": "Your brain *won't stop*"},
+  {"say": "Why did I say that? What if tomorrow goes wrong?", "screen": "*Why* did I... *what if*"},
+  {"say": "Notice the words. I. Me. My.", "screen": "Always *I. Me. My.*"},
+  {"say": "That little word keeps you stuck inside the storm.", "screen": "Stuck *inside* the storm"},
+  {"say": "Researchers at the University of Michigan tried something simple.", "screen": "A *simple* experiment"},
+  {"say": "Before a stressful speech, people talked to themselves... using their own name.", "screen": "Use your *own name*"},
+  {"say": "They felt less anxious... and brain studies suggest it works fast.", "screen": "*Less anxious.* Fast."},
+  {"say": "Your name gives you distance... like you're calming a friend.", "screen": "Talk like *a friend*"},
+  {"say": "So tonight, say your name... then, you're safe. You can handle this tomorrow.", "screen": "*You're safe.* Tomorrow."},
+  {"say": "Save this for the next time it's late...", "screen": "*Save* this for tonight"},
+  {"say": "because sooner or later...", "screen": "Sooner or *later...*"}
+ ]}
