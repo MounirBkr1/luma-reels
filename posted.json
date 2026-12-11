@@ -1588,5 +1588,47 @@
   },
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-11T13:54Z",
+  "slot": "14:00",
+  "theme": "stress",
+  "niche": "stress-habits",
+  "structure": "do-this-now",
+  "trend": "nervous-system regulation / 'habits secretly draining you' self-check videos on TikTok (Fast Company, UCSD on TikTok self-care trends, Dec 2026)",
+  "format": "voiceover",
+  "file": "reels/reel_20261211_1400_three_tiny_habits.mp4",
+  "topic": "3 invisible draining habits as a yes/no self-check: late caffeine (Drake et al. 2013, J Clin Sleep Med: 400 mg caffeine 6 h before bed cut sleep >1 h; aasm.org, PMC3805807); sitting for hours (Diaz et al. 2023, Columbia: 5-min walk every 30 min improved mood and lowered fatigue; cuimc.columbia.edu, sciencedaily 230112134726); not drinking water (Armstrong et al. 2012, UConn: mild dehydration lowered mood and concentration; today.uconn.edu 2012/02)",
+  "hook": "Three tiny habits are making you more tired... let's check yours.",
+  "voice": "af_heart",
+  "background": {
+   "style": "aurora",
+   "palette": "cyan"
+  },
+  "music": {
+   "mood": "warm_keys",
+   "key": "D#",
+   "prog": "lift",
+   "bpm": 76,
+   "seed": 299007903
+  },
+  "outro": "If you learned something new, please subscribe and give this video a like. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#viral",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#trending"
+   ]
+  },
+  "media_id": "18122580929071935",
+  "facebook": "video 4713123955598315, post 1432631699942222_122102856189575923",
+  "youtube": "skipped: Buffer error 'daily posting limit for this channel has been reached' (post 6b1c008336ed946992521cd4, status error; 13:00 Buffer post already used today's limit)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
