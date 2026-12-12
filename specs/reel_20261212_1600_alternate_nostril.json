@@ -1,0 +1,16 @@
+{"name": "reel_20261212_1600_alternate_nostril", "theme": "stress", "voice": "af_heart", "speed": 0.97,
+ "highlight": "green", "background": {"style": "flow", "palette": "ocean"},
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Anxious right now? Use one finger... and your nose.", "screen": "Anxious? Use *one finger*"},
+  {"say": "Gently close your right nostril with your thumb.", "screen": "Close your *right* nostril"},
+  {"say": "Breathe in through the left... two... three... four.", "screen": "In through the *left...*"},
+  {"say": "Now close the left. Breathe out through the right... slowly.", "screen": "Switch. Out the *right...*"},
+  {"say": "In through the right... two... three... four.", "screen": "In through the *right...*"},
+  {"say": "Switch again... and breathe out through the left.", "screen": "Out the *left...*"},
+  {"say": "That's one round. Do five more, nice and slow.", "screen": "Five more *rounds*"},
+  {"say": "In a small 2014 study, alternate nostril breathing lowered blood pressure.", "screen": "2014 study: blood pressure *dropped*"},
+  {"say": "And it raised vagal activity... your body's natural calming brake.", "screen": "Your calming brake: *ON*"},
+  {"say": "Save this for the next time anxiety hits.", "screen": "*Save* this for later"},
+  {"say": "So the next time you feel anxious...", "screen": "Next time you're *anxious...*"}
+ ]}
