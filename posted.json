@@ -1894,5 +1894,46 @@
   },
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-12T14:53Z",
+  "slot": "15:00",
+  "theme": "tech",
+  "niche": "tech",
+  "trend": "surprising 'you never knew' tech-history facts and AI-training angles trending on Reels/Shorts this week",
+  "format": "voiceover",
+  "file": "reels/reel_20261212_1500_captcha_free_work.mp4",
+  "topic": "tech: reCAPTCHA (Luis von Ahn, Carnegie Mellon) used the second, unreadable word from scanned books/newspapers to digitize them: 100M+ CAPTCHAs solved a day, 4M+ words/day, >99% accuracy, NYT archive and Internet Archive books (von Ahn et al. 2008, Science; ScienceDaily 2008-08-14, NPR 2008-08-14)",
+  "hook": "Those blurry words you typed online... were secret work.",
+  "voice": "am_puck",
+  "background": {
+   "style": "warp",
+   "palette": "violet"
+  },
+  "music": {
+   "mood": "synthwave",
+   "key": "C",
+   "prog": "deep",
+   "bpm": 99,
+   "seed": 895654524
+  },
+  "outro": "If you learned something new, please subscribe and give this video a like. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#trending",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "18018486486003762",
+  "facebook": "1432631699942222_122103783381575923 (video 2060280777969303)",
+  "youtube": "skipped: Buffer error 'Limit reached: maximum number of posts YouTube allows in a day (2)'",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
