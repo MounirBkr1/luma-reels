@@ -1,0 +1,17 @@
+{"name": "reel_20261212_1700_why_vs_how", "theme": "stress", "voice": "bf_emma", "speed": 0.98, "highlight": "cyan",
+ "background": {"style": "aurora", "palette": "cyan"},
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Your brain keeps asking why... and that's the trap.", "screen": "Stuck asking *WHY?*"},
+  {"say": "Why did I say that? Why am I like this?", "screen": "Why am I *like this?*"},
+  {"say": "At night, these questions feel like problem-solving.", "screen": "It feels like *solving*"},
+  {"say": "But they're not. They just loop.", "screen": "It's just a *loop*"},
+  {"say": "Psychologist Ed Watkins, at the University of Exeter, describes two kinds of repetitive thinking.", "screen": "Two kinds of *overthinking*"},
+  {"say": "Abstract, why thinking... tends to keep people stuck.", "screen": "*Mistake:* asking why"},
+  {"say": "Concrete, how thinking... tends to help them move forward.", "screen": "*Instead:* ask how"},
+  {"say": "So swap the question. Not, why did this happen?", "screen": "Not *why it happened*"},
+  {"say": "But, what's one small step I can take tomorrow?", "screen": "*One small step* tomorrow"},
+  {"say": "Then let your mind rest. The step will wait for you.", "screen": "Let your mind *rest*"},
+  {"say": "Save this for the next night your thoughts won't stop.", "screen": "*Save* this for tonight"},
+  {"say": "So tonight, notice when...", "screen": "Notice *tonight*"}
+ ]}
