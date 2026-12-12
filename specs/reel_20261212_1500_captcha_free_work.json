@@ -1,0 +1,15 @@
+{"name": "reel_20261212_1500_captcha_free_work", "theme": "tech", "voice": "am_puck", "speed": 1.08,
+ "highlight": "cyan", "background": {"style": "warp", "palette": "violet"},
+ "lines": [
+  {"say": "Those blurry words you typed online... were secret work.", "screen": "Those blurry words were *secret work*"},
+  {"say": "Remember the old CAPTCHAs? Two twisted words.", "screen": "Two *twisted words*"},
+  {"say": "One word checked if you were human.", "screen": "One checked *you*"},
+  {"say": "The other... was a word no computer could read.", "screen": "The other? *Unreadable*"},
+  {"say": "It came from old scanned books and newspapers.", "screen": "From *old books*"},
+  {"say": "Scientist Luis von Ahn called it reCAPTCHA.", "screen": "It's called *reCAPTCHA*"},
+  {"say": "By 2008, people solved over a hundred million of them every day.", "screen": "*100 million* a day"},
+  {"say": "Over four million words a day... ninety-nine percent accurate.", "screen": "*4 million words* daily"},
+  {"say": "Old New York Times pages. Books for the Internet Archive. Digitized... by you.", "screen": "Digitized *by you*"},
+  {"say": "Did you know you were helping? Tell me in the comments.", "screen": "Did you *know?*"},
+  {"say": "Because every single one of...", "screen": "Every single one..."}
+ ]}
