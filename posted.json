@@ -1980,5 +1980,51 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-12T16:53Z",
+  "slot": "17:00",
+  "theme": "stress",
+  "niche": "stress-rumination",
+  "structure": "mistake-vs-solution",
+  "trend": "Night-time overthinking content trending this week (alphabet sleep hack / why thoughts feel heavier at night on TikTok, Lemon8, Sleepopolis)",
+  "format": "voiceover",
+  "file": "reels/reel_20261212_1700_why_vs_how.mp4",
+  "topic": "Night rumination: abstract 'why' questions keep the mind looping vs concrete 'how' thinking (one small step for tomorrow). Source: Watkins E.R. (2008) Constructive and unconstructive repetitive thought, Psychological Bulletin, University of Exeter (ore.exeter.ac.uk/repository/handle/10871/11162)",
+  "hook": "Your brain keeps asking why... and that's the trap.",
+  "voice": "bf_emma",
+  "background": {
+   "style": "aurora",
+   "palette": "cyan"
+  },
+  "music": {
+   "mood": "dreamy_pad",
+   "key": "G#",
+   "prog": "climb",
+   "bpm": 71,
+   "seed": 893657950
+  },
+  "outro": "If you learned something new, please subscribe and give this video a like. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#shortvideo",
+    "#viral",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#shortvideo",
+    "#trending"
+   ]
+  },
+  "media_id": null,
+  "instagram": "published (Windsor action succeeded 16:53:43Z; tool call timed out, media id not returned)",
+  "facebook": {
+   "video_id": "1730782161716935",
+   "post_id": "1432631699942222_122103876291575923"
+  },
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
