@@ -1,0 +1,60 @@
+{
+ "name": "reel_20261212_1400_quiet_draining_habits",
+ "theme": "stress",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "highlight": "cyan",
+ "background": {
+  "style": "flow",
+  "palette": "lavender"
+ },
+ "music": {
+  "theme": "calm"
+ },
+ "lines": [
+  {
+   "say": "Three quiet habits... are draining your calm.",
+   "screen": "3 habits *draining you*"
+  },
+  {
+   "say": "None of them feel like stress.",
+   "screen": "They don't *feel* like stress"
+  },
+  {
+   "say": "One. Two minutes of bad news.",
+   "screen": "1. *Bad news* scrolling"
+  },
+  {
+   "say": "At the University of Essex, two minutes of negative news... lowered mood.",
+   "screen": "2 minutes = *lower mood*"
+  },
+  {
+   "say": "Kind stories didn't. So scroll for calm.",
+   "screen": "Scroll for *calm* instead"
+  },
+  {
+   "say": "Two. Forgetting to drink water.",
+   "screen": "2. *Forgetting water*"
+  },
+  {
+   "say": "At UConn, losing one and a half percent of body water... brought fatigue and low mood.",
+   "screen": "*1.5%* less water = *tired*"
+  },
+  {
+   "say": "Three. Staying indoors all week.",
+   "screen": "3. *Indoors* all week"
+  },
+  {
+   "say": "In twenty thousand people, two hours a week in nature was linked to better wellbeing.",
+   "screen": "*2 hours* a week outside"
+  },
+  {
+   "say": "Small fixes... big calm. Save this, and comment which one is yours.",
+   "screen": "Which one is *yours?*"
+  },
+  {
+   "say": "Because these...",
+   "screen": "Because *these...*"
+  }
+ ]
+}
