@@ -1,0 +1,16 @@
+{"name": "reel_20261212_1300_inner_critic", "theme": "stress", "voice": "af_bella", "speed": 1.0, "highlight": "cyan",
+ "background": {"style": "aurora", "palette": "green"},
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Made a mistake at work... and you can't stop replaying it?", "screen": "Can't stop *replaying it?*"},
+  {"say": "Here's what most people do. And it makes it worse.", "screen": "What *most people* do"},
+  {"say": "Mistake: you attack yourself. Idiot. How could you?", "screen": "*Mistake:* attacking yourself"},
+  {"say": "It feels like motivation... but it's just more stress.", "screen": "Feels like *motivation*"},
+  {"say": "Instead: talk to yourself like a good friend would.", "screen": "*Instead:* talk like a friend"},
+  {"say": "Everyone slips. It's human. What can I learn here?", "screen": "*Everyone* slips"},
+  {"say": "Berkeley psychologists tested this in four experiments.", "screen": "*Four* experiments"},
+  {"say": "People who took the kind view were more motivated to fix their mistakes... not less.", "screen": "*More* motivated. Not less."},
+  {"say": "Kindness isn't letting yourself off the hook. It's how you get back up.", "screen": "How you *get back up*"},
+  {"say": "Save this for the next time your inner critic gets loud.", "screen": "*Save* this"},
+  {"say": "So the next time you've...", "screen": "Next time you've..."}
+ ]}
