@@ -1760,5 +1760,46 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-12T12:00Z",
+  "slot": "12:00",
+  "theme": "mystery",
+  "niche": "mystery",
+  "trend": "'unsolved mysteries nobody can explain' storytime videos keep trending on TikTok/Shorts (WatchMojo 'Top 10 Unsolved TikTok Mysteries')",
+  "format": "voiceover",
+  "file": "reels/reel_20261212_1200_voynich_manuscript.mp4",
+  "topic": "mystery: the Voynich manuscript, handwritten book in an unknown script with unidentified plant drawings; bought by book dealer Wilfrid Voynich in 1912; wartime codebreakers (e.g. William Friedman) failed to read it; University of Arizona radiocarbon dating (2009, published 2011) put the vellum at 1404-1438; held at Yale's Beinecke Library (MS 408). Sources: sciencedaily.com/releases/2011/02/110210153016.htm, livescience.com/12838-mystery-book-secret-110211-html.html, en.wikipedia.org/wiki/Voynich_manuscript",
+  "hook": "There's a book... nobody on Earth can read.",
+  "voice": "bm_george",
+  "background": {
+   "style": "nebula",
+   "palette": "violet"
+  },
+  "music": {
+   "mood": "cinematic",
+   "key": "D",
+   "prog": "deep",
+   "bpm": 72,
+   "seed": 2129663821
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#trending"
+   ]
+  },
+  "media_id": "18128789950898659",
+  "facebook": "1432631699942222_122103659343575923 (video 1487614630014968)",
+  "youtube": "https://www.youtube.com/watch?v=ymCabaUuoS0",
+  "youtube_via": "windsor",
+  "tiktok": "skipped (December quota)"
  }
 ]
