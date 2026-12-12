@@ -1801,5 +1801,52 @@
   "youtube": "https://www.youtube.com/watch?v=ymCabaUuoS0",
   "youtube_via": "windsor",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-12T12:53Z",
+  "slot": "13:00",
+  "theme": "stress",
+  "niche": "stress-work",
+  "structure": "mistake-vs-solution",
+  "trend": "'crashing out' at work / burnout and workplace-woes videos trending on TikTok (fastcompany.com/91361590)",
+  "format": "voiceover",
+  "file": "reels/reel_20261212_1300_inner_critic.mp4",
+  "topic": "stress-work: harsh self-criticism after a work mistake (mistake) vs self-compassionate self-talk like a friend (instead). Source: Breines & Chen 2012, Personality and Social Psychology Bulletin, UC Berkeley, 4 experiments: self-compassion increased motivation to improve after a weakness, wrong or failed test (pubmed.ncbi.nlm.nih.gov/22645164; psychologytoday.com science-of-willpower 201206 summary)",
+  "hook": "Made a mistake at work... and you can't stop replaying it?",
+  "voice": "af_bella",
+  "background": {
+   "style": "aurora",
+   "palette": "green"
+  },
+  "music": {
+   "mood": "ambient_space",
+   "key": "C#",
+   "prog": "noir",
+   "bpm": 63,
+   "seed": 1381502030
+  },
+  "outro": "If you learned something new, please subscribe and give this video a like. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#trending",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "18174810550465899",
+  "permalink": "https://www.instagram.com/reel/Dg2WNe-hrve/",
+  "facebook": "1432631699942222_122103702669575923",
+  "youtube": {
+   "status": "sent",
+   "url": "https://www.youtube.com/watch?v=wTgAz4QITrU",
+   "buffer_post_id": "6b1d43fcf30f22d706c784d1"
+  },
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
