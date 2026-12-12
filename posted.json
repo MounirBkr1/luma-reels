@@ -1848,5 +1848,51 @@
   },
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-12T13:57Z",
+  "slot": "14:00",
+  "theme": "stress",
+  "niche": "stress-habits",
+  "structure": "calm-story",
+  "trend": "Doomscrolling backlash and 'bloomscrolling' (scrolling calm, kind content) trending in Dec 2026 wellness coverage (Fast Company, YourTango, Paris Match 2026-12-06)",
+  "format": "voiceover",
+  "file": "reels/reel_20261212_1400_quiet_draining_habits.mp4",
+  "topic": "3 quiet draining habits: negative-news scrolling (Buchanan et al. 2021, PLOS ONE, Univ. of Essex: 2-4 min of COVID doom-scrolling lowered mood, kindness-scrolling did not; essex.ac.uk/news/2021/10/15), mild dehydration (Armstrong et al. 2012, J Nutrition, UConn: ~1.5% body-water loss worsened mood, fatigue, concentration; today.uconn.edu/2012/02), staying indoors (White et al. 2019, Scientific Reports, Univ. of Exeter, ~20,000 people: 120 min/week in nature linked to better health and wellbeing; sciencedaily 190613095227)",
+  "hook": "Three quiet habits... are draining your calm.",
+  "voice": "am_michael",
+  "background": {
+   "style": "flow",
+   "palette": "lavender"
+  },
+  "music": {
+   "mood": "warm_keys",
+   "key": "G",
+   "prog": "pop",
+   "bpm": 77,
+   "seed": 1553915112
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#trending"
+   ]
+  },
+  "media_id": "published 2026-12-12T13:57:12Z (Windsor action history succeeded; call timed out, id not yet in cached data)",
+  "facebook": "1432631699942222_122103747015575923",
+  "youtube": {
+   "status": "sent",
+   "url": "https://www.youtube.com/watch?v=_DixbbbUczw",
+   "buffer_post": "6b1d531ebc9ba00e326c8d61"
+  },
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
