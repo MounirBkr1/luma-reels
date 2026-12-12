@@ -1935,5 +1935,50 @@
   "youtube": "skipped: Buffer error 'Limit reached: maximum number of posts YouTube allows in a day (2)'",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-12T15:53Z",
+  "slot": "16:00",
+  "theme": "stress",
+  "niche": "stress-somatic",
+  "structure": "do-this-now",
+  "trend": "TikTok 'nervous system regulation' resets this month (tapping, horse breath, earlobe pulling, alternate nostril breathing, vagus nerve resets; Dazed, Bustle, Fast Company ME)",
+  "format": "voiceover",
+  "file": "reels/reel_20261212_1600_alternate_nostril.mp4",
+  "topic": "stress-somatic: guided alternate nostril breathing (nadi shodhana), close right nostril with thumb, in left 4, switch, out right, in right, switch, out left, 5 rounds. Source: Telles, Sharma & Balkrishna 2014, Med Sci Monit Basic Res 20:184-193 (PMC4247229): systolic BP fell, vagal HRV (RMSSD) rose during practice; small study, 26 men.",
+  "hook": "Anxious right now? Use one finger... and your nose.",
+  "voice": "af_heart",
+  "background": {
+   "style": "flow",
+   "palette": "ocean"
+  },
+  "music": {
+   "mood": "piano_arp",
+   "key": "C",
+   "prog": "climb",
+   "bpm": 81,
+   "seed": 1309221082
+  },
+  "outro": "If you learned something new, please subscribe and give this video a like. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#shortvideo",
+    "#trending",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#trending",
+    "#viral"
+   ]
+  },
+  "media_id": "unknown (create_video_post timed out at 60s; Windsor action history shows it succeeded at 15:52:59Z)",
+  "facebook": {
+   "video_id": "4593726717566641",
+   "post_id": "1432631699942222_122103832047575923"
+  },
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
