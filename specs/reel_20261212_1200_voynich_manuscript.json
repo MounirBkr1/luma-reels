@@ -1,0 +1,15 @@
+{"name": "reel_20261212_1200_voynich_manuscript", "theme": "mystery", "voice": "bm_george", "speed": 1.08, "highlight": "cyan",
+ "background": {"style": "nebula", "palette": "violet"},
+ "lines": [
+  {"say": "There's a book... nobody on Earth can read.", "screen": "Nobody can *read this book*"},
+  {"say": "The Voynich manuscript.", "screen": "The *Voynich manuscript*"},
+  {"say": "Hundreds of pages, in an alphabet no one recognizes.", "screen": "An *unknown alphabet*"},
+  {"say": "Full of plants... that don't seem to exist.", "screen": "Plants that *don't exist*"},
+  {"say": "A book dealer bought it in 1912.", "screen": "Found in *1912*"},
+  {"say": "Wartime codebreakers tried to crack it. They failed.", "screen": "Codebreakers *failed*"},
+  {"say": "Then scientists carbon dated the pages.", "screen": "Then came *carbon dating*"},
+  {"say": "Made between 1404 and 1438.", "screen": "Made in *1404-1438*"},
+  {"say": "Not a modern hoax. Six hundred years old... and still silent.", "screen": "600 years... *still silent*"},
+  {"say": "Code, lost language, or old hoax? Tell me in the comments.", "screen": "Code, language... *or hoax?*"},
+  {"say": "Because right now, there's a book...", "screen": "There's a *book...*"}
+ ]}
