@@ -2156,5 +2156,49 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-13T14:59Z",
+  "slot": "15:00",
+  "theme": "story",
+  "niche": "story",
+  "trend": "true-story 'storytime' survival/history narrations keep performing on TikTok/Reels (virlo.ai, hooked.so storytelling trend pages); Christmas-season timing",
+  "format": "voiceover",
+  "file": "reels/reel_20261213_1500_fell_from_the_sky.mp4",
+  "topic": "story: Juliane Koepcke, 17, sole survivor of LANSA Flight 508 (24 Dec 1971, Peru): fell ~3,000 m strapped to her seat row, broken collarbone, followed a creek for 11 days until lumberjacks found her; later a biologist studying bats in Peru (Panguana). Sources: en.wikipedia.org/wiki/Juliane_Koepcke, history.howstuffworks.com/historical-figures/juliane-koepcke.htm, irishtimes.com",
+  "hook": "She fell nearly two miles out of the sky... and walked out alive.",
+  "voice": "bm_fable",
+  "background": {
+   "style": "nebula",
+   "palette": "fire"
+  },
+  "music": {
+   "mood": "lofi",
+   "key": "A#",
+   "prog": "epic",
+   "bpm": 81,
+   "seed": 764617103
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#trending",
+    "#shortvideo",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#trending",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "18135907694307992",
+  "facebook": {
+   "video_id": "2433111364094647",
+   "post_id": "1432631699942222_122104624551575923"
+  },
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
