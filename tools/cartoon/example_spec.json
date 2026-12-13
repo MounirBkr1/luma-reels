@@ -1,0 +1,15 @@
+{"name": "reel_example_cartoon", "theme": "story", "voice": "am_michael", "speed": 1.15,
+ "scenes": "tools/cartoon/example.scenes.js",
+ "lines": [
+  {"say": "In nineteen fifty-four, brand new jet planes started breaking apart in the sky.", "scene": "hook", "hot": ["sky."], "sfx": [{"at": 0.75, "type": "crack"}]},
+  {"say": "And the reason was hiding in plain sight. The windows.", "scene": "windows", "hot": ["windows."], "sfx": [{"at": 0.45, "type": "pop"}]},
+  {"say": "The plane was the Comet, the world's first jet airliner. Fast, quiet, and the pride of Britain.", "scene": "proud", "hot": ["first", "jet"], "sfx": [{"at": 0.05, "type": "ding"}]},
+  {"say": "Then, in just three months, two Comets broke apart in mid-air.", "scene": "crash", "hot": ["three", "months,"]},
+  {"say": "So engineers put a whole Comet in a giant water tank, and pumped it up and down, flight after flight.", "scene": "tank", "hot": ["water", "tank,"]},
+  {"say": "Until the metal split open.", "scene": "split", "hot": ["split"], "sfx": [{"at": 0.35, "type": "crack"}]},
+  {"say": "The cracks started at sharp corners, like the square corners of its windows.", "scene": "corner", "hot": ["corners,", "square"]},
+  {"say": "You see, every flight inflates the cabin like a balloon.", "scene": "balloon", "hot": ["balloon."]},
+  {"say": "A sharp corner squeezes all that stress into one tiny point.", "scene": "stress", "hot": ["stress"]},
+  {"say": "A round window spreads it out.", "scene": "round", "hot": ["round"], "sfx": [{"at": 0.45, "type": "ding"}]},
+  {"say": "So next time you fly, look at your window. That curve is keeping you in the sky.", "scene": "end", "hot": ["curve"]}
+ ]}

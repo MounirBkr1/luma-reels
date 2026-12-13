@@ -1,0 +1,39 @@
+# Cartoon engine (2D animated explainer reels, since 2026-12-13)
+
+`python3 tools/cartoon.py specs/<name>.json` -> `reels/<name>.mp4` (+ `.music.json`, `.voice.json`, `.sheet.jpg`).
+About 2 minutes for a 45 s reel. Voice = Kokoro TTS (tools/tts.py), music = tools/music.py (new track each reel),
+word-by-word subtitles (1-2 words, Montserrat Black, white with black outline, `hot` words in yellow) at y≈1200.
+Format and genre inspired by viral "why" cartoon Shorts; **characters, art and scripts are always our own**.
+
+## Spec
+See `example_spec.json` + `example.scenes.js` (the "why plane windows are round" sample). One line = one scene:
+`{"say": "...", "scene": "<scene fn name>", "hot": ["exact", "words,"], "pause": 0.2, "sfx": [{"at": 0.5, "type": "pop|crack|ding"}]}`.
+`hot` words are matched ignoring case/punctuation. A whoosh plays on every scene change automatically.
+The engine inserts the polite follow/like line (scene `outro`, built in) before the last line.
+
+## Scenes file (`specs/<name>.scenes.js`)
+```js
+Object.assign(SCENES, {
+  hook(u, k, d, t) {            // u = s into the line, k = 0..1 progress, d = line length, t = global time
+    sky('#4dabf7', '#d0ebff'); clouds(t, 200, 1, 6);
+    bean('pip', 540, 1795, 1.25, { t, eyes: 'wide', mouth: 'o', la: 160, ra: 160 });
+  },
+});
+```
+Canvas 1080x1920, `ctx` is the 2D context. Keep the subtitle band y≈1100-1300 clear of key art; put characters with
+feet at y≈1795 (scale 1.0-1.35) and the main prop/illustration in y≈250-1050. Every scene must move
+(use u/k/t): a camera punch-in, a whip-flash between scenes, vignette and watermark are added automatically.
+
+Helpers: `clamp lerp ss(a,b,x) easeOut backOut rnd(seed)` · shapes `circle ell rrect line path(fill, stroke, lw) save(fn)
+text(str,x,y,size,color,font='Fredoka',stroke,lw)` · backgrounds `sky(top,bottom) clouds(t,speed,seed,n) cloud(x,y,s)
+sunburst(cx,cy,t,c1,c2,n) speedLines(t) ground(y,color) room(wall,floor,floorY)` · props `badge(str,x,y,color,size,rot)
+sign(str,x,y,{size,fill,color,rot}) bubble(str,x,y,tailX,tailY,{size,think}) arrow(x1,y1,x2,y2,color) sparkle(x,y,r,t)
+heart(x,y,s) ring(x,y,r,k,color) plane(x,y,s,{win:'square'|'round',crack,split,puff,trail,rot}) windowCloseup(...)`.
+
+## Cast (original "Luma beans")
+`bean(who, x, feetY, scale, opts)`; `who` = `'cap'` (Captain Bo, blue, pilot cap), `'pip'` (Pip, orange engineer,
+hard hat + glasses), `'kid'` (Noor, green kid) or a custom object `{body, belly, hat, glasses, hair, hatColor}` with
+hat `pilot|hard|crown|grad|beanie|chef|none`. Opts: `t` (always pass), `eyes normal|wide|happy`, `mouth
+smile|grin|o|frown|flat`, `talk` (animated mouth), `brow` (-1..1), `worry`, `la`/`ra` arm angles in degrees
+(0 = down, 90 = sideways, 180 = up), `look` (-1..1), `flip`, `tilt`, `hop`, `bounce`, `blink`, `prop: 'pointer'`, `seed`.
+Add new cast members to `CAST` in the scenes file (`CAST.chef = {...}`) to keep them reusable.
