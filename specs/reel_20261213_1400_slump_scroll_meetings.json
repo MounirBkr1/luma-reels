@@ -1,0 +1,14 @@
+{"name": "reel_20261213_1400_slump_scroll_meetings", "theme": "stress", "voice": "am_michael", "speed": 1.0,
+ "highlight": "cyan", "background": {"style": "aurora", "palette": "green"}, "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Three quiet habits... are winding up your stress.", "screen": "3 habits *winding you up*"},
+  {"say": "Habit one. You slump over your screen all day.", "screen": "*Mistake:* the slump"},
+  {"say": "In a University of Auckland study, people who sat upright under stress felt less fear and better self-esteem.", "screen": "*Instead:* sit tall"},
+  {"say": "Habit two. Meeting after meeting... with no gap.", "screen": "*Mistake:* back-to-back"},
+  {"say": "Microsoft's brain scans showed stress building up with each call. Short breaks reset it.", "screen": "*Instead:* 10-minute breaks"},
+  {"say": "Habit three. Scrolling social media for hours.", "screen": "*Mistake:* endless scroll"},
+  {"say": "At Penn, capping it at thirty minutes a day cut loneliness and low mood in three weeks.", "screen": "*Instead:* 30 minutes a day"},
+  {"say": "Small changes... a calmer body.", "screen": "Small changes. *Calmer you.*"},
+  {"say": "Which one is yours? Tell me in the comments.", "screen": "Which one is *yours?*"},
+  {"say": "Because these three quiet habits...", "screen": "These *3 quiet habits...*"}
+ ]}
