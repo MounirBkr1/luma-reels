@@ -2070,5 +2070,48 @@
   "youtube": "https://www.youtube.com/watch?v=ZwBikhmPDmA",
   "youtube_via": "windsor",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-13T12:50Z",
+  "slot": "13:00",
+  "theme": "stress",
+  "niche": "stress-work",
+  "structure": "calm-story",
+  "trend": "Sunday scaries / Sunday-night work dread (Cleveland Clinic, TIME, workplace anxiety surveys); posted on a Sunday",
+  "format": "voiceover",
+  "file": "reels/reel_20261213_1300_sunday_worry_writing.mp4",
+  "topic": "stress-work: Sunday scaries (anticipatory work anxiety) + 10-minute expressive worry writing; Ramirez & Beilock 2011, Science 331:211, University of Chicago: students who wrote about test worries for 10 min before a high-pressure exam scored better; worries load working memory (sources: pubmed.ncbi.nlm.nih.gov/21233387, news.uchicago.edu writing-about-worries story, health.clevelandclinic.org/sunday-scaries)",
+  "hook": "Dreading Monday already? Grab a pen.",
+  "voice": "af_heart",
+  "background": {
+   "style": "flow",
+   "palette": "ocean"
+  },
+  "music": {
+   "mood": "ambient_space",
+   "key": "C",
+   "prog": "night",
+   "bpm": 62,
+   "seed": 1932381757
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#trending",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#viral"
+   ]
+  },
+  "media_id": "18137682517802772",
+  "permalink": "https://www.instagram.com/reel/Dg46s5eBlSd/",
+  "facebook": "1432631699942222_122104540689575923 (video 1564591108780613)",
+  "youtube": "skipped: Buffer error 'The daily posting limit for this channel has been reached!' (post 6b1e94dbcc218f1d97a56062, status error)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
