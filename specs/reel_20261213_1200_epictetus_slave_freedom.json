@@ -1,0 +1,57 @@
+{
+ "name": "reel_20261213_1200_epictetus_slave_freedom",
+ "theme": "stoic",
+ "voice": "am_onyx",
+ "speed": 1.06,
+ "highlight": "gold",
+ "background": {
+  "style": "planet",
+  "palette": "mars"
+ },
+ "lines": [
+  {
+   "say": "He was born a slave... and an emperor studied his words.",
+   "screen": "Born a *slave*"
+  },
+  {
+   "say": "His name was Epictetus.",
+   "screen": "*Epictetus*"
+  },
+  {
+   "say": "Around 50 AD, he was owned by a man who served Emperor Nero.",
+   "screen": "Owned in *Nero's* Rome"
+  },
+  {
+   "say": "No money. No rights. No choice.",
+   "screen": "No *rights.* No *choice.*"
+  },
+  {
+   "say": "Freed, he taught philosophy... until Rome banished philosophers.",
+   "screen": "Then... *banished*"
+  },
+  {
+   "say": "So he opened a school in Greece. Students came anyway.",
+   "screen": "Students came *anyway*"
+  },
+  {
+   "say": "He never wrote a book. A student did.",
+   "screen": "He wrote *nothing*"
+  },
+  {
+   "say": "It starts like this: some things are up to us... and some are not.",
+   "screen": "Some things are *up to you*"
+  },
+  {
+   "say": "Your choices, your effort... that's yours. The rest? Let it go.",
+   "screen": "The rest... *let it go*"
+  },
+  {
+   "say": "Save this for the day you feel trapped.",
+   "screen": "*Save* this"
+  },
+  {
+   "say": "Never forget... this man",
+   "screen": "Never forget..."
+  }
+ ]
+}
