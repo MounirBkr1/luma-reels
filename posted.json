@@ -2113,5 +2113,48 @@
   "youtube": "skipped: Buffer error 'The daily posting limit for this channel has been reached!' (post 6b1e94dbcc218f1d97a56062, status error)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-13T14:05Z",
+  "slot": "14:00",
+  "theme": "stress",
+  "niche": "stress-habits",
+  "structure": "mistake-vs-solution",
+  "trend": "nervous-system regulation and 'bloomscrolling' instead of doomscrolling are trending wellness angles on TikTok/Reels (dazeddigital, yourtango, ypulse)",
+  "format": "voiceover",
+  "file": "reels/reel_20261213_1400_slump_scroll_meetings.mp4",
+  "topic": "3 quiet stress habits, mistake vs instead: slumping (Nair et al. 2015, Health Psychology, Univ. of Auckland RCT, 74 people: upright posture under stress -> higher self-esteem, better mood, lower fear; pubmed.ncbi.nlm.nih.gov/25222091); back-to-back meetings (Microsoft Human Factors Lab 2021 EEG study: beta-wave stress builds across back-to-back meetings, 10-min breaks reset it; microsoft.com/en-us/worklab/work-trend-index/brain-research); hours of social media (Hunt et al. 2018, J Social and Clinical Psychology, UPenn, 143 students: 30 min/day for 3 weeks reduced loneliness and depression; penntoday.upenn.edu/news/social-media-use-increases-depression-and-loneliness)",
+  "hook": "Three quiet habits... are winding up your stress.",
+  "voice": "am_michael",
+  "background": {
+   "style": "aurora",
+   "palette": "green"
+  },
+  "music": {
+   "mood": "music_box",
+   "key": "C#",
+   "prog": "float",
+   "bpm": 81,
+   "seed": 50018447
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#viral",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#trending"
+   ]
+  },
+  "media_id": "18104890982670800",
+  "permalink": "https://www.instagram.com/reel/Dg5CCqEhAPb/",
+  "facebook": "1432631699942222_122104582605575923",
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
