@@ -1,0 +1,61 @@
+{
+ "name": "reel_20261213_1500_fell_from_the_sky",
+ "theme": "story",
+ "voice": "bm_fable",
+ "speed": 1.1,
+ "highlight": "gold",
+ "background": {
+  "style": "nebula",
+  "palette": "fire"
+ },
+ "lines": [
+  {
+   "say": "She fell nearly two miles out of the sky... and walked out alive.",
+   "screen": "She fell *two miles*"
+  },
+  {
+   "say": "Christmas Eve, 1971. Peru.",
+   "screen": "Christmas Eve, *1971*"
+  },
+  {
+   "say": "Juliane Koepcke, seventeen, is flying with her mother.",
+   "screen": "Juliane, *17*"
+  },
+  {
+   "say": "Lightning. The plane breaks apart.",
+   "screen": "The plane *breaks apart*"
+  },
+  {
+   "say": "She falls three kilometers... still strapped to her seat row.",
+   "screen": "Still *strapped in*"
+  },
+  {
+   "say": "She wakes alone in the Amazon. Collarbone broken.",
+   "screen": "Alone in the *Amazon*"
+  },
+  {
+   "say": "Her parents were biologists. One lesson... follow the water.",
+   "screen": "Follow the *water*"
+  },
+  {
+   "say": "For eleven days, she follows a creek.",
+   "screen": "*11 days*"
+  },
+  {
+   "say": "Then lumberjacks find her.",
+   "screen": "Found by *lumberjacks*"
+  },
+  {
+   "say": "She became a biologist... studying that same jungle.",
+   "screen": "She *went back*"
+  },
+  {
+   "say": "Would you have made it? Comment below.",
+   "screen": "Would *you* survive?"
+  },
+  {
+   "say": "Because one girl... fell nearly two miles.",
+   "screen": "One *girl...*"
+  }
+ ]
+}
