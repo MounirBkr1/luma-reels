@@ -1,0 +1,22 @@
+{
+ "name": "reel_20261213_1300_sunday_worry_writing",
+ "theme": "stress",
+ "voice": "af_heart",
+ "speed": 0.98,
+ "highlight": "cyan",
+ "background": {"style": "flow", "palette": "ocean"},
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Dreading Monday already? Grab a pen.", "screen": "Dreading *Monday?*"},
+  {"say": "That heavy Sunday feeling has a name... the Sunday scaries.", "screen": "The *Sunday scaries*"},
+  {"say": "It's your brain rehearsing tomorrow's pressure... tonight.", "screen": "Rehearsing *tomorrow*"},
+  {"say": "At the University of Chicago, researchers tried something simple.", "screen": "A simple *experiment*"},
+  {"say": "Before a high-pressure exam, some students wrote about their worries... for ten minutes.", "screen": "10 minutes of *worry writing*"},
+  {"say": "They didn't fix anything. They just wrote it down.", "screen": "Just *write it down*"},
+  {"say": "And those students did better on the test.", "screen": "They did *better*"},
+  {"say": "Worries take up space in your working memory. Writing them out... frees that space.", "screen": "Writing *frees space*"},
+  {"say": "So tonight, ten minutes. Every worry about the week, on paper.", "screen": "Tonight: *10 minutes*"},
+  {"say": "Save this for your next Sunday.", "screen": "*Save* this"},
+  {"say": "And the next time you're", "screen": "Next time you're..."}
+ ]
+}
