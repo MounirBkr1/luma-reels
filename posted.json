@@ -2242,5 +2242,47 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-13T16:55Z",
+  "slot": "17:00",
+  "theme": "stress",
+  "niche": "stress-rumination",
+  "structure": "calm-story",
+  "trend": "night overthinking / 'why thoughts feel heavier at night' and the alphabet sleep hack trending on TikTok/Lemon8 this week",
+  "format": "voiceover",
+  "file": "reels/reel_20261213_1700_five_word_defusion.mp4",
+  "topic": "Night rumination: cognitive defusion (ACT), prefix a looping thought with 'I'm having the thought that...' instead of arguing with it. Source: Healy, Barnes-Holmes et al. 2008, The Psychological Record 58:623-640 (Maynooth Univ.): defused presentation reduced discomfort of negative self-statements (contextualscience.org).",
+  "hook": "Lying awake... with one thought on repeat?",
+  "voice": "bf_emma",
+  "background": {
+   "style": "flow",
+   "palette": "lavender"
+  },
+  "music": {
+   "mood": "piano_arp",
+   "key": "F#",
+   "prog": "dream",
+   "bpm": 80,
+   "seed": 1814307536
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#trending",
+    "#viral",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#trending",
+    "#viral"
+   ]
+  },
+  "media_id": "unknown (create_video_post timed out; Windsor action history shows succeeded 16:55:47 UTC)",
+  "facebook": "video 4609506419322172, post 1432631699942222_122104718685575923",
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
