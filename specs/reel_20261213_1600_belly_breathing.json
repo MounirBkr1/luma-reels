@@ -1,0 +1,64 @@
+{
+ "name": "reel_20261213_1600_belly_breathing",
+ "theme": "stress",
+ "voice": "af_bella",
+ "speed": 0.97,
+ "highlight": "cyan",
+ "background": {
+  "style": "planet",
+  "palette": "earth"
+ },
+ "music": {
+  "theme": "calm"
+ },
+ "lines": [
+  {
+   "say": "Stressed right now? Put one hand on your belly.",
+   "screen": "Stressed? *Hand on belly*"
+  },
+  {
+   "say": "When tense, most of us breathe high and fast... from the chest.",
+   "screen": "We breathe from the *chest*"
+  },
+  {
+   "say": "Let's breathe low instead. With me.",
+   "screen": "Breathe *low* with me"
+  },
+  {
+   "say": "Breathe in through your nose... and let your belly push your hand out.",
+   "screen": "Belly *pushes out*"
+  },
+  {
+   "say": "Two... three... four.",
+   "screen": "*2... 3... 4...*"
+  },
+  {
+   "say": "Now breathe out slowly... and feel your hand sink back.",
+   "screen": "Hand *sinks back*"
+  },
+  {
+   "say": "Two... three... four... five... six.",
+   "screen": "*Slow* exhale"
+  },
+  {
+   "say": "One more time... in, belly out... and slowly out.",
+   "screen": "One *more time*"
+  },
+  {
+   "say": "This is diaphragmatic breathing.",
+   "screen": "*Diaphragmatic* breathing"
+  },
+  {
+   "say": "In one eight-week study, adults who practiced it had lower levels of cortisol, a stress hormone.",
+   "screen": "Lower *cortisol*"
+  },
+  {
+   "say": "Save this for your next stressful moment.",
+   "screen": "*Save* this"
+  },
+  {
+   "say": "And whenever you feel stressed right now,",
+   "screen": "Stressed *right now?*"
+  }
+ ]
+}
