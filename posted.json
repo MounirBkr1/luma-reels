@@ -2200,5 +2200,47 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-13T15:57Z",
+  "slot": "16:00",
+  "theme": "stress",
+  "niche": "stress-somatic",
+  "structure": "do-this-now",
+  "trend": "'nervous system regulation' / quick calming hacks on TikTok (Fast Company, Bustle Dec 2026)",
+  "format": "voiceover",
+  "file": "reels/reel_20261213_1600_belly_breathing.mp4",
+  "topic": "stress-somatic: guided diaphragmatic (belly) breathing, hand on belly, in 4 belly out, out 6 hand sinks. Source: Ma X. et al. 2017, Frontiers in Psychology 8:874 (8-week diaphragmatic breathing training lowered salivary cortisol in healthy adults).",
+  "hook": "Stressed right now? Put one hand on your belly.",
+  "voice": "af_bella",
+  "background": {
+   "style": "planet",
+   "palette": "earth"
+  },
+  "music": {
+   "mood": "dreamy_pad",
+   "key": "D",
+   "prog": "axis",
+   "bpm": 61,
+   "seed": 1489942528
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "18191530123371244",
+  "facebook": "1432631699942222_122104671189575923",
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
