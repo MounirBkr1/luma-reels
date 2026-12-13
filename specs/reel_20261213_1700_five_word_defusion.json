@@ -1,0 +1,60 @@
+{
+ "name": "reel_20261213_1700_five_word_defusion",
+ "theme": "stress",
+ "voice": "bf_emma",
+ "speed": 0.98,
+ "highlight": "cyan",
+ "background": {
+  "style": "flow",
+  "palette": "lavender"
+ },
+ "music": {
+  "theme": "calm"
+ },
+ "lines": [
+  {
+   "say": "Lying awake... with one thought on repeat?",
+   "screen": "One thought... *on repeat?*"
+  },
+  {
+   "say": "Like... I'm going to mess this up.",
+   "screen": "*I'll mess this up.*"
+  },
+  {
+   "say": "Arguing with it rarely works. The thought just pushes back.",
+   "screen": "Arguing *pushes back*"
+  },
+  {
+   "say": "Psychologists use a gentler trick, called defusion.",
+   "screen": "Try *defusion*"
+  },
+  {
+   "say": "Don't fight the thought. Add five words in front of it.",
+   "screen": "Add *five words*"
+  },
+  {
+   "say": "I'm having the thought that...",
+   "screen": "*I'm having the thought that...*"
+  },
+  {
+   "say": "I'm having the thought that I'll mess this up.",
+   "screen": "...I'll mess this up"
+  },
+  {
+   "say": "Hear the difference? It's not a fact anymore. It's a thought, passing through.",
+   "screen": "Not a fact. *A thought.*"
+  },
+  {
+   "say": "In a 2008 study, saying negative thoughts this way made them feel less upsetting.",
+   "screen": "Feels *less upsetting*"
+  },
+  {
+   "say": "Save this for the next night your mind won't go quiet.",
+   "screen": "*Save* this for tonight"
+  },
+  {
+   "say": "Because when you're lying awake...",
+   "screen": "When you're *lying awake...*"
+  }
+ ]
+}
