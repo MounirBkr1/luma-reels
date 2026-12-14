@@ -1,0 +1,125 @@
+{
+ "name": "reel_20261214_1500_sailing_stones",
+ "theme": "mystery",
+ "voice": "bm_george",
+ "speed": 1.1,
+ "scenes": "specs/reel_20261214_1500_sailing_stones.scenes.js",
+ "lines": [
+  {
+   "say": "Heavy rocks slide across this desert... by themselves.",
+   "scene": "hook",
+   "hot": [
+    "themselves."
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "In Death Valley, these rocks leave tracks over two hundred feet long.",
+   "scene": "tracks",
+   "hot": [
+    "two",
+    "hundred"
+   ]
+  },
+  {
+   "say": "Some weigh as much as seven hundred pounds.",
+   "scene": "heavy",
+   "hot": [
+    "seven",
+    "hundred"
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "For decades, people blamed aliens, magnets, hurricanes.",
+   "scene": "theories",
+   "hot": [
+    "aliens,"
+   ]
+  },
+  {
+   "say": "So scientists hid GPS trackers in the rocks... and waited.",
+   "scene": "gps",
+   "hot": [
+    "GPS"
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Two winters later, they caught them moving.",
+   "scene": "caught",
+   "hot": [
+    "moving."
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The secret? A shallow pond, frozen into ice thinner than a pencil.",
+   "scene": "ice",
+   "hot": [
+    "ice"
+   ]
+  },
+  {
+   "say": "You see, when the sun hits, that ice cracks into huge floating sheets.",
+   "scene": "cracks",
+   "hot": [
+    "cracks"
+   ],
+   "sfx": [
+    {
+     "at": 0.45,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "A gentle breeze pushes the sheets, and they shove the rocks like a glass bulldozer.",
+   "scene": "push",
+   "hot": [
+    "bulldozer"
+   ]
+  },
+  {
+   "say": "The rocks don't sail at all. The ice does.",
+   "scene": "payoff",
+   "hot": [
+    "ice"
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "And somewhere out there, right now...",
+   "scene": "loop",
+   "hot": [
+    "right",
+    "now..."
+   ]
+  }
+ ]
+}
