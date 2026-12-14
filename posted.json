@@ -2284,5 +2284,49 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-14T11:54Z",
+  "slot": "12:00",
+  "theme": "science-why",
+  "niche": "science-why",
+  "trend": "everyday body 'why' explainers (science-why Shorts trend, Dec 2026)",
+  "format": "cartoon",
+  "file": "reels/reel_20261214_1200_why_fingers_wrinkle.mp4",
+  "topic": "science-why: fingers wrinkle in water because the autonomic nervous system constricts blood vessels under the fingertips (fingers with a cut nerve stay smooth); Newcastle University 2013 (Kareklas, Nettle, Smulders, Biology Letters): wrinkled fingers moved wet marbles ~12% faster, no difference for dry; tread-like grip. Sources: ncl.ac.uk press 2013/01, nature.com news 2013.12175, npr.org 2013/01/11",
+  "hook": "Wrinkly bath fingers? That's not water damage.",
+  "voice": "am_michael",
+  "characters": [
+   "kid",
+   "pip",
+   "cap",
+   "doc (new purple bean)",
+   "ancestor bean"
+  ],
+  "music": {
+   "mood": "acoustic",
+   "key": "A",
+   "prog": "pop",
+   "bpm": 86,
+   "seed": 1048409769
+  },
+  "outro": "If you learned something new, please subscribe and give this video a like. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#shortvideo",
+    "#viral"
+   ]
+  },
+  "media_id": "unknown (Windsor timed out at 60s; action history shows create_video_post succeeded 2026-12-14T11:54:07Z)",
+  "facebook": "1432631699942222_122105590515575923",
+  "youtube": "https://www.youtube.com/watch?v=oP1YLu8EI4A",
+  "youtube_via": "windsor",
+  "tiktok": "skipped (December quota)"
  }
 ]
