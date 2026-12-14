@@ -24,6 +24,12 @@ synthwave, cinematic, dreamy_pad, ambient_space, warm_keys), never the same mood
 mood+key+progression combo already used, reading `"music"` entries in `posted.json`. It prints `MUSIC: {...}` and writes
 `reels/<name>.music.json`; copy that object into the reel's posted.json entry as `"music"`.
 
+## Cartoon reels (2D animated explainers with subtitles, since 2026-12-13)
+`python3 tools/cartoon.py specs/<name>.json` renders a 2D cartoon reel (original bean characters, flat vector scenes,
+English voiceover, big word-by-word subtitles, fresh music) in ~2 minutes. Spec + per-reel scenes file format and the
+drawing API: `tools/cartoon/README.md`; working example: `tools/cartoon/example_spec.json`. Commit the mp4, the spec and
+the `.scenes.js`; never the `.wav`, `.music.json`, `.voice.json` or `.sheet.jpg`.
+
 ## Voiceover reels (faceless format, since 2026-12-08)
 `python3 tools/render.py voiceover reels <spec.json>` makes a 30-45 s reel with an English AI voiceover (Kokoro-82M,
 free, offline, Apache-2.0; `tools/tts.py` fetches the weights from npm on first use, ~120 MB, ~1 min), big punchy
