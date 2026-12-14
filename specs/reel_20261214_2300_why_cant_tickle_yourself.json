@@ -1,0 +1,15 @@
+{"name": "reel_20261214_2300_why_cant_tickle_yourself", "theme": "psychology", "voice": "bm_fable", "speed": 1.12,
+ "scenes": "specs/reel_20261214_2300_why_cant_tickle_yourself.scenes.js",
+ "lines": [
+  {"say": "Try to tickle yourself right now. Nothing, right?", "scene": "hook", "hot": ["tickle", "Nothing,"], "sfx": [{"at": 0.7, "type": "pop"}]},
+  {"say": "But when someone else does it, you can't stop laughing.", "scene": "other", "hot": ["laughing."], "sfx": [{"at": 0.5, "type": "pop"}]},
+  {"say": "Scientists at University College London wanted to know why.", "scene": "lab", "hot": ["why."], "sfx": [{"at": 0.8, "type": "ding"}]},
+  {"say": "So they built a tickle robot that you control yourself.", "scene": "robot", "hot": ["tickle", "robot"]},
+  {"say": "You move the handle, a soft foam tip strokes your palm... and? Barely anything.", "scene": "boring", "hot": ["Barely"]},
+  {"say": "But add a tiny delay before the touch... and suddenly it tickles.", "scene": "delay", "hot": ["delay", "tickles."], "sfx": [{"at": 0.75, "type": "pop"}]},
+  {"say": "The longer the delay, the more ticklish it feels.", "scene": "longer", "hot": ["longer"]},
+  {"say": "You see, your cerebellum predicts the feeling of every move you make.", "scene": "brain", "hot": ["cerebellum"], "sfx": [{"at": 0.4, "type": "ding"}]},
+  {"say": "It's a spoiler. Your brain already knows the ending, so there's no surprise.", "scene": "spoiler", "hot": ["spoiler."]},
+  {"say": "A tickle only works when your brain can't guess what's coming.", "scene": "payoff", "hot": ["guess"], "sfx": [{"at": 0.6, "type": "ding"}]},
+  {"say": "So go on... try it again.", "scene": "end", "hot": ["again."]}
+ ]}
