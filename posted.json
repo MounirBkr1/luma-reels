@@ -2328,5 +2328,54 @@
   "youtube": "https://www.youtube.com/watch?v=oP1YLu8EI4A",
   "youtube_via": "windsor",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-14T12:53Z",
+  "slot": "13:00",
+  "theme": "stress",
+  "niche": "stress-work",
+  "structure": "why-explainer",
+  "trend": "deadline/layoff anxiety and 'crashing out' at work trending on TikTok workplace content (Fast Company, SAN, Dec 2026)",
+  "format": "cartoon",
+  "file": "reels/reel_20261214_1300_deadline_brain_freeze.mp4",
+  "topic": "stress-work: why the brain goes blank before a deadline: amygdala alarm + stress chemicals; even mild acute stress rapidly impairs prefrontal cortex function (Arnsten 2009, Nature Reviews Neuroscience, Yale, nature.com/articles/nrn2648); fix = affect labeling, naming the feeling reduced amygdala response in fMRI (Lieberman et al. 2007, Psychological Science, UCLA, pubmed 17576282)",
+  "hook": "Big deadline... and your brain goes totally blank?",
+  "voice": "af_heart",
+  "characters": [
+   "pip",
+   "kid",
+   "cap",
+   "boss (new purple manager bean)"
+  ],
+  "music": {
+   "mood": "warm_keys",
+   "key": "A",
+   "prog": "climb",
+   "bpm": 72,
+   "seed": 1448677431
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#shortvideo",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#trending"
+   ]
+  },
+  "media_id": "unknown (Windsor timed out at 60s; action history shows create_video_post succeeded 2026-12-14T12:49:50Z)",
+  "permalink": null,
+  "facebook": "video 1454343500020559, post 1432631699942222_122105666373575923",
+  "youtube": {
+   "status": "sent",
+   "url": "https://www.youtube.com/watch?v=xAk1OaaDP8U",
+   "buffer_post": "6b1fe654ceeb3547732b0d3c"
+  },
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
