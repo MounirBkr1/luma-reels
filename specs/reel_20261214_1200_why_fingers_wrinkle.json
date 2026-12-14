@@ -1,0 +1,115 @@
+{
+ "name": "reel_20261214_1200_why_fingers_wrinkle",
+ "theme": "science-why",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": "specs/reel_20261214_1200_why_fingers_wrinkle.scenes.js",
+ "lines": [
+  {
+   "say": "Wrinkly bath fingers? That's not water damage.",
+   "scene": "hook",
+   "hot": [
+    "not"
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "It's your body switching on rain tires.",
+   "scene": "tires",
+   "hot": [
+    "rain",
+    "tires."
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Doctors noticed something weird. If a finger's nerve is cut, it stays smooth.",
+   "scene": "nerve",
+   "hot": [
+    "nerve",
+    "smooth."
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "So your nervous system wrinkles them on purpose.",
+   "scene": "brain",
+   "hot": [
+    "on",
+    "purpose."
+   ]
+  },
+  {
+   "say": "It squeezes tiny blood vessels, and the skin folds into grooves.",
+   "scene": "vessels",
+   "hot": [
+    "grooves."
+   ]
+  },
+  {
+   "say": "In twenty thirteen, Newcastle University scientists tested it with wet marbles.",
+   "scene": "lab",
+   "hot": [
+    "wet",
+    "marbles."
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Wrinkly fingers were about twelve percent faster. Dry marbles? No difference.",
+   "scene": "race",
+   "hot": [
+    "twelve",
+    "percent"
+   ],
+   "sfx": [
+    {
+     "at": 0.45,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "You see, grooves work like tire treads, channeling water away.",
+   "scene": "treads",
+   "hot": [
+    "tire",
+    "treads,"
+   ]
+  },
+  {
+   "say": "Handy for our ancestors, grabbing food from streams.",
+   "scene": "ancestors",
+   "hot": [
+    "streams."
+   ]
+  },
+  {
+   "say": "So next time you're in the bath... look at your fingers.",
+   "scene": "end",
+   "hot": [
+    "fingers."
+   ]
+  }
+ ]
+}
