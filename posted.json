@@ -2425,5 +2425,51 @@
   },
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-14T14:51Z",
+  "slot": "15:00",
+  "theme": "mystery",
+  "niche": "mystery",
+  "trend": "'Mystery solved' strange-but-true explainers and 'why' cartoon Shorts (weird-facts lists trending this week)",
+  "format": "cartoon",
+  "file": "reels/reel_20261214_1500_sailing_stones.mp4",
+  "topic": "mystery: Death Valley sailing stones (Racetrack Playa): rocks up to ~700 lb leave tracks 200+ ft; studied since the 1940s; Norris et al. GPS-tagged rocks from winter 2011, saw them move Dec 2013 (PLOS ONE 2014): thin (<5 mm) pond ice breaks up in sun, light winds ~3-5 m/s push ice panels that shove the rocks. Sources: nps.gov/deva/learn/news/racetrack.htm, pmc.ncbi.nlm.nih.gov/articles/PMC4146553",
+  "hook": "Heavy rocks slide across this desert... by themselves.",
+  "voice": "bm_george",
+  "characters": [
+   "kid",
+   "ranger (new)",
+   "pip",
+   "cap"
+  ],
+  "music": {
+   "mood": "synthwave",
+   "key": "E",
+   "prog": "noir",
+   "bpm": 99,
+   "seed": 1445439558
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#trending",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#trending"
+   ]
+  },
+  "media_id": "18120420700831798",
+  "facebook": {
+   "video_id": "1156888896976885",
+   "post_id": "1432631699942222_122105770797575923"
+  },
+  "youtube": "skipped: Buffer error 'Limit reached: maximum number of posts YouTube allows in a day (2)'",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
