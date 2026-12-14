@@ -1,0 +1,135 @@
+{
+ "name": "reel_20261214_1300_deadline_brain_freeze",
+ "theme": "stress",
+ "voice": "af_heart",
+ "speed": 1.04,
+ "scenes": "specs/reel_20261214_1300_deadline_brain_freeze.scenes.js",
+ "music": {
+  "theme": "calm"
+ },
+ "lines": [
+  {
+   "say": "Big deadline... and your brain goes totally blank?",
+   "scene": "hook",
+   "hot": [
+    "blank?"
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Not laziness. Your brain's alarm just grabbed the wheel.",
+   "scene": "alarm",
+   "hot": [
+    "laziness.",
+    "alarm"
+   ]
+  },
+  {
+   "say": "Up front sits your planner. It makes lists and solves problems.",
+   "scene": "planner",
+   "hot": [
+    "planner."
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Deep inside sits the alarm, the amygdala.",
+   "scene": "amygdala",
+   "hot": [
+    "amygdala."
+   ]
+  },
+  {
+   "say": "Under pressure, it floods you with stress chemicals.",
+   "scene": "flood",
+   "hot": [
+    "stress"
+   ]
+  },
+  {
+   "say": "Yale research shows even mild stress can knock the planner offline.",
+   "scene": "yale",
+   "hot": [
+    "offline."
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "Like a smoke alarm so loud, nobody hears the plan.",
+   "scene": "smoke",
+   "hot": [
+    "smoke",
+    "alarm"
+   ]
+  },
+  {
+   "say": "The fix? Name the feeling.",
+   "scene": "name",
+   "hot": [
+    "Name"
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I feel panicked about this deadline.",
+   "scene": "say",
+   "hot": [
+    "panicked"
+   ]
+  },
+  {
+   "say": "A UCLA brain scan study found naming feelings turns the alarm down.",
+   "scene": "study",
+   "hot": [
+    "naming"
+   ],
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "And the planner gets its desk back.",
+   "scene": "payoff",
+   "hot": [
+    "desk",
+    "back."
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So when a deadline hits and your brain goes...",
+   "scene": "loop",
+   "hot": [
+    "deadline"
+   ]
+  }
+ ]
+}
