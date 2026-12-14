@@ -2377,5 +2377,53 @@
   },
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-14T13:51Z",
+  "slot": "14:00",
+  "theme": "stress",
+  "niche": "stress-habits",
+  "structure": "mistake-vs-solution",
+  "trend": "'secret stressors' / reverse-wellness and nervous-system-regulation content trending on TikTok (Marie Claire UK, Fast Company ME)",
+  "format": "cartoon",
+  "file": "reels/reel_20261214_1400_clutter_pings_indoors.mp4",
+  "topic": "3 quiet stress habits, mistake vs instead: home clutter (Saxbe & Repetti 2010, Personality and Social Psychology Bulletin, UCLA: people describing homes as cluttered had flatter daily cortisol slopes; psych.ucla.edu) -> clear one surface; notifications on (Kushlev, Proulx & Dunn, CHI 2016, UVA/UBC, 221 students: alerts on for a week -> more inattention and hyperactivity; news.virginia.edu) -> mute all but people; never going outside (Hunter et al. 2019, Frontiers in Psychology, Univ. of Michigan: 20-30 min nature experience lowered salivary cortisol; PMC6458297) -> 20 min somewhere green",
+  "hook": "That messy desk? It's quietly raising your stress.",
+  "voice": "af_bella",
+  "characters": [
+   "pip",
+   "kid",
+   "cap"
+  ],
+  "music": {
+   "mood": "ambient_space",
+   "key": "C#",
+   "prog": "epic",
+   "bpm": 61,
+   "seed": 1000015699
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#trending",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "unknown (Windsor timed out at 60s; action history shows create_video_post succeeded 2026-12-14T13:49:51Z)",
+  "permalink": null,
+  "facebook": "video 1509806061259540, post 1432631699942222_122105721321575923",
+  "youtube": {
+   "status": "sent",
+   "url": "https://www.youtube.com/watch?v=rV2gvELp4dI",
+   "buffer_post": "6b1ff42e31b709bd6838a4f5"
+  },
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
