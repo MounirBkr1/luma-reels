@@ -1,0 +1,21 @@
+{
+ "name": "reel_20261214_1600_butterfly_hug",
+ "theme": "stress",
+ "voice": "af_heart",
+ "speed": 1.03,
+ "scenes": "specs/reel_20261214_1600_butterfly_hug.scenes.js",
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Feeling wound up? Give yourself a hug... right now.", "scene": "hook", "hot": ["hug..."], "sfx": [{"at": 0.55, "type": "pop"}]},
+  {"say": "Therapists teach this one. It's called the butterfly hug.", "scene": "name", "hot": ["butterfly", "hug."], "sfx": [{"at": 0.6, "type": "ding"}]},
+  {"say": "Cross your arms over your chest, and rest your hands on your shoulders.", "scene": "cross", "hot": ["Cross", "shoulders."]},
+  {"say": "Now tap... left, right... slowly, like butterfly wings.", "scene": "tap", "hot": ["left,", "right..."]},
+  {"say": "Breathe in through your nose... and out through your mouth.", "scene": "breathe", "hot": ["nose...", "mouth."]},
+  {"say": "Left... right... left... right. Keep that gentle rhythm going.", "scene": "rhythm", "hot": ["gentle", "rhythm"]},
+  {"say": "You see, this left, right tapping is called bilateral stimulation.", "scene": "bilateral", "hot": ["bilateral"]},
+  {"say": "Think of a parent rocking a baby. A slow, steady beat is soothing.", "scene": "rock", "hot": ["rocking", "soothing."]},
+  {"say": "In one small study, students felt less anxious after using it.", "scene": "study", "hot": ["less", "anxious"], "sfx": [{"at": 0.7, "type": "ding"}]},
+  {"say": "Keep going for a few minutes, and just notice how you feel.", "scene": "minutes", "hot": ["few", "minutes,"]},
+  {"say": "So the next time you're feeling wound up...", "scene": "loop", "hot": ["wound", "up..."]}
+ ]
+}
