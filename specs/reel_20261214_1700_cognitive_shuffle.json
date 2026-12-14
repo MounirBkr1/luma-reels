@@ -1,0 +1,128 @@
+{
+ "name": "reel_20261214_1700_cognitive_shuffle",
+ "theme": "stress",
+ "voice": "am_michael",
+ "speed": 1.04,
+ "scenes": "specs/reel_20261214_1700_cognitive_shuffle.scenes.js",
+ "music": {
+  "theme": "calm"
+ },
+ "lines": [
+  {
+   "say": "Why does your brain start worrying... the second you lie down?",
+   "scene": "hook",
+   "hot": [
+    "worrying..."
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "All day, noise keeps it busy. Then the lights go off.",
+   "scene": "busy",
+   "hot": [
+    "lights",
+    "off."
+   ],
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Silence. And every unfinished worry gets the stage.",
+   "scene": "stage",
+   "hot": [
+    "stage."
+   ]
+  },
+  {
+   "say": "Your tired brain treats each one like a problem to solve now.",
+   "scene": "alarm",
+   "hot": [
+    "solve",
+    "now."
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "So it loops... and keeps you wide awake.",
+   "scene": "loop",
+   "hot": [
+    "loops..."
+   ]
+  },
+  {
+   "say": "You see, real sleep starts with random, drifting pictures.",
+   "scene": "drift",
+   "hot": [
+    "random,"
+   ]
+  },
+  {
+   "say": "A Canadian sleep researcher made that a trick. Cognitive shuffling.",
+   "scene": "trick",
+   "hot": [
+    "shuffling."
+   ],
+   "sfx": [
+    {
+     "at": 0.75,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Pick a word, like bed. B... banana, boat, balloon.",
+   "scene": "letterb",
+   "hot": [
+    "banana,",
+    "balloon."
+   ],
+   "sfx": [
+    {
+     "at": 0.35,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "E... egg, elephant. Picture each one. No story.",
+   "scene": "lettere",
+   "hot": [
+    "Picture"
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Your brain stops solving and drifts. In one student study, sleep came easier.",
+   "scene": "sleepy",
+   "hot": [
+    "drifts."
+   ]
+  },
+  {
+   "say": "So try it tonight... the second you lie down.",
+   "scene": "end",
+   "hot": [
+    "tonight..."
+   ]
+  }
+ ]
+}
