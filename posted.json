@@ -2471,5 +2471,49 @@
   "youtube": "skipped: Buffer error 'Limit reached: maximum number of posts YouTube allows in a day (2)'",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-14T15:50Z",
+  "slot": "16:00",
+  "theme": "stress",
+  "niche": "stress-somatic",
+  "structure": "do-this-now",
+  "trend": "'Nervous system regulation' tricks (tapping, somatic self-soothing) trending on TikTok (Dazed, Fast Company, Marie Claire coverage)",
+  "format": "cartoon",
+  "file": "reels/reel_20261214_1600_butterfly_hug.mp4",
+  "topic": "stress-somatic: guided butterfly hug (cross arms, hands on shoulders, alternate left-right tapping, slow nose-in mouth-out breathing, a few minutes); bilateral stimulation. Sources: Oregon Dept of Education somatic toolkit (Butterfly Hug, Oct 2025); Journal of Nursing Practice (thejnp.org/index.php/jnp/article/view/668), one-group pre/post study, 22 nursing students, anxiety lower after.",
+  "hook": "Feeling wound up? Give yourself a hug... right now.",
+  "voice": "af_heart",
+  "characters": [
+   "mo (new pink bean)",
+   "kid",
+   "pip",
+   "cap"
+  ],
+  "music": {
+   "mood": "music_box",
+   "key": "C#",
+   "prog": "lift",
+   "bpm": 80,
+   "seed": 1769473182
+  },
+  "outro": "If you learned something new, please subscribe and give this video a like. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#shortvideo",
+    "#viral",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#shortvideo",
+    "#viral"
+   ]
+  },
+  "media_id": "unknown (create_video_post timed out at 60s; Windsor action history shows succeeded 2026-12-14T15:49:54Z)",
+  "facebook": "1432631699942222_122105817339575923 (video 1503128055087062)",
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
