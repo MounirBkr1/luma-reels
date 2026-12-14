@@ -1,0 +1,21 @@
+{
+ "name": "reel_20261214_1400_clutter_pings_indoors",
+ "theme": "stress",
+ "voice": "af_bella",
+ "speed": 1.04,
+ "scenes": "specs/reel_20261214_1400_clutter_pings_indoors.scenes.js",
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "That messy desk? It's quietly raising your stress.", "scene": "hook", "hot": ["messy", "stress."], "sfx": [{"at": 0.3, "type": "pop"}]},
+  {"say": "Pip leaves the mess. Out of sight, out of mind... right?", "scene": "pile", "hot": ["mind..."]},
+  {"say": "In a UCLA study, people who called their homes cluttered had stress hormones that didn't wind down.", "scene": "cortisol", "hot": ["cluttered", "wind", "down."]},
+  {"say": "Try clearing just one surface. One calm spot for your eyes.", "scene": "tidy", "hot": ["one", "surface."], "sfx": [{"at": 0.6, "type": "ding"}]},
+  {"say": "Habit two: every buzz, beep and ping switched on.", "scene": "pings", "hot": ["ping"], "sfx": [{"at": 0.2, "type": "pop"}, {"at": 0.5, "type": "pop"}, {"at": 0.8, "type": "pop"}]},
+  {"say": "Students with alerts on for a week felt more distracted and restless.", "scene": "students", "hot": ["distracted"]},
+  {"say": "Instead, mute everything except real people.", "scene": "mute", "hot": ["mute"], "sfx": [{"at": 0.4, "type": "ding"}]},
+  {"say": "Habit three: bed, desk, sofa... never outside.", "scene": "indoors", "hot": ["never", "outside."]},
+  {"say": "Just twenty minutes somewhere green lowered cortisol, your stress hormone.", "scene": "park", "hot": ["twenty", "minutes"], "sfx": [{"at": 0.3, "type": "ding"}]},
+  {"say": "You see, your brain reads its surroundings like a weather report.", "scene": "weather", "hot": ["weather", "report."]},
+  {"say": "So... look at your desk.", "scene": "end", "hot": ["desk."]}
+ ]
+}
