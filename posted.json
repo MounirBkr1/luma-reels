@@ -2562,5 +2562,47 @@
   "youtube": "skipped (Buffer daily limit reached earlier today)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-14T23:01Z",
+  "slot": "23:00",
+  "theme": "psychology",
+  "niche": "psychology",
+  "trend": "'Why...?' brain/body explainer Shorts (why can't you tickle yourself is a recurring viral question)",
+  "format": "cartoon",
+  "file": "reels/reel_20261214_2300_why_cant_tickle_yourself.mp4",
+  "topic": "psychology: why you can't tickle yourself; Blakemore, Wolpert & Frith (UCL) tickle-robot studies: self-produced touch feels less tickly because the cerebellum predicts the sensation of your own movement; adding a delay between movement and touch makes it tickle more, the longer the delay the more tickly. Sources: ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself, scientificamerican.com/article/why-cant-a-person-tickle/",
+  "hook": "Try to tickle yourself right now. Nothing, right?",
+  "voice": "bm_fable",
+  "characters": [
+   "Noor",
+   "Pip",
+   "new: professor bean 'doc' (purple, grad cap)"
+  ],
+  "music": {
+   "mood": "lofi",
+   "key": "B",
+   "prog": "drift",
+   "bpm": 75,
+   "seed": 660245918
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#funny",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#funny",
+    "#viral"
+   ]
+  },
+  "media_id": "18031902569873528",
+  "facebook": "1432631699942222_122106149583575923 (video 1886733682461614)",
+  "youtube": "skipped (Buffer daily limit reached earlier today)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
