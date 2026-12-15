@@ -1,0 +1,15 @@
+{"name": "reel_20261215_0300_clock_watching", "theme": "stress", "voice": "bf_emma", "speed": 1.03,
+ "scenes": "specs/reel_20261215_0300_clock_watching.scenes.js",
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Awake at three a.m.... and checking the clock again?", "scene": "hook", "hot": ["clock"], "sfx": [{"at": 0.4, "type": "pop"}]},
+  {"say": "Meet Noor. Big day tomorrow, and sleep just won't come.", "scene": "bed", "hot": ["Big", "day"]},
+  {"say": "So Noor checks the time. Two forty. Only four hours left!", "scene": "check1", "hot": ["four", "hours"], "sfx": [{"at": 0.5, "type": "pop"}]},
+  {"say": "Then again. Two fifty-five. Now the worries start stacking up.", "scene": "stack", "hot": ["stacking"]},
+  {"say": "That's the trap. Every glance turns the clock into a countdown.", "scene": "countdown", "hot": ["countdown."]},
+  {"say": "Oxford researchers found that people watching a clock in bed worried more... and fell asleep slower.", "scene": "study", "hot": ["worried", "more..."]},
+  {"say": "So try this instead. Turn the clock to face the wall.", "scene": "turn", "hot": ["the", "wall."], "sfx": [{"at": 0.55, "type": "ding"}]},
+  {"say": "Still wide awake after a while? Get up, keep the lights low, and do something calm.", "scene": "getup", "hot": ["Get", "up,"]},
+  {"say": "Then go back to bed only when you feel sleepy.", "scene": "sleepy", "hot": ["sleepy."]},
+  {"say": "So tonight... are you still checking the clock?", "scene": "end", "hot": ["clock?"]}
+ ]}
