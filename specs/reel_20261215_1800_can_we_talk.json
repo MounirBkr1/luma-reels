@@ -1,0 +1,17 @@
+{"name": "reel_20261215_1800_can_we_talk", "theme": "stress", "voice": "af_heart", "speed": 1.05,
+ "scenes": "specs/reel_20261215_1800_can_we_talk.scenes.js",
+ "music": {"theme": "calm"},
+ "thumb": {"title": "Why *\"Can we talk?\"* feels so *scary*", "badge": "BRAIN FACT", "scene": "hook", "at": 0.85},
+ "lines": [
+  {"say": "\"Can we talk later?\"... and your stomach drops.", "scene": "hook", "hot": ["stomach", "drops."], "sfx": [{"at": 0.15, "type": "pop"}]},
+  {"say": "Pip got that message at ten a.m. The meeting is at four.", "scene": "msg", "hot": ["four."], "sfx": [{"at": 0.6, "type": "ding"}]},
+  {"say": "By noon, Pip has imagined getting fired... twice.", "scene": "imagine", "hot": ["fired...", "twice."], "sfx": [{"at": 0.35, "type": "pop"}, {"at": 0.8, "type": "pop"}]},
+  {"say": "Here's the twist. Bad news isn't the worst part.", "scene": "twist", "hot": ["twist."]},
+  {"say": "In a London study, a game rock could hide a little shock.", "scene": "rocks", "hot": ["little", "shock."], "sfx": [{"at": 0.8, "type": "crack"}]},
+  {"say": "People were most stressed at fifty-fifty... not when the shock was certain.", "scene": "meter", "hot": ["fifty-fifty..."]},
+  {"say": "Your brain hates not knowing. So it keeps the alarm ringing.", "scene": "alarm", "hot": ["not", "knowing."]},
+  {"say": "Like a page that never finishes loading.", "scene": "loading", "hot": ["loading."]},
+  {"say": "The fix? Name it. \"I'm anxious about this meeting.\"", "scene": "nameit", "hot": ["Name", "it."], "sfx": [{"at": 0.3, "type": "ding"}]},
+  {"say": "Putting feelings into words can quiet the brain's alarm.", "scene": "calm", "hot": ["words"]},
+  {"say": "So next time your phone buzzes with...", "scene": "end", "hot": ["buzzes"]}
+ ]}
