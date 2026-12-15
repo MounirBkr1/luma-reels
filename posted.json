@@ -2743,5 +2743,59 @@
   "youtube_via": "windsor",
   "youtube_thumb": "refused: YouTube 'thumbnail can't be set' (channel not verified for custom thumbnails or Shorts type); first-frame cover",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-15T17:53Z",
+  "slot": "18:00",
+  "theme": "stress",
+  "niche": "stress-work",
+  "structure": "why-explainer",
+  "trend": "workplace/layoff anxiety and difficult-boss messages trending on TikTok work-life content",
+  "format": "cartoon",
+  "file": "reels/reel_20261215_1800_can_we_talk.mp4",
+  "thumb": {
+   "file": "reels/reel_20261215_1800_can_we_talk.thumb.jpg",
+   "title": "Why *\"Can we talk?\"* feels so *scary*",
+   "badge": "BRAIN FACT"
+  },
+  "topic": "stress-work: why a vague 'Can we talk later?' message from the boss stresses you: uncertainty is more stressful than certain bad news (de Berker et al. 2016, Nature Communications, UCL: stress peaked at 50% shock uncertainty, ucl.ac.uk/news/2016/mar/uncertainty-can-cause-more-stress-inevitable-pain) + fix: affect labeling, name the feeling in words (Lieberman et al. 2007, Psychological Science, UCLA: labeling feelings reduced amygdala response, pubmed 17576282)",
+  "hook": "\"Can we talk later?\"... and your stomach drops.",
+  "voice": "af_heart",
+  "characters": [
+   "pip",
+   "kid",
+   "cap"
+  ],
+  "music": {
+   "mood": "music_box",
+   "key": "A#",
+   "prog": "axis",
+   "bpm": 91,
+   "seed": 1864185733
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#trending",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#viral"
+   ]
+  },
+  "media_id": "unknown (create_video_post timed out but action history shows succeeded)",
+  "instagram_cover": "cover_url",
+  "facebook": "1432631699942222_122107076127575923",
+  "youtube": {
+   "status": "sent",
+   "url": "https://www.youtube.com/watch?v=R4u3J0L1YMA",
+   "buffer_post": "6b217e45f46edf88eea5c1ca"
+  },
+  "youtube_via": "buffer",
+  "youtube_thumb": "first-frame",
+  "tiktok": "skipped (December quota)"
  }
 ]
