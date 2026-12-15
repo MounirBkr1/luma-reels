@@ -28,7 +28,11 @@ mood+key+progression combo already used, reading `"music"` entries in `posted.js
 `python3 tools/cartoon.py specs/<name>.json` renders a 2D cartoon reel (original bean characters, flat vector scenes,
 English voiceover, big word-by-word subtitles, fresh music) in ~2 minutes. Spec + per-reel scenes file format and the
 drawing API: `tools/cartoon/README.md`; working example: `tools/cartoon/example_spec.json`. Commit the mp4, the spec and
-the `.scenes.js`; never the `.wav`, `.music.json`, `.voice.json` or `.sheet.jpg`.
+the `.scenes.js` and the `.thumb.jpg` cover; never the `.wav`, `.music.json`, `.voice.json` or `.sheet.jpg`.
+
+Covers (since 2026-12-15): every cartoon reel also gets `reels/<name>.thumb.jpg` (1080x1920 JPEG): a clean frame of
+one of its scenes with a big bold title (from the spec's `"thumb"`, see `tools/cartoon/thumb.js`). The cover is also
+the reel's first 0.2 s, so YouTube/Facebook show it when they take the first frame. Instagram gets it as `cover_url`.
 
 ## Voiceover reels (faceless format, since 2026-12-08)
 `python3 tools/render.py voiceover reels <spec.json>` makes a 30-45 s reel with an English AI voiceover (Kokoro-82M,
