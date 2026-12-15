@@ -2797,5 +2797,55 @@
   "youtube_via": "buffer",
   "youtube_thumb": "first-frame",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-15T21:05Z",
+  "slot": "21:00",
+  "theme": "stress",
+  "niche": "stress-habits",
+  "structure": "mistake-vs-solution",
+  "trend": "'nervous system regulation' self-care and doomscrolling fixes trending on TikTok/Reels (Fast Company, The Star Nov 2026)",
+  "format": "cartoon",
+  "file": "reels/reel_20261215_2100_snappy_habits.mp4",
+  "thumb": {
+   "file": "reels/reel_20261215_2100_snappy_habits.thumb.jpg",
+   "title": "Why you're *snapping* at everyone",
+   "badge": "3 HABITS"
+  },
+  "topic": "3 habits that make you irritable, mistake vs instead: skipping meals -> hangry (Swami et al. 2022, PLOS ONE, Anglia Ruskin: hunger linked to more anger and irritability; aru.ac.uk/news/hunger-really-can-make-us-feel-hangry-study) -> keep a snack; venting/punching a pillow (Kjaervik & Bushman 2024, Clinical Psychology Review, Ohio State, 154 studies: venting doesn't reduce anger, arousal-lowering activities like slow breathing do; news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger) -> slow breaths/stretches; late-night scrolling / sleep loss (Ben Simon et al. 2020, Nature Human Behaviour, UC Berkeley: one sleepless night raised next-day anxiety up to 30%; news.berkeley.edu/2019/11/04/deep-sleep-can-rewire-the-anxious-brain) -> bedtime alarm + charge phone outside the room",
+  "hook": "Snapping at everyone lately? Blame these three habits.",
+  "voice": "bf_emma",
+  "characters": [
+   "kid",
+   "pip",
+   "cap"
+  ],
+  "music": {
+   "mood": "warm_keys",
+   "key": "A#",
+   "prog": "float",
+   "bpm": 66,
+   "seed": 911498752
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#trending",
+    "#motivation"
+   ]
+  },
+  "media_id": "17954398530357432",
+  "instagram_cover": "cover_url",
+  "facebook": "1432631699942222_122107217181575923",
+  "youtube": "skipped: Buffer error 'Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1)'",
+  "youtube_via": "buffer",
+  "youtube_thumb": "n/a",
+  "tiktok": "skipped (December quota)"
  }
 ]
