@@ -1,0 +1,15 @@
+{"name": "reel_20261215_2300_popcorn_leg", "theme": "science-why", "voice": "am_puck", "speed": 1.12,
+ "scenes": "specs/reel_20261215_2300_popcorn_leg.scenes.js",
+ "thumb": {"title": "Why *popcorn* grows a *leg*", "badge": "SCIENCE WHY", "scene": "leg", "at": 0.7},
+ "lines": [
+  {"say": "Popcorn grows a leg... and jumps.", "scene": "hook", "hot": ["leg..."], "sfx": [{"at": 0.7, "type": "pop"}]},
+  {"say": "Every kernel hides a tiny drop of water inside a rock-hard shell.", "scene": "drop", "hot": ["water"]},
+  {"say": "Heat it up, and that water turns into steam.", "scene": "steam", "hot": ["steam."]},
+  {"say": "But the shell won't let the steam out. So the pressure builds... and builds.", "scene": "pressure", "hot": ["pressure"]},
+  {"say": "At about one hundred eighty degrees Celsius, the shell finally cracks.", "scene": "crack", "hot": ["cracks."], "sfx": [{"at": 0.85, "type": "crack"}]},
+  {"say": "The soft starch inside foams out and turns the kernel inside out.", "scene": "foam", "hot": ["inside", "out."], "sfx": [{"at": 0.3, "type": "pop"}]},
+  {"say": "Here's the wild part. French scientists filmed it with a high-speed camera.", "scene": "camera", "hot": ["high-speed"]},
+  {"say": "A little starch leg pushes on the pan, and the kernel backflips like a gymnast.", "scene": "leg", "hot": ["backflips"], "sfx": [{"at": 0.55, "type": "pop"}]},
+  {"say": "And that pop sound? It's not the shell breaking. It's the steam escaping.", "scene": "sound", "hot": ["steam", "escaping."], "sfx": [{"at": 0.2, "type": "pop"}]},
+  {"say": "So next time you make popcorn, watch closely...", "scene": "end", "hot": ["watch"]}
+ ]}
