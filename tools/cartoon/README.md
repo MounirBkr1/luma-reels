@@ -8,7 +8,12 @@ Format and genre inspired by viral "why" cartoon Shorts; **characters, art and s
 ## Spec
 See `example_spec.json` + `example.scenes.js` (the "why plane windows are round" sample). One line = one scene:
 `{"say": "...", "scene": "<scene fn name>", "hot": ["exact", "words,"], "pause": 0.2, "sfx": [{"at": 0.5, "type": "pop|crack|ding"}]}`.
-`hot` words are matched ignoring case/punctuation. A whoosh plays on every scene change automatically.
+`hot` words are matched ignoring case/punctuation.
+Cover: `"thumb": {"title": "Why these *rocks* move *alone*", "badge": "Death Valley mystery", "scene": "hook", "at": 0.6}`
+-> `reels/<name>.thumb.jpg` + shown as the first 0.2 s of the mp4. Title 3-7 words, curiosity-driven, `*stars*` = yellow
+words (1-2 of them); badge = 1-3 word pill (optional). The title sits centred on y≈1120 (`"cy"` to move it), so pick a
+`scene`/`at` (0..1 of that line) whose main art is in the top half and fully on screen. Without `"thumb"` the hook line is used;
+`"thumb": false` = no cover. A whoosh plays on every scene change automatically.
 The engine inserts the polite follow/like line (scene `outro`, built in) before the last line.
 
 ## Scenes file (`specs/<name>.scenes.js`)

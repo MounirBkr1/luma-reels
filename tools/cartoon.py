@@ -6,6 +6,9 @@ Spec (specs/<name>.json) + scenes (specs/<name>.scenes.js, path in "scenes"):
   {"name": "reel_YYYYMMDD_HHMM_slug", "theme": "story", "voice": "am_michael", "speed": 1.12,
    "scenes": "specs/<name>.scenes.js", "hot_color": "#ffe066", "music": {"theme": "calm"} (optional),
    "lines": [{"say": "exact words spoken", "scene": "hook", "hot": ["word"], "pause": 0.2}, ...]}
+"thumb": {"title": "WHY 3 A.M. *CLOCKS* LIE", "badge": "SLEEP HACK", "scene": "hook", "at": 0.6} = the cover
+(see tools/cartoon/thumb.js); written to <outdir>/<name>.thumb.jpg and also shown as the reel's first 0.2 s
+(LEAD_FRAMES frames) so YouTube/Facebook pick it as the thumbnail too. "thumb": false = no cover.
 A polite follow/like line (scene "outro", built into the engine) is inserted before the last line
 unless "outro": false; "outro": {"say": ...} overrides the words.
 Writes <outdir>/<name>.mp4, .music.json, .voice.json and .sheet.jpg (contact sheet to check the scenes).
@@ -18,6 +21,22 @@ sys.path.insert(0, HERE)
 import tts, music  # noqa: E402
 
 FPS, SR = 30, 44100
+LEAD_FRAMES = 6  # cover shown for the first 0.2 s
+
+
+def default_thumb(spec):
+    """Cover title when the spec has no "thumb": the hook line, hot words highlighted."""
+    hook = spec["lines"][0]; hot = {norm(h) for h in hook.get("hot", [])}
+    words = [f"*{w}*" if norm(w) in hot else w for w in hook["say"].replace("...", " ").split()]
+    return {"title": " ".join(words[:9]), "scene": hook["scene"]}
+
+
+def make_thumb(spec, data_json, scenes, out_jpg):
+    th = spec.get("thumb")
+    th = dict(default_thumb(spec), **(th if isinstance(th, dict) else {}))
+    tp = data_json.replace("data.json", "thumb.json"); json.dump(th, open(tp, "w"))
+    subprocess.run(["node", os.path.join(HERE, "cartoon", "thumb.js"), data_json, scenes, out_jpg, tp], check=True)
+    return th
 OUTROS = [  # same wording as tools/render.py OUTROS, rotated by reel name
     "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
     "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
@@ -124,13 +143,18 @@ def main():
     for i, f in enumerate(fs):
         sheet.paste(Image.open(f"{tmp}/stills/{f}").resize((270, 480)), ((i % cols) * 270, (i // cols) * 480))
     os.makedirs(outdir, exist_ok=True); sheet.save(f"{outdir}/{name}.sheet.jpg", quality=85)
-    subprocess.run(node + [f"{tmp}/video.mp4"], check=True)
+    lead = 0
+    if spec.get("thumb", True) is not False:
+        th = make_thumb(spec, f"{tmp}/data.json", scenes, f"{outdir}/{name}.thumb.jpg")
+        print("THUMB:", json.dumps(th), f"{outdir}/{name}.thumb.jpg", flush=True)
+        lead = LEAD_FRAMES
+    subprocess.run(node + [f"{tmp}/video.mp4"], check=True, env=dict(os.environ, LEAD_JPG=f"{outdir}/{name}.thumb.jpg", LEAD_FRAMES=str(lead)))
     # 3. music (new track every reel) + sfx, music ~-15 dB under the voice
     posted = music.load_posted(root)
     m = spec["music"] if isinstance(spec.get("music"), dict) and "mood" in spec["music"] else \
         music.pick((spec.get("music") or {}).get("theme") or spec.get("theme"), posted)
     print("MUSIC:", json.dumps(m), music.render(f"{tmp}/music.wav", total, m), flush=True)
-    n = int(total * SR)
+    n, pad = int(total * SR), int(lead / FPS * SR)
     vv = read_mono(f"{tmp}/voice.wav"); vv = np.pad(vv, (0, max(0, n - len(vv))))[:n]
     mm = read_mono(f"{tmp}/music.wav"); mm = np.pad(mm, (0, max(0, n - len(mm))))[:n]
     rms = lambda a: np.sqrt(np.mean(a[np.abs(a) > 0.01] ** 2)) + 1e-9
@@ -138,6 +162,7 @@ def main():
     fade = np.minimum(1, np.arange(n) / (0.5 * SR)) * np.minimum(1, (n - np.arange(n)) / (1.0 * SR))
     mix = vv + mm * fade + sfx_track(data, n) * 0.6
     mix = mix / np.abs(mix).max() * 0.95
+    mix = np.concatenate([np.zeros(pad, np.float32), mix])  # silence under the cover frames
     with wave.open(f"{tmp}/mix.wav", "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((np.repeat(mix[:, None], 2, 1) * 32767).astype(np.int16).tobytes())

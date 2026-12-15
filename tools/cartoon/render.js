@@ -16,6 +16,9 @@ const { chromium } = require('playwright'); const fs = require('fs'); const path
   else {
     const N = Math.round(data.total * FPS);
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '' + FPS, '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+    // optional cover frames first (LEAD_JPG, LEAD_FRAMES): platforms that take the first frame as the thumbnail show the cover
+    const lead = process.env.LEAD_JPG ? fs.readFileSync(process.env.LEAD_JPG) : null;
+    for (let i = 0; lead && i < +(process.env.LEAD_FRAMES || 0); i++) if (!ff.stdin.write(lead)) await new Promise(r => ff.stdin.once('drain', r));
     for (let i = 0; i < N; i++) { const buf = await grab(i / FPS); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); if (i % 300 == 0) console.log('frame', i, '/', N); }
     ff.stdin.end(); await new Promise(r => ff.on('close', r));
   }
