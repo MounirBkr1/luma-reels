@@ -2650,5 +2650,48 @@
   "youtube": "skipped (Buffer daily limit reached earlier)",
   "youtube_via": "buffer",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-15T02:50Z",
+  "slot": "03:00",
+  "theme": "stress",
+  "niche": "stress-rumination",
+  "structure": "mistake-vs-solution",
+  "trend": "'waking up at 3 a.m.' night-anxiety searches and videos trending (Google searches up; 'why your brain is loudest at 3 a.m.' articles)",
+  "format": "cartoon",
+  "file": "reels/reel_20261215_0300_clock_watching.mp4",
+  "topic": "Night rumination: clock-watching at night turns sleep into a countdown and fuels worry; Tang, Schmidt & Harvey 2007 (Oxford, J Behav Ther Exp Psychiatry, pubmed 16793001): monitoring a clock increased pre-sleep worry and sleep-onset latency. Fix: turn the clock to face the wall; if still wide awake after a while, get up, low light, something calm, return when sleepy (NHS Every Mind Matters sleep; Sleep Foundation ~20 min).",
+  "hook": "Awake at three a.m.... and checking the clock again?",
+  "voice": "bf_emma",
+  "characters": [
+   "kid (Noor)",
+   "cap (Captain Bo)"
+  ],
+  "music": {
+   "mood": "ambient_space",
+   "key": "E",
+   "prog": "drift",
+   "bpm": 65,
+   "seed": 379820022
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#trending"
+   ]
+  },
+  "media_id": "17990338062121051",
+  "permalink": "https://www.instagram.com/reel/Dg8_mCpTEkA/",
+  "facebook": "1432631699942222_122106292035575923 (video 1199749742397055)",
+  "youtube": "skipped: Buffer error 'The daily posting limit for this channel has been reached!' (post 6b20ab6a8f61f5c2da4a3637)",
+  "youtube_via": "buffer",
+  "tiktok": "skipped (December quota)"
  }
 ]
