@@ -1,0 +1,16 @@
+{"name": "reel_20261215_1500_cold_phone_battery", "theme": "tech", "voice": "bm_george", "speed": 1.1,
+ "scenes": "specs/reel_20261215_1500_cold_phone_battery.scenes.js",
+ "thumb": {"title": "Why *cold* kills your *phone*", "badge": "TECH FACT", "scene": "hook", "at": 0.45},
+ "lines": [
+  {"say": "It's freezing outside... and your phone just died at forty percent.", "scene": "hook", "hot": ["forty", "percent."], "sfx": [{"at": 0.8, "type": "crack"}]},
+  {"say": "Warm it up... and the battery comes back.", "scene": "back", "hot": ["comes", "back."], "sfx": [{"at": 0.6, "type": "ding"}]},
+  {"say": "Noor was filming her first snowman.", "scene": "snow", "hot": ["snowman."], "sfx": [{"at": 0.3, "type": "pop"}]},
+  {"say": "Then, beep. Twenty percent. Ten. Black screen.", "scene": "drain", "hot": ["Black", "screen."], "sfx": [{"at": 0.85, "type": "crack"}]},
+  {"say": "Inside the battery, tiny lithium ions swim back and forth to make power.", "scene": "ions", "hot": ["lithium", "ions"]},
+  {"say": "But cold turns their path thick and slow, like honey in a fridge.", "scene": "honey", "hot": ["honey"]},
+  {"say": "The ions crawl, power drops, and the phone thinks it's empty.", "scene": "thinks", "hot": ["empty."], "sfx": [{"at": 0.8, "type": "pop"}]},
+  {"say": "So it shuts down to protect itself. The charge never left.", "scene": "shut", "hot": ["never", "left."], "sfx": [{"at": 0.6, "type": "ding"}]},
+  {"say": "Warm it in a pocket, and the ions swim again.", "scene": "pocket", "hot": ["pocket,"], "sfx": [{"at": 0.4, "type": "pop"}]},
+  {"say": "Just don't charge it frozen. Let it warm up first.", "scene": "nocharge", "hot": ["frozen."], "sfx": [{"at": 0.3, "type": "crack"}]},
+  {"say": "So remember, when it's cold out...", "scene": "end", "hot": ["cold"]}
+ ]}
