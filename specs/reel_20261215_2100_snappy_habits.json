@@ -1,0 +1,17 @@
+{"name": "reel_20261215_2100_snappy_habits", "theme": "stress", "voice": "bf_emma", "speed": 1.04,
+ "scenes": "specs/reel_20261215_2100_snappy_habits.scenes.js",
+ "music": {"theme": "calm"},
+ "thumb": {"title": "Why you're *snapping* at everyone", "badge": "3 HABITS", "scene": "hook", "at": 0.45},
+ "lines": [
+  {"say": "Snapping at everyone lately? Blame these three habits.", "scene": "hook", "hot": ["Snapping", "three"], "sfx": [{"at": 0.2, "type": "crack"}]},
+  {"say": "Habit one. Noor skips lunch to finish just one more task.", "scene": "skip", "hot": ["skips", "lunch"], "sfx": [{"at": 0.6, "type": "pop"}]},
+  {"say": "By three, everything's annoying. Scientists say hangry is real.", "scene": "hangry", "hot": ["hangry"], "sfx": [{"at": 0.7, "type": "crack"}]},
+  {"say": "Instead, keep a snack close. Fed Noor is friendly Noor.", "scene": "snack", "hot": ["snack"], "sfx": [{"at": 0.4, "type": "ding"}]},
+  {"say": "Habit two. Pip punches a pillow to let the anger out.", "scene": "pillow", "hot": ["punches"], "sfx": [{"at": 0.45, "type": "pop"}, {"at": 0.7, "type": "pop"}]},
+  {"say": "But a review of over a hundred and fifty studies found venting doesn't calm you down.", "scene": "review", "hot": ["venting"], "sfx": [{"at": 0.75, "type": "crack"}]},
+  {"say": "What works is lowering the heat. Slow breaths, slow stretches.", "scene": "breathe", "hot": ["Slow", "breaths,"]},
+  {"say": "Habit three. Bo scrolls in bed until two a.m.", "scene": "scroll", "hot": ["two", "a.m."]},
+  {"say": "One sleepless night can raise next-day anxiety by up to thirty percent.", "scene": "meter", "hot": ["thirty", "percent."], "sfx": [{"at": 0.6, "type": "pop"}]},
+  {"say": "Instead, set a bedtime alarm and charge your phone outside the room.", "scene": "bedtime", "hot": ["bedtime", "alarm"], "sfx": [{"at": 0.3, "type": "ding"}]},
+  {"say": "Skip these... or tomorrow, you'll be...", "scene": "end", "hot": ["tomorrow,"]}
+ ]}
