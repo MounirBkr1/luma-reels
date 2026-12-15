@@ -1,0 +1,21 @@
+{
+ "name": "reel_20261215_0100_soup_breath",
+ "theme": "stress",
+ "voice": "af_bella",
+ "speed": 1.02,
+ "scenes": "specs/reel_20261215_0100_soup_breath.scenes.js",
+ "music": {"theme": "calm"},
+ "lines": [
+  {"say": "Racing heart? Breathe out like you're cooling hot soup.", "scene": "hook", "hot": ["hot", "soup."], "sfx": [{"at": 0.5, "type": "pop"}]},
+  {"say": "It's called pursed lip breathing, and doctors teach it to slow your breath down.", "scene": "name", "hot": ["pursed", "lip"], "sfx": [{"at": 0.4, "type": "ding"}]},
+  {"say": "Sit back, and let your shoulders drop.", "scene": "relax", "hot": ["shoulders", "drop."]},
+  {"say": "Breathe in through your nose... one... two.", "scene": "inhale", "hot": ["nose..."]},
+  {"say": "Now pucker your lips, like you're about to whistle.", "scene": "pucker", "hot": ["whistle."], "sfx": [{"at": 0.6, "type": "pop"}]},
+  {"say": "Blow out slowly... one... two... three... four.", "scene": "exhale", "hot": ["slowly..."]},
+  {"say": "Again. In through your nose... and slowly, gently out.", "scene": "again", "hot": ["gently", "out."]},
+  {"say": "You see, tight lips are like a tiny door. The air can't rush out.", "scene": "door", "hot": ["tiny", "door."]},
+  {"say": "A slower breath out helps your whole body relax.", "scene": "calm", "hot": ["relax."], "sfx": [{"at": 0.7, "type": "ding"}]},
+  {"say": "Try it for a minute, whenever stress shows up.", "scene": "minute", "hot": ["minute,"]},
+  {"say": "So the next time your heart is racing...", "scene": "loop", "hot": ["racing..."]}
+ ]
+}
