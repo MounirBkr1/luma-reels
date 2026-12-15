@@ -2847,5 +2847,54 @@
   "youtube_via": "buffer",
   "youtube_thumb": "n/a",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-15T22:50Z",
+  "slot": "23:00",
+  "theme": "science-why",
+  "niche": "science-why",
+  "trend": "'Why' everyday-science explainer Shorts (physics of food/kitchen) keep trending on Shorts/Reels in Dec 2026",
+  "format": "cartoon",
+  "file": "reels/reel_20261215_2300_popcorn_leg.mp4",
+  "thumb": {
+   "file": "reels/reel_20261215_2300_popcorn_leg.thumb.jpg",
+   "title": "Why *popcorn* grows a *leg*",
+   "badge": "SCIENCE WHY"
+  },
+  "topic": "science-why: why popcorn pops and jumps: water (~14%) in the kernel turns to steam, the hard hull holds it until ~180 C, hull cracks, starch foams and turns the kernel inside out; a starch 'leg' presses on the pan and launches a somersault; the pop sound is the steam release, not the hull cracking (Virot & Ponomarenko, J. R. Soc. Interface, Feb 2015). Sources: sciencenews.org/blog/science-ticker/biomechanics-popcorn, cbsnews.com/news/the-secret-acrobatics-of-popcorn-revealed, scientificamerican.com/article/explore-the-pop-in-popcorn",
+  "hook": "Popcorn grows a leg... and jumps.",
+  "voice": "am_puck",
+  "characters": [
+   "kid",
+   "pip",
+   "cap"
+  ],
+  "music": {
+   "mood": "acoustic",
+   "key": "A#",
+   "prog": "float",
+   "bpm": 91,
+   "seed": 1500745387
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#shortvideo",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "unknown (create_video_post timed out; Windsor action history shows succeeded at 22:50:12Z)",
+  "instagram_cover": "cover_url",
+  "facebook": "1432631699942222_122107286811575923",
+  "youtube": "skipped (Buffer daily limit reached earlier)",
+  "youtube_via": "buffer",
+  "youtube_thumb": "first-frame",
+  "tiktok": "skipped (December quota)"
  }
 ]
