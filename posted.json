@@ -2973,5 +2973,86 @@
   "youtube_via": "windsor",
   "youtube_thumb": "set",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-16T20:55Z",
+  "slot": "21:00",
+  "theme": "stress",
+  "niche": "stress-somatic",
+  "structure": "do-this-now",
+  "trend": "'nervous system regulation' 2-minute resets trending on TikTok/Reels (Marie Claire, Dazed, Fast Company coverage)",
+  "format": "cartoon",
+  "file": "reels/reel_20261216_2100_smile_reset.mp4",
+  "thumb": {
+   "file": "reels/reel_20261216_2100_smile_reset.thumb.jpg",
+   "title": "Why a *smile* calms your *heart*",
+   "badge": "Try it now"
+  },
+  "look": {
+   "style": "candy-3d",
+   "camera": "handheld",
+   "transition": "glitch",
+   "sub": "tilt",
+   "shape": "bean",
+   "pal": {
+    "bg1": "#ffc8dd",
+    "bg2": "#bde0fe",
+    "a": "#ff70a6",
+    "b": "#70d6ff",
+    "c": "#ffd670",
+    "d": "#e9ff70",
+    "light": "#ffffff",
+    "dark": "#5a189a"
+   },
+   "ink": "#5a189a",
+   "lw": 0.6,
+   "texture": "none",
+   "eyes": "normal",
+   "grade": "saturate(1.1) brightness(1.03)",
+   "vignette": 0.21,
+   "cast": [
+    "gumbo",
+    "lolly"
+   ]
+  },
+  "cast_desc": "glossy candy-3d toy world: 'gumbo' a pink gummy bear (blob body, yellow-lined round ears) and 'lolly' a striped sky-blue lollipop scientist with glasses holding a swirl lollipop; settings: candy stress lab with flasks, split mirror-star/ice-bucket screen, giant gummy face close-ups, breathing candy-ball ring, falling 10 KG candy weights, face-as-stress-dial",
+  "characters": [
+   "gumbo",
+   "lolly"
+  ],
+  "topic": "stress-somatic: guided smile reset, teeth together + wide genuine (Duchenne) smile for ~20 s with slow breathing (in 4, out 6) and dropped shoulders. Source: Kraft & Pressman 2012, Psychological Science (Univ. of Kansas, 'Grin and bear it'): participants holding chopsticks in a smile during mirror-star tracing and ice-water tasks had lower heart rates during stress recovery, even those unaware they were smiling (pubmed.ncbi.nlm.nih.gov/23012270; psychologicalscience.org news release)",
+  "hook": "Stressed? Bite a pen. Right now.",
+  "voice": "bm_george",
+  "music": {
+   "mood": "piano_arp",
+   "key": "F",
+   "prog": "pop",
+   "bpm": 72,
+   "seed": 963371881
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#shortvideo",
+    "#viral",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "18039459794670428",
+  "instagram_cover": "cover_url",
+  "facebook": "1432631699942222_122108325777575923",
+  "youtube": {
+   "status": "sent",
+   "url": "https://www.youtube.com/watch?v=zdDDOOeLQDo",
+   "buffer_post": "6b22fabc37b0bb60c26e0502"
+  },
+  "youtube_via": "buffer",
+  "youtube_thumb": "first-frame (thumbnailOffset 100 = cover)",
+  "tiktok": "skipped (December quota)"
  }
 ]
