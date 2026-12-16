@@ -2896,5 +2896,82 @@
   "youtube_via": "buffer",
   "youtube_thumb": "first-frame",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-16T14:57Z",
+  "slot": "15:00",
+  "theme": "story",
+  "niche": "story",
+  "trend": "history-fact 'why' shorts trending in Dec 2026 (surprising true history explainers)",
+  "format": "cartoon",
+  "file": "reels/reel_20261216_1500_pisa_war.mp4",
+  "thumb": {
+   "file": "reels/reel_20261216_1500_pisa_war.thumb.jpg",
+   "title": "Why a *war* saved this *tower*",
+   "badge": "TRUE STORY"
+  },
+  "look": {
+   "style": "chalkboard",
+   "camera": "pan",
+   "transition": "flash",
+   "sub": "serif",
+   "shape": "box",
+   "pal": {
+    "bg1": "#1f3b2d",
+    "bg2": "#2d5a3f",
+    "a": "#ffadad",
+    "b": "#a0c4ff",
+    "c": "#fdffb6",
+    "d": "#caffbf",
+    "light": "#f8f9fa",
+    "dark": "#10201a"
+   },
+   "ink": "#f1f3f5",
+   "lw": 0.7,
+   "texture": "grain",
+   "eyes": "normal",
+   "grade": "none",
+   "vignette": 0.28,
+   "cast": [
+    "mason",
+    "engy"
+   ]
+  },
+  "cast_desc": "chalk-drawn box characters: 'mason' a medieval stonemason (pale yellow striped body, salmon beanie) and 'engy' a modern engineer (blue spotted body, yellow hard hat, glasses); a chalk pigeon; settings: chalkboards, soil cross-sections, Pisa/Genoa flags",
+  "characters": [
+   "mason",
+   "engy"
+  ],
+  "topic": "story: Leaning Tower of Pisa, begun 1173, began leaning after the 3rd floor (soft clay/sand/shell soil); war with Genoa halted work ~a century, letting the soil settle and likely saving it; upper floors built taller on one side so it is curved; closed 1990 at ~5.5 deg; soil extraction under the north side straightened it ~48 cm (19 in). Sources: history.com/articles/why-does-the-leaning-tower-of-pisa-lean, en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+  "hook": "Italy's most famous mistake was saved by a war.",
+  "voice": "bm_fable",
+  "music": {
+   "mood": "cinematic",
+   "key": "F",
+   "prog": "epic",
+   "bpm": 74,
+   "seed": 712259207
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": {
+   "ig_fb": [
+    "#trending",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#trending"
+   ]
+  },
+  "media_id": "18119305601238676",
+  "instagram_cover": "cover_url",
+  "video_url_note": "posted from commit-pinned raw URL 1ada7b9 (mp4 recompressed 56MB->24MB; raw CDN still served the old file)",
+  "facebook": "1432631699942222_122108012973575923",
+  "youtube": "https://www.youtube.com/watch?v=2CkBF_Q_DxA",
+  "youtube_via": "windsor",
+  "youtube_thumb": "set",
+  "tiktok": "skipped (December quota)"
  }
 ]
