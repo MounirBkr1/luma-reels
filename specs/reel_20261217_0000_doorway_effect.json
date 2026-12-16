@@ -1,0 +1,154 @@
+{
+ "name": "reel_20261217_0000_doorway_effect",
+ "theme": "psychology",
+ "voice": "am_onyx",
+ "speed": 1.12,
+ "scenes": "specs/reel_20261217_0000_doorway_effect.scenes.js",
+ "look": {
+  "style": "winter-cozy",
+  "camera": "pull",
+  "transition": "blinds",
+  "sub": "classic",
+  "shape": "box",
+  "brief": "snowy winter scenes, falling snow, warm windows, scarves and mugs, cool blues with warm orange accents",
+  "pal": {
+   "bg1": "#a9def9",
+   "bg2": "#e4f1fe",
+   "a": "#ff8c42",
+   "b": "#4a6fa5",
+   "c": "#ffd23f",
+   "d": "#d7263d",
+   "light": "#ffffff",
+   "dark": "#1d3557"
+  },
+  "ink": "#1d3557",
+  "lw": 1.0,
+  "texture": "paper",
+  "eyes": "normal",
+  "grade": "none",
+  "vignette": 0.25,
+  "cast": [
+   "pengo",
+   "frosty"
+  ]
+ },
+ "thumb": {
+  "title": "Why *doors* wipe your *memory*",
+  "badge": "Brain fact",
+  "scene": "blame",
+  "at": 0.7
+ },
+ "lines": [
+  {
+   "say": "You walk into a room... and totally forget why.",
+   "scene": "hook",
+   "hot": [
+    "forget"
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Blame the door. Seriously.",
+   "scene": "blame",
+   "hot": [
+    "door."
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "In two thousand eleven, Notre Dame scientists put this to the test.",
+   "scene": "lab",
+   "hot": [
+    "test."
+   ]
+  },
+  {
+   "say": "Volunteers carried objects between rooms, then had to remember them.",
+   "scene": "carry",
+   "hot": [
+    "objects"
+   ]
+  },
+  {
+   "say": "Crossing a doorway made them forget more than walking the same distance in one room.",
+   "scene": "compare",
+   "hot": [
+    "doorway",
+    "forget"
+   ]
+  },
+  {
+   "say": "Even going back to the first room didn't help.",
+   "scene": "goback",
+   "hot": [
+    "didn't",
+    "help."
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "You see, your brain saves life in chapters, like episodes of a show.",
+   "scene": "chapters",
+   "hot": [
+    "chapters,"
+   ]
+  },
+  {
+   "say": "A doorway tells it: new room, new episode.",
+   "scene": "boundary",
+   "hot": [
+    "new",
+    "episode."
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So it files the old plan away... and opens a blank page.",
+   "scene": "files",
+   "hot": [
+    "blank",
+    "page."
+   ]
+  },
+  {
+   "say": "You're not forgetful. Your brain just turned the page.",
+   "scene": "payoff",
+   "hot": [
+    "turned"
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Wait... why did I come in here?",
+   "scene": "end",
+   "hot": [
+    "why"
+   ]
+  }
+ ]
+}
