@@ -1,0 +1,155 @@
+{
+ "name": "reel_20261216_1500_pisa_war",
+ "theme": "story",
+ "voice": "bm_fable",
+ "speed": 1.13,
+ "scenes": "specs/reel_20261216_1500_pisa_war.scenes.js",
+ "look": {
+  "style": "chalkboard",
+  "camera": "pan",
+  "transition": "flash",
+  "sub": "serif",
+  "shape": "box",
+  "brief": "dark green chalkboard backgrounds, white and pastel chalk-like lines, hand-written labels, doodle arrows",
+  "pal": {
+   "bg1": "#1f3b2d",
+   "bg2": "#2d5a3f",
+   "a": "#ffadad",
+   "b": "#a0c4ff",
+   "c": "#fdffb6",
+   "d": "#caffbf",
+   "light": "#f8f9fa",
+   "dark": "#10201a"
+  },
+  "ink": "#f1f3f5",
+  "lw": 0.7,
+  "texture": "grain",
+  "eyes": "normal",
+  "grade": "none",
+  "vignette": 0.28,
+  "cast": [
+   "mason",
+   "engy"
+  ]
+ },
+ "thumb": {
+  "title": "Why a *war* saved this *tower*",
+  "badge": "TRUE STORY",
+  "scene": "hook",
+  "at": 0.75
+ },
+ "lines": [
+  {
+   "say": "Italy's most famous mistake was saved by a war.",
+   "scene": "hook",
+   "hot": [
+    "mistake",
+    "war."
+   ],
+   "sfx": [
+    {
+     "at": 0.75,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "In eleven seventy-three, Pisa began a white marble bell tower.",
+   "scene": "start",
+   "hot": [
+    "bell",
+    "tower."
+   ]
+  },
+  {
+   "say": "After just three floors, it started to lean.",
+   "scene": "lean",
+   "hot": [
+    "lean."
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "The ground was soft clay and sand, like a sponge.",
+   "scene": "sponge",
+   "hot": [
+    "sponge."
+   ]
+  },
+  {
+   "say": "Then a war with Genoa stopped the work for almost a hundred years.",
+   "scene": "war",
+   "hot": [
+    "hundred",
+    "years."
+   ]
+  },
+  {
+   "say": "And that pause saved it.",
+   "scene": "saved",
+   "hot": [
+    "saved"
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "You see, the soft ground had time to squeeze down and firm up.",
+   "scene": "squeeze",
+   "hot": [
+    "firm",
+    "up."
+   ]
+  },
+  {
+   "say": "Builders then made the top floors taller on one side, so it's actually curved!",
+   "scene": "curved",
+   "hot": [
+    "curved!"
+   ],
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "By nineteen ninety, it leaned so far it was closed to visitors.",
+   "scene": "closed",
+   "hot": [
+    "closed"
+   ]
+  },
+  {
+   "say": "Engineers removed soil under the high side, and it straightened almost half a metre.",
+   "scene": "fix",
+   "hot": [
+    "half",
+    "metre."
+   ],
+   "sfx": [
+    {
+     "at": 0.85,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So next time someone pushes it in a photo, remember...",
+   "scene": "photo",
+   "hot": [
+    "photo,"
+   ]
+  }
+ ]
+}
