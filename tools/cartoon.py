@@ -130,9 +130,12 @@ def main():
     chunks = [c for l in lines for c in chunks_for(l)]
     for a, b in zip(chunks, chunks[1:]):
         a["t1"] = min(max(a["t1"], b["t0"] - 0.25), b["t0"])
-    data = {"lines": lines, "chunks": chunks, "total": total, "hotColor": spec.get("hot_color", "#ffe066")}
+    look = spec.get("look") or {}
+    data = {"lines": lines, "chunks": chunks, "total": total, "look": look,
+            "hotColor": spec.get("hot_color") or (look.get("pal") or {}).get("c") or "#ffe066"}
     json.dump(data, open(f"{tmp}/data.json", "w"))
     print(f"VOICE: {voice} {speed}x, {len(lines)} lines, {total:.1f} s", flush=True)
+    print("LOOK:", json.dumps(look), flush=True)
     # 2. picture (+ contact sheet of mid-line stills)
     node = ["node", os.path.join(HERE, "cartoon", "render.js"), f"{tmp}/data.json", scenes]
     mids = ",".join(f"{l['start'] + l['span'] * 0.6:.2f}" for l in lines)

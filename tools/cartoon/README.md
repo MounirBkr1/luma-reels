@@ -16,6 +16,20 @@ words (1-2 of them); badge = 1-3 word pill (optional). The title sits centred on
 `"thumb": false` = no cover. A whoosh plays on every scene change automatically.
 The engine inserts the polite follow/like line (scene `outro`, built in) before the last line.
 
+## Look: a different art direction every reel (Miir 2026-12-16)
+`python3 tools/cartoon/newlook.py` prints a `"look"` object (put it in the spec) that differs from the recent reels'
+`look` entries in posted.json: art `style` (18 styles: flat-pastel, neon-night, retro-print, chalkboard, blueprint,
+comic-pop, storybook, synthwave, papercut, mono-accent, jungle-bright, underwater, candy-3d, desert-sunset, winter-cozy,
+space-cartoon, pixel-arcade, ink-sketch), `brief` (how to draw it), `pal` (colours), `ink`/`lw` (outline colour and
+thickness, 0 = none), `texture` (none|grain|paper|halftone|scanlines|crt), `grade` (CSS filter on the picture),
+`camera` (punch|push|pull|pan|dutch|handheld|pulse|still), `transition` (flash|wipe|iris|blinds|cut|fade|glitch),
+`sub` (subtitle style classic|box|color|lower|serif|tilt), `shape` (default body: bean|blob|box|tall|pear|drop|bot), `eyes`
+(normal|dots|sleepy). The engine applies ink/outline, grade, texture, camera, transitions, subtitles, shapes and the
+outro colours by itself; optional `look.cast` = 1-3 CAST keys for the built-in outro (default: the reel's own cast should be set).
+**The scenes must follow `look.brief` and use the palette `PAL.bg1 bg2 a b c d light dark`** (a global) for
+backgrounds and props, and each reel invents its OWN new characters in that style (`CAST.x = {body, belly, hat, shape,
+eyes, pattern: 'stripes'|'spots', glasses, hair, hatColor}`), not the Luma beans. Log the look in posted.json.
+
 ## Scenes file (`specs/<name>.scenes.js`)
 ```js
 Object.assign(SCENES, {
