@@ -1,0 +1,157 @@
+{
+ "name": "reel_20261216_2100_smile_reset",
+ "theme": "stress",
+ "voice": "bm_george",
+ "speed": 1.05,
+ "scenes": "specs/reel_20261216_2100_smile_reset.scenes.js",
+ "look": {
+  "style": "candy-3d",
+  "camera": "handheld",
+  "transition": "glitch",
+  "sub": "tilt",
+  "shape": "bean",
+  "brief": "glossy candy-like shapes with highlights and soft shadows, pink/mint/lilac, playful toy world",
+  "pal": {
+   "bg1": "#ffc8dd",
+   "bg2": "#bde0fe",
+   "a": "#ff70a6",
+   "b": "#70d6ff",
+   "c": "#ffd670",
+   "d": "#e9ff70",
+   "light": "#ffffff",
+   "dark": "#5a189a"
+  },
+  "ink": "#5a189a",
+  "lw": 0.6,
+  "texture": "none",
+  "eyes": "normal",
+  "grade": "saturate(1.1) brightness(1.03)",
+  "vignette": 0.21,
+  "cast": [
+   "gumbo",
+   "lolly"
+  ]
+ },
+ "music": {
+  "theme": "calm"
+ },
+ "thumb": {
+  "title": "Why a *smile* calms your *heart*",
+  "badge": "Try it now",
+  "scene": "chopsticks",
+  "at": 0.75
+ },
+ "lines": [
+  {
+   "say": "Stressed? Bite a pen. Right now.",
+   "scene": "hook",
+   "hot": [
+    "pen."
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Kansas scientists stressed people out... on purpose.",
+   "scene": "lab",
+   "hot": [
+    "on",
+    "purpose."
+   ]
+  },
+  {
+   "say": "They traced stars in a mirror and dunked a hand in ice water.",
+   "scene": "tasks",
+   "hot": [
+    "ice",
+    "water."
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "But some held chopsticks in their teeth, forcing a smile.",
+   "scene": "chopsticks",
+   "hot": [
+    "smile."
+   ],
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Afterward, their hearts calmed faster, even if they didn't know they were smiling.",
+   "scene": "calmer",
+   "hot": [
+    "calmed",
+    "faster,"
+   ]
+  },
+  {
+   "say": "Let's try it. Teeth together, lips wide, let it reach your eyes.",
+   "scene": "tryit",
+   "hot": [
+    "your",
+    "eyes."
+   ]
+  },
+  {
+   "say": "Now breathe in slowly... two... three... four.",
+   "scene": "inhale",
+   "hot": [
+    "breathe",
+    "in"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "And breathe out... two... three... four... five... six.",
+   "scene": "exhale",
+   "hot": [
+    "breathe",
+    "out..."
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Keep that smile. Let your shoulders drop.",
+   "scene": "shoulders",
+   "hot": [
+    "shoulders"
+   ]
+  },
+  {
+   "say": "You see, your face doesn't just show stress. It can help turn it down.",
+   "scene": "dial",
+   "hot": [
+    "turn",
+    "down."
+   ],
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So next time it's all too much...",
+   "scene": "loop",
+   "hot": [
+    "too",
+    "much..."
+   ]
+  }
+ ]
+}
