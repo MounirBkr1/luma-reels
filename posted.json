@@ -3208,5 +3208,83 @@
   "youtube_via": "windsor",
   "youtube_thumb": "set",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-17T20:52Z",
+  "slot": "21:00",
+  "theme": "stress",
+  "niche": "stress-rumination",
+  "structure": "why-explainer",
+  "trend": "'overthinking at night' / replaying awkward moments is trending in Reels, Lemon8 and wellness articles this week (Cleveland Clinic, Hello!, SCMP overthinking pieces)",
+  "format": "cartoon",
+  "file": "reels/reel_20261217_2100_negativity_bias.mp4",
+  "thumb": {
+   "file": "reels/reel_20261217_2100_negativity_bias.thumb.jpg",
+   "title": "Why your brain *replays* the *bad* stuff",
+   "badge": "Negativity bias"
+  },
+  "look": {
+   "style": "retro-print",
+   "camera": "still",
+   "transition": "cut",
+   "sub": "classic",
+   "shape": "drop",
+   "pal": {
+    "bg1": "#f2e3c6",
+    "bg2": "#e9c46a",
+    "a": "#e76f51",
+    "b": "#2a9d8f",
+    "c": "#f4a261",
+    "d": "#264653",
+    "light": "#fdf6e3",
+    "dark": "#264653"
+   },
+   "ink": "#264653",
+   "lw": 1.2,
+   "texture": "paper",
+   "eyes": "dots",
+   "grade": "sepia(0.25) saturate(0.9)",
+   "vignette": 0.13,
+   "cast": [
+    "hazel",
+    "ogg"
+   ]
+  },
+  "cast_desc": "1960s retro-print poster world (cream/mustard sunbursts, halftone dots, coral/teal/orange, thick dark-teal outlines, paper texture): 'hazel' an orange drop-shaped hedgehog with dark-teal spikes and a teal nightcap; 'ogg' a coral pear-shaped spotted caveman ancestor with shaggy dark-teal hair, beard and club; a sunburst-mane lion; settings: compliment-bubble poster with giant MEH bubble, midnight bedroom with clock and REPLAY film strip, split screen GONE vs HD loop TV, stamped NEGATIVITY BIAS poster with brain, giant balance good sun vs bad storm, 10,000 B.C. hills with berry bush, lion close-up, alarm bell inside the head, top-down desk taped notes vs egg sliding off a pan, top-down 3 GOOD THINGS notebook, 6-month calendar + happiness meter",
+  "characters": [
+   "hazel",
+   "ogg"
+  ],
+  "topic": "Night rumination: negativity bias (bad events weigh more than good ones of equal size; evolutionary 'missing a lion vs missing a berry') + 'three good things' exercise (write 3 good things and why they happened each night; Seligman et al. 2005, American Psychologist: increased happiness and reduced depressive symptoms for six months). Sources: Baumeister et al. 2001 'Bad is stronger than good' (fbaum.unc.edu/teaching/articles/Baumeister_2001.pdf), greatergood.berkeley.edu/article/item/how_to_overcome_your_brains_fixation_on_bad_things, ggia.berkeley.edu/practice/three-good-things, uchealth.org/today/identify-three-good-things-daily-to-boost-happiness/, replication note pubmed.ncbi.nlm.nih.gov/24469930",
+  "hook": "Nine compliments... and you replay the one insult.",
+  "voice": "af_heart",
+  "music": {
+   "mood": "warm_keys",
+   "key": "G",
+   "prog": "axis",
+   "bpm": 79,
+   "seed": 1124644910
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#trending",
+    "#viral",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#trending",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "18654853534060644",
+  "permalink": "https://www.instagram.com/reel/DhEE9qLKmwR/",
+  "instagram_cover": "cover_url",
+  "facebook": "1432631699942222_122108959053575923",
+  "youtube": "skipped: Buffer error 'The daily posting limit for this channel has been reached!' (post 6b244ba87d760e3e986257a4)",
+  "youtube_via": "buffer",
+  "youtube_thumb": "n/a (not posted)",
+  "tiktok": "skipped (December quota)"
  }
 ]
