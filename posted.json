@@ -3130,5 +3130,83 @@
   "youtube_via": "buffer",
   "youtube_thumb": "n/a (not posted)",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-17T14:58Z",
+  "slot": "15:00",
+  "theme": "stoic",
+  "niche": "stoic",
+  "trend": "Stoicism faceless reels still a top niche on Reels/TikTok/Shorts this month (flowshorts.app, fluxnote.io 2026 stoicism ideas); 'why/how one moment changed everything' true-story angle",
+  "format": "cartoon",
+  "file": "reels/reel_20261217_1500_zeno_shipwreck.mp4",
+  "thumb": {
+   "file": "reels/reel_20261217_1500_zeno_shipwreck.thumb.jpg",
+   "title": "How a *shipwreck* made *Stoics*",
+   "badge": "True story"
+  },
+  "look": {
+   "style": "synthwave",
+   "camera": "dutch",
+   "transition": "fade",
+   "sub": "tilt",
+   "shape": "tall",
+   "pal": {
+    "bg1": "#2b1055",
+    "bg2": "#ff6f61",
+    "a": "#ff2079",
+    "b": "#00f0ff",
+    "c": "#ffd319",
+    "d": "#7c3aed",
+    "light": "#fff1f8",
+    "dark": "#14062b"
+   },
+   "ink": "#14062b",
+   "lw": 0.9,
+   "texture": "crt",
+   "eyes": "dots",
+   "grade": "saturate(1.3)",
+   "vignette": 0.23,
+   "cast": [
+    "zeno",
+    "hoot",
+    "crates"
+   ]
+  },
+  "cast_desc": "synthwave neon ancient-Greece world: 'zeno' a tall cyan merchant with white toga sash and violet headband; 'hoot' a violet blob owl bookseller with glasses, ear tufts and yellow beak; 'crates' a pink striped pear-shaped philosopher with a big white beard and yellow staff; settings: neon-grid sunset sea with palms, sinking merchant ship with purple-dye crates, storm with lightning, top-down sea with floating crates, neon bookshop, Greek colonnade street, split screen not-up-to-you/up-to-you, glowing Stoa porch, ship in a bottle, WORST DAY calendar",
+  "characters": [
+   "zeno",
+   "hoot",
+   "crates"
+  ],
+  "topic": "stoic: Zeno of Citium, a merchant carrying purple dye from Phoenicia, shipwrecked near Piraeus; in an Athens bookshop he read Xenophon's Memorabilia (Socrates), asked where such men were, the bookseller pointed to Crates passing by ('Follow that man'); later taught at the Stoa Poikile (painted porch) so followers were called Stoics; quote 'I made a prosperous voyage when I suffered shipwreck'. Sources: Diogenes Laertius, Lives 7.2-5 (perseids/attalus.org), worldhistory.org/Zeno_of_Citium, Wikipedia Zeno of Citium",
+  "hook": "One shipwreck created a philosophy millions still live by.",
+  "voice": "am_fenrir",
+  "music": {
+   "mood": "ambient_space",
+   "key": "C",
+   "prog": "noir",
+   "bpm": 57,
+   "seed": 566881590
+  },
+  "outro": "Enjoyed it? Hit like and follow the channel for more like this. Thank you so much!",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#viral"
+   ]
+  },
+  "media_id": "18203564569387427",
+  "instagram_cover": "cover_url",
+  "facebook": "2187523378796760 (post 1432631699942222_122108822283575923)",
+  "youtube": "https://www.youtube.com/watch?v=-6uKnYuh-To",
+  "youtube_via": "windsor",
+  "youtube_thumb": "set",
+  "tiktok": "skipped (December quota)"
  }
 ]
