@@ -1,0 +1,167 @@
+{
+ "name": "reel_20261217_2100_negativity_bias",
+ "theme": "stress",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "scenes": "specs/reel_20261217_2100_negativity_bias.scenes.js",
+ "look": {
+  "style": "retro-print",
+  "camera": "still",
+  "transition": "cut",
+  "sub": "classic",
+  "shape": "drop",
+  "brief": "1960s print poster look: limited 4-colour palette, big simple shapes, halftone shading, sunburst rays",
+  "pal": {
+   "bg1": "#f2e3c6",
+   "bg2": "#e9c46a",
+   "a": "#e76f51",
+   "b": "#2a9d8f",
+   "c": "#f4a261",
+   "d": "#264653",
+   "light": "#fdf6e3",
+   "dark": "#264653"
+  },
+  "ink": "#264653",
+  "lw": 1.2,
+  "texture": "paper",
+  "eyes": "dots",
+  "grade": "sepia(0.25) saturate(0.9)",
+  "vignette": 0.13,
+  "cast": [
+   "hazel",
+   "ogg"
+  ]
+ },
+ "music": {
+  "theme": "calm"
+ },
+ "thumb": {
+  "title": "Why your brain *replays* the *bad* stuff",
+  "badge": "Negativity bias",
+  "scene": "hook",
+  "at": 0.85
+ },
+ "lines": [
+  {
+   "say": "Nine compliments... and you replay the one insult.",
+   "scene": "hook",
+   "hot": [
+    "insult."
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "It's midnight, and that one awkward comment is playing again.",
+   "scene": "night",
+   "hot": [
+    "midnight,",
+    "again."
+   ]
+  },
+  {
+   "say": "The compliments? Gone. The cringe? On loop, in high definition.",
+   "scene": "loop",
+   "hot": [
+    "Gone.",
+    "loop,"
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "That's not a flaw. It's called the negativity bias.",
+   "scene": "name",
+   "hot": [
+    "negativity",
+    "bias."
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Bad things simply hit the brain harder than good ones.",
+   "scene": "scale",
+   "hot": [
+    "harder"
+   ],
+   "sfx": [
+    {
+     "at": 0.45,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "You see, for our ancestors, missing a berry meant a little hunger.",
+   "scene": "berry",
+   "hot": [
+    "berry"
+   ]
+  },
+  {
+   "say": "Missing a lion meant no tomorrow. So the brain kept the alarm.",
+   "scene": "lion",
+   "hot": [
+    "lion",
+    "alarm."
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Bad moments stick like tape. Good ones slide right off.",
+   "scene": "tape",
+   "hot": [
+    "tape.",
+    "slide"
+   ]
+  },
+  {
+   "say": "The fix? Tonight, write down three good things, and why they happened.",
+   "scene": "fix",
+   "hot": [
+    "three",
+    "good"
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "In one study, that tiny habit lifted happiness for six months.",
+   "scene": "study",
+   "hot": [
+    "six",
+    "months."
+   ]
+  },
+  {
+   "say": "Because tomorrow, someone might give you nine compliments...",
+   "scene": "end",
+   "hot": [
+    "nine",
+    "compliments..."
+   ]
+  }
+ ]
+}
