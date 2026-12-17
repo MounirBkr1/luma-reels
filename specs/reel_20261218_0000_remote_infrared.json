@@ -1,0 +1,151 @@
+{
+ "name": "reel_20261218_0000_remote_infrared",
+ "theme": "tech",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "scenes": "specs/reel_20261218_0000_remote_infrared.scenes.js",
+ "look": {
+  "style": "underwater",
+  "camera": "pulse",
+  "transition": "wipe",
+  "sub": "lower",
+  "shape": "bot",
+  "brief": "underwater world: blue-teal depth gradient, bubbles rising, light rays, sea creatures as characters",
+  "pal": {
+   "bg1": "#03045e",
+   "bg2": "#00b4d8",
+   "a": "#ff9e00",
+   "b": "#90e0ef",
+   "c": "#ffea00",
+   "d": "#ff5d8f",
+   "light": "#caf0f8",
+   "dark": "#021235"
+  },
+  "ink": "#021235",
+  "lw": 0.9,
+  "texture": "grain",
+  "eyes": "normal",
+  "grade": "none",
+  "vignette": 0.33,
+  "cast": [
+   "inko",
+   "reefbot"
+  ]
+ },
+ "thumb": {
+  "title": "Why your *camera* sees *invisible* light",
+  "badge": "Try it!",
+  "scene": "phone",
+  "at": 0.75
+ },
+ "lines": [
+  {
+   "say": "Your TV remote shoots a flashlight you can't see.",
+   "scene": "hook",
+   "hot": [
+    "flashlight"
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Press a button... the tiny bulb looks totally dead.",
+   "scene": "dead",
+   "hot": [
+    "dead."
+   ]
+  },
+  {
+   "say": "But look through your phone camera, and it's blinking!",
+   "scene": "phone",
+   "hot": [
+    "blinking!"
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So it's glowing... in a colour you can't see.",
+   "scene": "secret",
+   "hot": [
+    "colour"
+   ]
+  },
+  {
+   "say": "It's infrared light, sitting just past red on the rainbow.",
+   "scene": "rainbow",
+   "hot": [
+    "infrared"
+   ]
+  },
+  {
+   "say": "Your eyes stop at red. Beyond that, nothing.",
+   "scene": "eyes",
+   "hot": [
+    "nothing."
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You see, your camera is like a dog hearing a silent whistle.",
+   "scene": "dog",
+   "hot": [
+    "dog"
+   ]
+  },
+  {
+   "say": "Its sensor catches that hidden light and shows it as a purple glow.",
+   "scene": "sensor",
+   "hot": [
+    "purple",
+    "glow."
+   ]
+  },
+  {
+   "say": "And the blinks are a code, a different pattern for every button.",
+   "scene": "code",
+   "hot": [
+    "code,"
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Back cameras often filter it out, so try your selfie camera.",
+   "scene": "filter",
+   "hot": [
+    "selfie"
+   ],
+   "sfx": [
+    {
+     "at": 0.75,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Go on, grab your remote, because...",
+   "scene": "loop",
+   "hot": [
+    "remote,"
+   ]
+  }
+ ]
+}
