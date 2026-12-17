@@ -3286,5 +3286,84 @@
   "youtube_via": "buffer",
   "youtube_thumb": "n/a (not posted)",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-17T23:58Z",
+  "slot": "00:00",
+  "theme": "tech",
+  "niche": "tech",
+  "trend": "'Why' explainer Shorts on everyday tech; phone-camera-sees-remote-IR is a classic try-it-yourself hack",
+  "format": "cartoon",
+  "file": "reels/reel_20261218_0000_remote_infrared.mp4",
+  "thumb": {
+   "file": "reels/reel_20261218_0000_remote_infrared.thumb.jpg",
+   "title": "Why your *camera* sees *invisible* light",
+   "badge": "Try it!"
+  },
+  "look": {
+   "style": "underwater",
+   "camera": "pulse",
+   "transition": "wipe",
+   "sub": "lower",
+   "shape": "bot",
+   "pal": {
+    "bg1": "#03045e",
+    "bg2": "#00b4d8",
+    "a": "#ff9e00",
+    "b": "#90e0ef",
+    "c": "#ffea00",
+    "d": "#ff5d8f",
+    "light": "#caf0f8",
+    "dark": "#021235"
+   },
+   "ink": "#021235",
+   "lw": 0.9,
+   "texture": "grain",
+   "eyes": "normal",
+   "grade": "none",
+   "vignette": 0.33,
+   "cast": [
+    "inko",
+    "reefbot"
+   ]
+  },
+  "cast_desc": "underwater cartoon world (deep-blue/teal gradient, light rays, bubbles, seaweed, grain): 'inko' a pink spotted octopus couch-potato with waving tentacles; 'reefbot' a teal box-shaped diving repair robot with glasses, glass dive dome, antenna and orange ear bolts; a yellow sea-dog in a diving bubble; settings: giant remote with dashed invisible beam, remote button close-up, phone screen showing a blinking purple LED, remote in spy shades, rainbow bar with INFRARED zone, giant eye with red STOP wall, split screen dog whistle vs silence, top-down sensor pixel grid lighting purple, TV changing channels from a dot-dash code, back vs selfie camera phones, top-down coral couch",
+  "characters": [
+   "inko",
+   "reefbot"
+  ],
+  "topic": "tech: why phone cameras see a TV remote's invisible infrared LED: IR is just past red, beyond what eyes see; camera sensors pick it up and show a purple-ish blink; the LED flashes a 0/1 code per button; many rear cameras have IR filters so the front camera often shows it better. Sources: UCL Engage 'How does a remote control work' (ucl.ac.uk), Carolina Biological knowledge center, Edmund Optics infrared tutorial",
+  "hook": "Your TV remote shoots a flashlight you can't see.",
+  "voice": "am_michael",
+  "music": {
+   "mood": "upbeat_pluck",
+   "key": "D",
+   "prog": "float",
+   "bpm": 108,
+   "seed": 944899662
+  },
+  "outro": null,
+  "hashtags": {
+   "ig_fb": [
+    "#trending",
+    "#shortvideo",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#trending",
+    "#viral"
+   ]
+  },
+  "media_id": "18087543179401070",
+  "instagram_cover": "cover_url",
+  "facebook": {
+   "video_id": "1172634905626823",
+   "post_id": "1432631699942222_122109006297575923"
+  },
+  "youtube": "skipped (Buffer daily limit reached earlier)",
+  "youtube_via": "buffer",
+  "youtube_thumb": "n/a",
+  "tiktok": "skipped (December quota)"
  }
 ]
