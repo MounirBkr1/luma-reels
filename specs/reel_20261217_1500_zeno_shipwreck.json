@@ -1,0 +1,158 @@
+{
+ "name": "reel_20261217_1500_zeno_shipwreck",
+ "theme": "stoic",
+ "voice": "am_fenrir",
+ "speed": 1.1,
+ "scenes": "specs/reel_20261217_1500_zeno_shipwreck.scenes.js",
+ "look": {
+  "style": "synthwave",
+  "camera": "dutch",
+  "transition": "fade",
+  "sub": "tilt",
+  "shape": "tall",
+  "brief": "80s synthwave: purple-orange sunset gradient, grid floor to the horizon, chrome text, palm silhouettes",
+  "pal": {
+   "bg1": "#2b1055",
+   "bg2": "#ff6f61",
+   "a": "#ff2079",
+   "b": "#00f0ff",
+   "c": "#ffd319",
+   "d": "#7c3aed",
+   "light": "#fff1f8",
+   "dark": "#14062b"
+  },
+  "ink": "#14062b",
+  "lw": 0.9,
+  "texture": "crt",
+  "eyes": "dots",
+  "grade": "saturate(1.3)",
+  "vignette": 0.23,
+  "cast": [
+   "zeno",
+   "hoot",
+   "crates"
+  ]
+ },
+ "thumb": {
+  "title": "How a *shipwreck* made *Stoics*",
+  "badge": "True story",
+  "scene": "hook",
+  "at": 0.8
+ },
+ "lines": [
+  {
+   "say": "One shipwreck created a philosophy millions still live by.",
+   "scene": "hook",
+   "hot": [
+    "shipwreck"
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "Over two thousand years ago, a merchant named Zeno shipped purple dye to Athens.",
+   "scene": "cargo",
+   "hot": [
+    "purple",
+    "dye"
+   ]
+  },
+  {
+   "say": "Purple dye was worth a fortune. Then his ship sank.",
+   "scene": "fortune",
+   "hot": [
+    "fortune.",
+    "sank."
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "Everything he owned, gone.",
+   "scene": "gone",
+   "hot": [
+    "gone."
+   ]
+  },
+  {
+   "say": "Broke, he wandered into a bookshop and read about Socrates.",
+   "scene": "bookshop",
+   "hot": [
+    "Socrates."
+   ]
+  },
+  {
+   "say": "Where can I find men like this? he asked.",
+   "scene": "ask",
+   "hot": [
+    "men",
+    "like"
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Just then, a philosopher walked past. Follow him, said the bookseller.",
+   "scene": "crates",
+   "hot": [
+    "Follow",
+    "him,"
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "You see, Zeno couldn't save the ship. But he could choose his next move.",
+   "scene": "control",
+   "hot": [
+    "next",
+    "move."
+   ]
+  },
+  {
+   "say": "He started teaching under a painted porch, the Stoa. His students? The Stoics.",
+   "scene": "stoa",
+   "hot": [
+    "Stoa.",
+    "Stoics."
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Later he joked, I made a good voyage when I was shipwrecked.",
+   "scene": "voyage",
+   "hot": [
+    "good",
+    "voyage"
+   ]
+  },
+  {
+   "say": "So maybe your worst day... is your shipwreck.",
+   "scene": "end",
+   "hot": [
+    "shipwreck."
+   ]
+  }
+ ]
+}
