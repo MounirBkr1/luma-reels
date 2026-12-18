@@ -56,11 +56,12 @@ a fresh soft music track ducked under the voice. Spec:
 - Outputs `<name>.mp4`, `.music.json` (copy to posted.json "music"), `.voice.json`; don't commit the `.wav` files.
 - Rendering a 40 s reel takes about 5 minutes on the cloud CPU.
 
-## YouTube upload via the YouTube Data API v3 (since 2026-12-09)
-Windsor's plan allows only 1 YouTube upload a day, so Shorts go through `tools/youtube_upload.py` (free, Google's own API).
+## YouTube upload via the YouTube Data API v3 (replaces Buffer, 2026-12-18)
+Windsor's plan allows only 1 YouTube upload a day and free Buffer often refuses the 2nd one, so Shorts go through
+`tools/youtube_upload.py` (free, Google's own API, no card) as soon as the keys exist.
 - Credentials live ONLY in the cloud environment's variables `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`
   (never in this public repo). `python3 tools/youtube_upload.py check` tests them without using quota.
-- `python3 tools/youtube_upload.py upload reels/<name>.mp4 --title "<hook>" --description "<caption>" --tags "a,b" --category 26`
-  prints one JSON line. `"locked_private": true` = the Google Cloud project hasn't passed the YouTube API audit yet,
-  so YouTube keeps API uploads private. `"kind": "auth"` = refresh token revoked/expired (make a new one).
-- Quota: 10,000 units/day, ~1,600 per upload: max 6 uploads a day.
+- `python3 tools/youtube_upload.py upload reels/<name>.mp4 --title "<hook>" --description "<caption>" --tags "a,b" --category 26 --thumbnail reels/<name>.thumb.jpg`
+  prints one JSON line. `"locked_private": true` = YouTube kept it private (old rule for unaudited projects; if it
+  happens, request the free audit). `"kind": "auth"` = refresh token revoked/expired (make a new one).
+- Quota: videos.insert has its own bucket of ~100 uploads a day per project (Google, Dec 2025 / June 2026).

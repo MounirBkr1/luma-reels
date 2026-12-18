@@ -9,13 +9,16 @@ Usage:
   python3 tools/youtube_upload.py check
       -> refreshes a token only (costs no quota); prints {"ok": true} or the error.
   python3 tools/youtube_upload.py upload reels/<name>.mp4 --title "..." --description "..." \
-      --tags "a,b,c" --category 26 [--privacy public]
-      -> prints one JSON line: {"ok": true, "id", "url", "privacy", "locked_private"} or {"ok": false, "error", "kind"}
+      --tags "a,b,c" --category 26 [--privacy public] [--thumbnail reels/<name>.thumb.jpg]
+      -> prints one JSON line: {"ok": true, "id", "url", "privacy", "locked_private", "thumbnail"}
+         or {"ok": false, "error", "kind"}
 
-"locked_private": true means YouTube kept the video private although public was asked: the Google Cloud
-project has not passed the YouTube API audit yet (unverified projects can only upload private videos).
+"locked_private": true means YouTube kept the video private although public was asked (older rule for
+unaudited Google Cloud projects; Google's videos.insert page of 2026 says this restriction no longer applies).
+"thumbnail": "set" or the error text (custom thumbnails need a phone-verified channel).
 Error "kind": "no_credentials" | "auth" (refresh token revoked/expired) | "quota" | "upload_limit" | "other".
-Quota: 10,000 units/day by default; one upload costs about 1,600, so at most 6 uploads a day.
+Quota (since Dec 2025 / June 2026): videos.insert has its own bucket of about 100 uploads a day per project,
+far more than the 3-6 reels a day we post. No card or billing account is needed.
 """
 import argparse
 import json
@@ -26,6 +29,7 @@ import requests
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
+THUMB_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
 
 
 def out(obj, code=0):
@@ -61,12 +65,12 @@ def upload(args):
     if not os.path.isfile(path):
         out({"ok": False, "kind": "other", "error": f"file not found: {path}"}, 4)
     title = args.title.strip()
-    if "#shorts" not in title.lower() and len(title) <= 92:
+    # Keep the caller's hashtags as they are (Miir's rule: exactly 3 per post); only add #Shorts to the
+    # title when neither #shorts nor #youtubeshorts is anywhere in the title or description.
+    if not any(t in (title + args.description).lower() for t in ("#shorts", "#youtubeshorts")) and len(title) <= 92:
         title += " #Shorts"
     title = title[:100]
     desc = args.description
-    if "#shorts" not in desc.lower():
-        desc += "\n\n#shorts"
     tags = [t.strip() for t in args.tags.split(",") if t.strip()][:15]
     body = {
         "snippet": {"title": title, "description": desc[:5000], "tags": tags,
@@ -91,9 +95,19 @@ def upload(args):
     v = r.json()
     vid = v.get("id")
     privacy = v.get("status", {}).get("privacyStatus")
+    thumb = None
+    if args.thumbnail:
+        if not os.path.isfile(args.thumbnail):
+            thumb = f"file not found: {args.thumbnail}"
+        else:
+            with open(args.thumbnail, "rb") as f:
+                t = requests.post(THUMB_URL, params={"videoId": vid},
+                                  headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"},
+                                  data=f.read(), timeout=120)
+            thumb = "set" if t.status_code == 200 else f"{t.status_code}: {t.text[:300]}"
     out({"ok": True, "id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": privacy,
          "locked_private": args.privacy == "public" and privacy != "public",
-         "upload_status": v.get("status", {}).get("uploadStatus")})
+         "upload_status": v.get("status", {}).get("uploadStatus"), "thumbnail": thumb})
 
 
 def main():
@@ -107,6 +121,7 @@ def main():
     u.add_argument("--tags", default="")
     u.add_argument("--category", default="22")
     u.add_argument("--privacy", default="public", choices=["public", "unlisted", "private"])
+    u.add_argument("--thumbnail", default="", help="JPEG cover (under 2 MB) to set after the upload")
     args = p.parse_args()
     if args.cmd == "check":
         access_token()
