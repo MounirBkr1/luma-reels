@@ -1,0 +1,159 @@
+{
+ "name": "reel_20261218_1500_blood_falls",
+ "theme": "mystery",
+ "voice": "bm_fable",
+ "speed": 1.1,
+ "scenes": "specs/reel_20261218_1500_blood_falls.scenes.js",
+ "look": {
+  "style": "mono-accent",
+  "camera": "pull",
+  "transition": "glitch",
+  "sub": "tilt",
+  "shape": "pear",
+  "brief": "minimal black-and-white scenes with ONE strong accent colour for the key object, lots of empty space",
+  "pal": {
+   "bg1": "#f8f9fa",
+   "bg2": "#dee2e6",
+   "a": "#ff3d00",
+   "b": "#212529",
+   "c": "#ff3d00",
+   "d": "#ff3d00",
+   "light": "#ffffff",
+   "dark": "#111111"
+  },
+  "ink": "#111111",
+  "lw": 1.1,
+  "texture": "none",
+  "eyes": "dots",
+  "grade": "grayscale(0.2)",
+  "vignette": 0.12,
+  "cast": [
+   "tusk",
+   "husk"
+  ]
+ },
+ "thumb": {
+  "title": "Why this *glacier* is *bleeding*",
+  "badge": "Antarctica",
+  "scene": "falls",
+  "at": 0.7
+ },
+ "lines": [
+  {
+   "say": "In Antarctica, a glacier is bleeding.",
+   "scene": "hook",
+   "hot": [
+    "bleeding."
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "A blood-red waterfall pours out of pure white ice.",
+   "scene": "falls",
+   "hot": [
+    "blood-red"
+   ]
+  },
+  {
+   "say": "Explorers found it in nineteen eleven, and blamed red algae.",
+   "scene": "explorers",
+   "hot": [
+    "red",
+    "algae."
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Wrong. The real secret is hiding under the glacier.",
+   "scene": "wrong",
+   "hot": [
+    "Wrong."
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "A lake of salty water, trapped there for over a million years.",
+   "scene": "lake",
+   "hot": [
+    "million",
+    "years."
+   ]
+  },
+  {
+   "say": "It's over twice as salty as the sea, so it never freezes.",
+   "scene": "salty",
+   "hot": [
+    "twice"
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "And it's loaded with iron, but has almost no oxygen.",
+   "scene": "iron",
+   "hot": [
+    "iron,"
+   ]
+  },
+  {
+   "say": "You see, when it squeezes out into the air, the iron meets oxygen...",
+   "scene": "squeeze",
+   "hot": [
+    "oxygen..."
+   ]
+  },
+  {
+   "say": "and rusts, just like an old bike left in the rain.",
+   "scene": "rust",
+   "hot": [
+    "rusts,"
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So the glacier isn't bleeding. It's rusting.",
+   "scene": "payoff",
+   "hot": [
+    "rusting."
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "And that's why, from far away, it looks like...",
+   "scene": "loop",
+   "hot": [
+    "far",
+    "away,"
+   ]
+  }
+ ]
+}
