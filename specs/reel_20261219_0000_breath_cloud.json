@@ -1,0 +1,159 @@
+{
+ "name": "reel_20261219_0000_breath_cloud",
+ "theme": "science-why",
+ "voice": "am_puck",
+ "speed": 1.12,
+ "scenes": "specs/reel_20261219_0000_breath_cloud.scenes.js",
+ "look": {
+  "style": "space-cartoon",
+  "camera": "pull",
+  "transition": "flash",
+  "sub": "lower",
+  "shape": "blob",
+  "brief": "outer space: starfield, ringed planets, rockets and astronauts-style characters, purple-blue cosmos",
+  "pal": {
+   "bg1": "#10002b",
+   "bg2": "#3c096c",
+   "a": "#ff9e00",
+   "b": "#4cc9f0",
+   "c": "#fee440",
+   "d": "#f15bb5",
+   "light": "#f8f9fa",
+   "dark": "#0b0014"
+  },
+  "ink": "#0b0014",
+  "lw": 1.0,
+  "texture": "none",
+  "eyes": "normal",
+  "grade": "none",
+  "vignette": 0.21,
+  "cast": [
+   "glim",
+   "vex"
+  ]
+ },
+ "thumb": {
+  "title": "Why your *breath* turns to *smoke*",
+  "badge": "Winter science",
+  "scene": "hook",
+  "at": 0.85
+ },
+ "lines": [
+  {
+   "say": "Every winter, you breathe out a tiny cloud.",
+   "scene": "hook",
+   "hot": [
+    "tiny",
+    "cloud."
+   ],
+   "sfx": [
+    {
+     "at": 0.55,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "But in summer? Nothing. Same breath.",
+   "scene": "summer",
+   "hot": [
+    "Nothing."
+   ]
+  },
+  {
+   "say": "So where does that cloud actually come from?",
+   "scene": "question",
+   "hot": [
+    "cloud"
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Your warm breath is packed with invisible water vapor.",
+   "scene": "vapor",
+   "hot": [
+    "invisible"
+   ]
+  },
+  {
+   "say": "Warm air holds lots of water. Cold air holds very little.",
+   "scene": "buckets",
+   "hot": [
+    "lots",
+    "little."
+   ]
+  },
+  {
+   "say": "So in freezing air, your breath suddenly has too much water.",
+   "scene": "overflow",
+   "hot": [
+    "too",
+    "much"
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The extra vapor squeezes together into millions of tiny droplets.",
+   "scene": "droplets",
+   "hot": [
+    "millions"
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You see, it's like a mirror fogging up after a hot shower.",
+   "scene": "mirror",
+   "hot": [
+    "mirror"
+   ]
+  },
+  {
+   "say": "Real clouds in the sky form the same way.",
+   "scene": "sky",
+   "hot": [
+    "clouds"
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Then the droplets evaporate, and the puff is gone.",
+   "scene": "vanish",
+   "hot": [
+    "gone."
+   ],
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Until your next breath, and another tiny cloud.",
+   "scene": "loop",
+   "hot": [
+    "another"
+   ]
+  }
+ ]
+}
