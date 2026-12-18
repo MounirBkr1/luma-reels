@@ -3442,5 +3442,91 @@
   "youtube_via": "windsor",
   "youtube_thumb": "set",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-18T20:53Z",
+  "slot": "21:00",
+  "theme": "stress",
+  "niche": "stress-work",
+  "structure": "mistake-vs-solution",
+  "trend": "end-of-year work burnout / 'crashing out' and can't-switch-off-after-work talk on WorkTok (fastcompany.com/91361590, rte.ie WorkTok 2026)",
+  "format": "cartoon",
+  "file": "reels/reel_20261218_2100_brain_clocked_out.mp4",
+  "thumb": {
+   "file": "reels/reel_20261218_2100_brain_clocked_out.thumb.jpg",
+   "title": "Why your *rest* isn't *working*",
+   "badge": "Work stress"
+  },
+  "look": {
+   "style": "comic-pop",
+   "camera": "push",
+   "transition": "blinds",
+   "sub": "classic",
+   "shape": "bean",
+   "pal": {
+    "bg1": "#ffd60a",
+    "bg2": "#ff595e",
+    "a": "#1982c4",
+    "b": "#8ac926",
+    "c": "#ffca3a",
+    "d": "#ff595e",
+    "light": "#ffffff",
+    "dark": "#111111"
+   },
+   "ink": "#111111",
+   "lw": 1.45,
+   "texture": "halftone",
+   "eyes": "normal",
+   "grade": "saturate(1.2)",
+   "vignette": 0.21,
+   "cast": [
+    "moss",
+    "zap"
+   ]
+  },
+  "cast_desc": "comic-pop world (thick black ink, POW bursts, sunbursts, halftone, yellow/red/blue/green primaries): 'moss' a sleepy green sloth office worker with eye bags and a red tie; 'zap' a striped raccoon 'recovery hero' with pointy ears, red cape and black-and-white ringed tail; a pink brain wearing a tie typing at a desk; settings: battery at 1% over a blue couch, comic panel with flying shoes and wall clock, giant WORK CHAT phone + thumb, thought bubble with meeting film strip and growing to-do list, split BODY/BRAIN panels, giant ON/OFF wall switch, DETACHMENT bar chart, phone charging with flashing apps, 3 pop-in panels WALK/GAME/COOK, top-down puzzle while work signs fade, sunrise + full battery, giant question mark over couch",
+  "characters": [
+   "moss",
+   "zap"
+  ],
+  "topic": "stress-work: can't switch off after work (checking work chat, replaying meetings) leaves you drained; psychological detachment from work in off-job time is linked to less exhaustion; absorbing activities (walk, game, cooking, hobby) help detach. Sources: Sonnentag & Fritz 2015, J Organizational Behavior 'Recovery from job stress: the stressor-detachment model' (stacks.cdc.gov/view/cdc/203151); Sonnentag & Fritz 2007 recovery experiences (detachment, relaxation, mastery); APA Monitor 2005 'energy' (apa.org/monitor/dec05/energy).",
+  "hook": "Off work for hours... and still exhausted?",
+  "voice": "af_bella",
+  "music": {
+   "mood": "music_box",
+   "key": "B",
+   "prog": "climb",
+   "bpm": 73,
+   "seed": 894407654
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": {
+   "ig_fb": [
+    "#motivation",
+    "#viral",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#motivation",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "18106033364560295",
+  "permalink": "https://www.instagram.com/reel/DhGpwvMBJ1g/",
+  "instagram_note": "create_video_post timed out at 60s but published (checked via get_data, 20:51:55 UTC)",
+  "instagram_cover": "cover_url",
+  "facebook": {
+   "video_id": "1790277588732902",
+   "post_id": "1432631699942222_122109441795575923"
+  },
+  "youtube": {
+   "status": "sent",
+   "url": "https://www.youtube.com/watch?v=wxI2sDDSy-8",
+   "buffer_post": "6b259d281b94594abeb2b72e"
+  },
+  "youtube_via": "buffer",
+  "youtube_thumb": "first-frame (cover shown in first 0.2 s, thumbnailOffset 100)",
+  "tiktok": "skipped (December quota)"
  }
 ]
