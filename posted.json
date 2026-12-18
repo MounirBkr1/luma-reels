@@ -3528,5 +3528,81 @@
   "youtube_via": "buffer",
   "youtube_thumb": "first-frame (cover shown in first 0.2 s, thumbnailOffset 100)",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-18T23:58Z",
+  "slot": "00:00",
+  "theme": "science-why",
+  "niche": "science-why",
+  "trend": "winter 'why' science explainers (seasonal cold-weather questions) popular in Shorts/Reels science niches this December",
+  "format": "cartoon",
+  "file": "reels/reel_20261219_0000_breath_cloud.mp4",
+  "thumb": {
+   "file": "reels/reel_20261219_0000_breath_cloud.thumb.jpg",
+   "title": "Why your *breath* turns to *smoke*",
+   "badge": "Winter science"
+  },
+  "look": {
+   "style": "space-cartoon",
+   "camera": "pull",
+   "transition": "flash",
+   "sub": "lower",
+   "shape": "blob",
+   "pal": {
+    "bg1": "#10002b",
+    "bg2": "#3c096c",
+    "a": "#ff9e00",
+    "b": "#4cc9f0",
+    "c": "#fee440",
+    "d": "#f15bb5",
+    "light": "#f8f9fa",
+    "dark": "#0b0014"
+   },
+   "ink": "#0b0014",
+   "lw": 1.0,
+   "texture": "none",
+   "eyes": "normal",
+   "grade": "none",
+   "vignette": 0.21,
+   "cast": [
+    "glim",
+    "vex"
+   ]
+  },
+  "cast_desc": "space-cartoon purple cosmos with ringed planets, icy moon, rocket: 'glim' an orange blob alien with two yellow-tipped antennae and a pink beanie; 'vex' a cyan spotted space-mouse with pink-lined round ears and a yellow scarf",
+  "characters": [
+   "glim",
+   "vex"
+  ],
+  "topic": "science-why: why you see your breath in winter: warm exhaled air is full of water vapor; cold air holds much less, so the vapor condenses into tiny droplets (a mini cloud, like a fogging mirror and like real clouds), then the droplets evaporate. Sources: sciencenotes.org/why-do-you-see-your-breath-when-its-cold, nsta.org Science and Children Jan 2020, fi.edu What is Condensation",
+  "hook": "Every winter, you breathe out a tiny cloud.",
+  "voice": "am_puck",
+  "music": {
+   "mood": "acoustic",
+   "key": "E",
+   "prog": "axis",
+   "bpm": 91,
+   "seed": 384507140
+  },
+  "outro": "If you enjoyed this, please follow for more... and leave a like. It really helps. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#trending",
+    "#shortvideo"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#trending",
+    "#ترند"
+   ]
+  },
+  "media_id": "18664036093037774",
+  "instagram_cover": "cover_url",
+  "facebook": "1432631699942222_122109482349575923",
+  "youtube": "skipped: Buffer error 'Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1)'",
+  "youtube_via": "buffer",
+  "youtube_thumb": "none (not posted)",
+  "tiktok": "skipped (December quota)"
  }
 ]
