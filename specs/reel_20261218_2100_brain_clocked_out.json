@@ -1,0 +1,176 @@
+{
+ "name": "reel_20261218_2100_brain_clocked_out",
+ "theme": "stress",
+ "voice": "af_bella",
+ "speed": 1.05,
+ "scenes": "specs/reel_20261218_2100_brain_clocked_out.scenes.js",
+ "music": {
+  "theme": "calm"
+ },
+ "thumb": {
+  "title": "Why your *rest* isn't *working*",
+  "badge": "Work stress",
+  "scene": "charger",
+  "at": 0.6
+ },
+ "lines": [
+  {
+   "say": "Off work for hours... and still exhausted?",
+   "scene": "hook",
+   "hot": [
+    "exhausted?"
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Meet Moss. Shift's over, couch at last.",
+   "scene": "couch",
+   "hot": [
+    "couch"
+   ],
+   "sfx": [
+    {
+     "at": 0.45,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "But his thumb opens the work chat. Just one peek.",
+   "scene": "peek",
+   "hot": [
+    "work",
+    "chat."
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Then he replays the meeting. Then tomorrow's list.",
+   "scene": "replay",
+   "hot": [
+    "replays"
+   ]
+  },
+  {
+   "say": "His body's on the sofa. His brain never clocked out.",
+   "scene": "split",
+   "hot": [
+    "clocked",
+    "out."
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "You see, real rest means switching off.",
+   "scene": "switch",
+   "hot": [
+    "switching",
+    "off."
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Researchers call it detachment, and it's linked to feeling less drained.",
+   "scene": "science",
+   "hot": [
+    "detachment."
+   ]
+  },
+  {
+   "say": "Like a phone charging with every app running. It barely fills.",
+   "scene": "charger",
+   "hot": [
+    "barely"
+   ]
+  },
+  {
+   "say": "The fix? Something that grabs your whole mind. A walk, a game, cooking.",
+   "scene": "fix",
+   "hot": [
+    "whole",
+    "mind."
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Moss tries a puzzle. Slowly, work fades away.",
+   "scene": "puzzle",
+   "hot": [
+    "fades"
+   ]
+  },
+  {
+   "say": "Next morning, he wakes up recharged.",
+   "scene": "morning",
+   "hot": [
+    "recharged."
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So next time you hit that couch, ask yourself.",
+   "scene": "loop",
+   "hot": [
+    "ask"
+   ]
+  }
+ ],
+ "look": {
+  "style": "comic-pop",
+  "camera": "push",
+  "transition": "blinds",
+  "sub": "classic",
+  "shape": "bean",
+  "brief": "bold comic book panels, thick black outlines, action bursts (POW!), speed lines, bright primaries",
+  "pal": {
+   "bg1": "#ffd60a",
+   "bg2": "#ff595e",
+   "a": "#1982c4",
+   "b": "#8ac926",
+   "c": "#ffca3a",
+   "d": "#ff595e",
+   "light": "#ffffff",
+   "dark": "#111111"
+  },
+  "ink": "#111111",
+  "lw": 1.45,
+  "texture": "halftone",
+  "eyes": "normal",
+  "grade": "saturate(1.2)",
+  "vignette": 0.21,
+  "cast": [
+   "moss",
+   "zap"
+  ]
+ }
+}
