@@ -3365,5 +3365,82 @@
   "youtube_via": "buffer",
   "youtube_thumb": "n/a",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-18T14:52Z",
+  "slot": "15:00",
+  "theme": "mystery",
+  "niche": "mystery",
+  "trend": "why-explainer mystery Shorts; Blood Falls back in the news after Zoumplis et al., Nature Geoscience (Aug 2026) marine-microbe study",
+  "format": "cartoon",
+  "file": "reels/reel_20261218_1500_blood_falls.mp4",
+  "thumb": {
+   "file": "reels/reel_20261218_1500_blood_falls.thumb.jpg",
+   "title": "Why this *glacier* is *bleeding*",
+   "badge": "Antarctica"
+  },
+  "look": {
+   "style": "mono-accent",
+   "camera": "pull",
+   "transition": "glitch",
+   "sub": "tilt",
+   "shape": "pear",
+   "pal": {
+    "bg1": "#f8f9fa",
+    "bg2": "#dee2e6",
+    "a": "#ff3d00",
+    "b": "#212529",
+    "c": "#ff3d00",
+    "d": "#ff3d00",
+    "light": "#ffffff",
+    "dark": "#111111"
+   },
+   "ink": "#111111",
+   "lw": 1.1,
+   "texture": "none",
+   "eyes": "dots",
+   "grade": "grayscale(0.2)",
+   "vignette": 0.12,
+   "cast": [
+    "tusk",
+    "husk"
+   ]
+  },
+  "cast_desc": "mono-accent black-and-white world with one red-orange accent (the 'blood'/rust): 'tusk' a white pear-shaped walrus geologist with tusks, whiskers, glasses and a beanie; 'husk' a grey spotted husky sled dog with pointy ears and wagging tail; settings: white glacier with red waterfall, snowy valley wide shot, 1911 calendar + magnifier on 'algae', black stamp screen ALGAE crossed out, glacier/rock cross-section with hidden lake and year counter, split screen SEA vs LAKE salt shakers + thermometer, giant Fe water drop with crossed-out O2 bubble, water squeezing from ice crack into O2 bubbles, old bike rusting red in the rain, BLEEDING crossed vs RUSTING sign, binocular pull-back view",
+  "characters": [
+   "tusk",
+   "husk"
+  ],
+  "topic": "mystery: why Antarctica's Blood Falls (Taylor Glacier) is red: found by the 1911 Terra Nova expedition, first blamed on red algae; really hypersaline (about 2x seawater), iron-rich, near-oxygen-free brine trapped under the glacier for over a million years; iron oxidises (rusts) when it reaches air. Sources: livescience.com (Blood Falls clue, 2026), nationalgeographic.com/science/article/blood-falls-antarctica-explained, mentalfloss.com/science/nature/science-behind-antarcticas-blood-falls",
+  "hook": "In Antarctica, a glacier is bleeding.",
+  "voice": "bm_fable",
+  "music": {
+   "mood": "synthwave",
+   "key": "B",
+   "prog": "pulse",
+   "bpm": 98,
+   "seed": 1075549927
+  },
+  "outro": "If you learned something new, please subscribe and give this video a like. Thank you!",
+  "hashtags": {
+   "ig_fb": [
+    "#viral",
+    "#shortvideo",
+    "#ترند"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#اكسبلور"
+   ]
+  },
+  "media_id": "17900812278684233",
+  "permalink": "https://www.instagram.com/reel/DhGAineO22V/",
+  "instagram_cover": "cover_url",
+  "facebook": "1432631699942222_122109311703575923",
+  "youtube": "https://www.youtube.com/watch?v=A745vJI44sE",
+  "youtube_via": "windsor",
+  "youtube_thumb": "set",
+  "tiktok": "skipped (December quota)"
  }
 ]
