@@ -3604,5 +3604,83 @@
   "youtube_via": "buffer",
   "youtube_thumb": "none (not posted)",
   "tiktok": "skipped (December quota)"
+ },
+ {
+  "date": "2026-12-19T14:55Z",
+  "slot": "15:00",
+  "theme": "story",
+  "niche": "story",
+  "trend": "'accidental inventions that changed history' / 'why' invention-history Shorts trending this month (history Shorts idea lists, Dec 2026)",
+  "format": "cartoon",
+  "file": "reels/reel_20261219_1500_microwave_candy.mp4",
+  "thumb": {
+   "file": "reels/reel_20261219_1500_microwave_candy.thumb.jpg",
+   "title": "How a *candy bar* invented the *microwave*",
+   "badge": "True story"
+  },
+  "look": {
+   "style": "blueprint",
+   "camera": "handheld",
+   "transition": "wipe",
+   "sub": "color",
+   "shape": "pear",
+   "pal": {
+    "bg1": "#0d3b66",
+    "bg2": "#1d5fa0",
+    "a": "#faf0ca",
+    "b": "#7fd1ff",
+    "c": "#ffd166",
+    "d": "#ef476f",
+    "light": "#ffffff",
+    "dark": "#082640"
+   },
+   "ink": "#ffffff",
+   "lw": 0.75,
+   "texture": "grain",
+   "eyes": "dots",
+   "grade": "none",
+   "vignette": 0.26,
+   "cast": [
+    "percy",
+    "mate"
+   ]
+  },
+  "cast_desc": "engineering-blueprint world (blue grid paper, white line drawings, measurement arrows, title blocks): 'percy' a pale-cyan pear-shaped engineer with round glasses and a cream quiff, 'mate' a striped yellow pear-shaped coworker in a hard hat, plus Choco, a walking candy bar with a face that melts",
+  "characters": [
+   "percy",
+   "mate"
+  ],
+  "topic": "story: microwave oven invented after Percy Spencer (Raytheon) noticed a candy bar melt in his pocket near a radar magnetron (1945); then popped popcorn and exploded an egg on a colleague; patent filed Oct 8 1945; first Radarange ~6 ft tall, ~750 lb; Spencer left school around age 12 and taught himself. Sources: lemelson.mit.edu/resources/percy-spencer, aps.org/apsnews/2015/10/first-patent-for-microwave",
+  "hook": "A melted candy bar gave you the microwave.",
+  "voice": "bm_george",
+  "music": {
+   "mood": "cinematic",
+   "key": "A#",
+   "prog": "deep",
+   "bpm": 75,
+   "seed": 1768333720
+  },
+  "outro": "Thanks for watching! If this was worth it, a like and a follow would mean a lot.",
+  "hashtags": {
+   "ig_fb": [
+    "#trending",
+    "#viral",
+    "#اكسبلور"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#viral",
+    "#shortvideo"
+   ]
+  },
+  "media_id": "18662475943020335",
+  "permalink": "https://www.instagram.com/reel/DhIlrGUz2Kj/",
+  "instagram_cover": "cover_url",
+  "instagram_note": "create_video_post timed out at 60s but published (checked via get_data)",
+  "facebook": "1432631699942222_122109757959575923",
+  "youtube": "https://www.youtube.com/watch?v=Te2gma422o0",
+  "youtube_via": "windsor",
+  "youtube_thumb": "set",
+  "tiktok": "skipped (December quota)"
  }
 ]
