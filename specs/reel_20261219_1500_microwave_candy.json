@@ -1,0 +1,166 @@
+{
+ "name": "reel_20261219_1500_microwave_candy",
+ "theme": "story",
+ "voice": "bm_george",
+ "speed": 1.15,
+ "scenes": "specs/reel_20261219_1500_microwave_candy.scenes.js",
+ "look": {
+  "style": "blueprint",
+  "camera": "handheld",
+  "transition": "wipe",
+  "sub": "color",
+  "shape": "pear",
+  "brief": "engineering blueprint: blue grid paper, white line drawings, measurement arrows, technical labels",
+  "pal": {
+   "bg1": "#0d3b66",
+   "bg2": "#1d5fa0",
+   "a": "#faf0ca",
+   "b": "#7fd1ff",
+   "c": "#ffd166",
+   "d": "#ef476f",
+   "light": "#ffffff",
+   "dark": "#082640"
+  },
+  "ink": "#ffffff",
+  "lw": 0.75,
+  "texture": "grain",
+  "eyes": "dots",
+  "grade": "none",
+  "vignette": 0.26,
+  "cast": [
+   "percy",
+   "mate"
+  ]
+ },
+ "thumb": {
+  "title": "How a *candy bar* invented the *microwave*",
+  "badge": "True story",
+  "scene": "melted",
+  "at": 0.7
+ },
+ "lines": [
+  {
+   "say": "A melted candy bar gave you the microwave.",
+   "scene": "hook",
+   "hot": [
+    "candy",
+    "microwave."
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "In nineteen forty-five, engineer Percy Spencer was testing radar.",
+   "scene": "lab",
+   "hot": [
+    "radar"
+   ]
+  },
+  {
+   "say": "He stood by a magnetron, the tube that makes microwaves.",
+   "scene": "magnetron",
+   "hot": [
+    "magnetron,"
+   ]
+  },
+  {
+   "say": "Then his pocket felt warm and sticky.",
+   "scene": "pocket",
+   "hot": [
+    "sticky."
+   ]
+  },
+  {
+   "say": "His candy bar had melted. No flame. Just invisible waves.",
+   "scene": "melted",
+   "hot": [
+    "melted.",
+    "invisible"
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So he held popcorn near the tube. It popped everywhere.",
+   "scene": "popcorn",
+   "hot": [
+    "popcorn",
+    "everywhere."
+   ],
+   "sfx": [
+    {
+     "at": 0.62,
+     "type": "pop"
+    },
+    {
+     "at": 0.75,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Next, an egg. It exploded in a coworker's face.",
+   "scene": "egg",
+   "hot": [
+    "exploded"
+   ],
+   "sfx": [
+    {
+     "at": 0.45,
+     "type": "crack"
+    }
+   ]
+  },
+  {
+   "say": "You see, microwaves make water in food wiggle billions of times a second. That's heat.",
+   "scene": "explain",
+   "hot": [
+    "wiggle",
+    "heat."
+   ]
+  },
+  {
+   "say": "The first one stood six feet tall, and weighed about seven hundred fifty pounds.",
+   "scene": "giant",
+   "hot": [
+    "six",
+    "feet"
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "type": "pop"
+    }
+   ]
+  },
+  {
+   "say": "From a man who left school at twelve.",
+   "scene": "school",
+   "hot": [
+    "twelve."
+   ]
+  },
+  {
+   "say": "All from one melted candy bar.",
+   "scene": "end",
+   "hot": [
+    "candy",
+    "bar."
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "type": "ding"
+    }
+   ]
+  }
+ ]
+}
